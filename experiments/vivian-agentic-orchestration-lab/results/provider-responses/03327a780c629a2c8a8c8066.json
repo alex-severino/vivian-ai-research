@@ -1,0 +1,26 @@
+{
+  "requestId": "03327a780c629a2c8a8c8066",
+  "responseId": "resp_0802076275f37c81016b1486605ff487d288447203804089e5",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1350,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 45,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1395
+  },
+  "costUsd": 0.001215,
+  "maximumUsd": 0.00863475,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"FAIR stands for Findability, Accessibility, Interoperability, and Reusability.\",\"subgoals\":[],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

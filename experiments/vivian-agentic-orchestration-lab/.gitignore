@@ -1,0 +1,16 @@
+.venv/
+venv/
+.cache/
+__pycache__/
+.env*
+*.pyc
+*.pyo
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.bin
+.aws/
+*.pem
+*.key

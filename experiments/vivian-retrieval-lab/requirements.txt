@@ -1,0 +1,2 @@
+# Optional, isolated local cross-encoder. Freeze the complete resolved environment after installation.
+sentence-transformers==5.1.2

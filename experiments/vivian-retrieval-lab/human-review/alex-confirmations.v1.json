@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "reviewer": "Alex Severino",
+  "recordedAt": "2026-12-05T11:26:24.679Z",
+  "recordDate": "2026-12-05",
+  "source": "Explicit user responses to the four outstanding-decision questions in this conversation",
+  "decisions": [
+    {
+      "issue": "ambiguous-07 and ambiguous-08",
+      "answer": "Restore both primary passages to grade 2; mark both answerable"
+    },
+    {
+      "issue": "unanswerable-01",
+      "answer": "Confirm unanswerable"
+    },
+    {
+      "issue": "missing evidence additions",
+      "answer": "Approve the 62 direct additions",
+      "approvedGroups": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18",
+        "A19",
+        "A20",
+        "A21",
+        "A22",
+        "A23",
+        "A24",
+        "A25",
+        "A26",
+        "A27",
+        "A28",
+        "A29",
+        "A30",
+        "A31"
+      ],
+      "excludedGroups": [
+        "A05",
+        "C07",
+        "C08"
+      ]
+    },
+    {
+      "issue": "held-out payload and cost",
+      "answer": "Authorize the held-out calls and spending",
+      "questions": 12,
+      "provider": "OpenAI",
+      "purposes": [
+        "query embeddings",
+        "query rewriting"
+      ],
+      "additionalMaximumUsd": 0.1,
+      "cumulativeMaximumUsd": 0.5
+    }
+  ]
+}

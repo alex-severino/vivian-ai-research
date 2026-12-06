@@ -1,0 +1,26 @@
+{
+  "requestId": "56f1dc949185c7b976c96fd2",
+  "responseId": "resp_091d3a73b5659ace016b148669e70087d2a9dc0e25f6751a75",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 2269,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 55,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2324
+  },
+  "costUsd": 0.00194925,
+  "maximumUsd": 0.0123435,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"FAIR applies beyond datasets to algorithms, tools, workflows, and related research objects.\",\"subgoals\":[\"Locate official FAIR wording.\",\"Check scope over research objects.\"],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,26 @@
+{
+  "validatedAt": "2026-12-05T22:49:15.117Z",
+  "tests": {
+    "command": "node --test scripts/test-*.mjs experiments/vivian-retrieval-lab/*.test.mjs experiments/vivian-claim-verification-lab/lab.test.mjs experiments/vivian-agentic-orchestration-lab/engine.test.mjs",
+    "tests": 100,
+    "pass": 100,
+    "fail": 0,
+    "exitCode": 0,
+    "log": "tests.log"
+  },
+  "lint": {
+    "command": "npm run lint",
+    "exitCode": 0
+  },
+  "typecheck": {
+    "command": "./node_modules/.bin/tsc --noEmit",
+    "exitCode": 0
+  },
+  "integrity": {
+    "command": "node experiments/vivian-agentic-orchestration-lab/verify.mjs",
+    "passedGroups": 7,
+    "exitCode": 0
+  },
+  "inferenceRepeatedOnResume": false,
+  "onlyOutstandingInference": "Three predeclared actual verification audits; one no-findings case inapplicable"
+}

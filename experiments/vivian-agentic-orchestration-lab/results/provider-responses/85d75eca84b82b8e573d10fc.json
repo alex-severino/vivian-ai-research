@@ -1,0 +1,26 @@
+{
+  "requestId": "85d75eca84b82b8e573d10fc",
+  "responseId": "resp_065b6c42c0ac3e16016b1486b71d6487d29395255671ea3f14",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1363,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 51,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1414
+  },
+  "costUsd": 0.00125175,
+  "maximumUsd": 0.0083205,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"Photo Rag is 308 gsm and made of 100% cotton.\",\"subgoals\":[\"Confirm weight from spec\",\"Confirm composition from spec\"],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

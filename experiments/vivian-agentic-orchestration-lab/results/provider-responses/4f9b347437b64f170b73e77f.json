@@ -1,0 +1,26 @@
+{
+  "requestId": "4f9b347437b64f170b73e77f",
+  "responseId": "resp_0e9aeb6ae52d2a86016b1485de0d6487d29a21ec5ba1f34645",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1358,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 310,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1668
+  },
+  "costUsd": 0.0024135,
+  "maximumUsd": 0.008772,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"Project Cedar’s reading pointer is PMC6657818, and that paper says notebook code can create hidden state that confounds analyses and confuses readers; it also says analyses in notebooks cannot be easily rerun unless dependencies are frozen.\",\"findings\":[{\"text\":\"Project Cedar’s reading pointer is PMC6657818.\",\"citations\":[{\"passageId\":\"project-cedar#brief\",\"excerpt\":\"Its reading pointer is PMC6657818.\"}]},{\"text\":\"The paper says interactive notebook use can introduce hidden state that confounds analyses and confuses readers.\",\"citations\":[{\"passageId\":\"PMC6657818#p003\",\"excerpt\":\"Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12].\"}]},{\"text\":\"The paper says notebook analyses cannot be easily rerun if users do not first freeze their dependencies.\",\"citations\":[{\"passageId\":\"PMC6657818#p003\",\"excerpt\":\"Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13].\"}]}],\"limitations\":[\"The evidence does not separate a single named 'dependency practice' beyond freezing dependencies plus sharing data and describing the computing environment; the cited passage gives these as a set of requirements.\",\"The Project Cedar brief points to the paper but explicitly says it does not itself establish the scientific recommendations.\"]}",
+  "incompleteDetails": null
+}

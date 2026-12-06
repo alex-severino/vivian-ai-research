@@ -1,0 +1,575 @@
+{
+  "heldout": [
+    {
+      "strategy": "rag",
+      "observations": 8,
+      "independentQuestions": 8,
+      "taskSuccess": 0.625,
+      "retrievalRecall": 1,
+      "evidenceCoverage": 1,
+      "answerCompleteness": 0.8333333333333334,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 1,
+      "correctAbstention": 1,
+      "negativeDenominator": 1,
+      "falseAbstention": 0,
+      "answerableDenominator": 7,
+      "conflictHandled": null,
+      "latencyMs": {
+        "p50": 1575.854542000001,
+        "p95": 2682.817332999999
+      },
+      "modelRequests": 1,
+      "toolCalls": 1,
+      "tokens": 1439.875,
+      "estimatedUsd": 0.00203896875,
+      "iterations": 1,
+      "terminationReasons": {
+        "answered": 7,
+        "answer_abstention": 1
+      },
+      "denominators": {
+        "questions": 8,
+        "taskSuccesses": 5,
+        "answersWithFindings": 8,
+        "validJudgeAssessments": 6,
+        "invalidJudgeAssessments": 2,
+        "answerable": 7,
+        "negative": 1,
+        "falseAbstentions": 0,
+        "conflicts": 0,
+        "citationFallbacks": 0
+      }
+    },
+    {
+      "strategy": "workflow",
+      "observations": 8,
+      "independentQuestions": 8,
+      "taskSuccess": 0.625,
+      "retrievalRecall": 1,
+      "evidenceCoverage": 1,
+      "answerCompleteness": 0.7142857142857143,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 0.9166666666666666,
+      "correctAbstention": 1,
+      "negativeDenominator": 1,
+      "falseAbstention": 0.14285714285714285,
+      "answerableDenominator": 7,
+      "conflictHandled": null,
+      "latencyMs": {
+        "p50": 1662.8622500000006,
+        "p95": 1902.940666999988
+      },
+      "modelRequests": 1,
+      "toolCalls": 2.375,
+      "tokens": 1706.375,
+      "estimatedUsd": 0.0020710312500000004,
+      "iterations": 1,
+      "terminationReasons": {
+        "answered": 6,
+        "answer_abstention": 1,
+        "invalid_citation": 1
+      },
+      "denominators": {
+        "questions": 8,
+        "taskSuccesses": 5,
+        "answersWithFindings": 7,
+        "validJudgeAssessments": 6,
+        "invalidJudgeAssessments": 1,
+        "answerable": 7,
+        "negative": 1,
+        "falseAbstentions": 1,
+        "conflicts": 0,
+        "citationFallbacks": 1
+      }
+    },
+    {
+      "strategy": "agent",
+      "observations": 8,
+      "independentQuestions": 8,
+      "taskSuccess": 0.625,
+      "retrievalRecall": 1,
+      "evidenceCoverage": 1,
+      "answerCompleteness": 0.7857142857142857,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 1,
+      "correctAbstention": 1,
+      "negativeDenominator": 1,
+      "falseAbstention": 0,
+      "answerableDenominator": 7,
+      "conflictHandled": null,
+      "latencyMs": {
+        "p50": 3529.356332999996,
+        "p95": 5262.400792
+      },
+      "modelRequests": 3,
+      "toolCalls": 1.625,
+      "tokens": 3988.25,
+      "estimatedUsd": 0.004730249999999999,
+      "iterations": 2,
+      "terminationReasons": {
+        "answered": 7,
+        "answer_abstention": 1
+      },
+      "denominators": {
+        "questions": 8,
+        "taskSuccesses": 5,
+        "answersWithFindings": 8,
+        "validJudgeAssessments": 7,
+        "invalidJudgeAssessments": 1,
+        "answerable": 7,
+        "negative": 1,
+        "falseAbstentions": 0,
+        "conflicts": 0,
+        "citationFallbacks": 0
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "observations": 8,
+      "independentQuestions": 8,
+      "taskSuccess": 0.625,
+      "retrievalRecall": 0.7142857142857143,
+      "evidenceCoverage": 0.7142857142857143,
+      "answerCompleteness": 0.5714285714285714,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 1,
+      "correctAbstention": 1,
+      "negativeDenominator": 1,
+      "falseAbstention": 0.2857142857142857,
+      "answerableDenominator": 7,
+      "conflictHandled": null,
+      "latencyMs": {
+        "p50": 2848.660915999997,
+        "p95": 4335.748416999995
+      },
+      "modelRequests": 2.5,
+      "toolCalls": 1.5,
+      "tokens": 3119,
+      "estimatedUsd": 0.0035739375000000003,
+      "iterations": 1.875,
+      "terminationReasons": {
+        "answered": 5,
+        "model_abstention": 1,
+        "evidence_gap": 1,
+        "clarification": 1
+      },
+      "denominators": {
+        "questions": 8,
+        "taskSuccesses": 5,
+        "answersWithFindings": 5,
+        "validJudgeAssessments": 5,
+        "invalidJudgeAssessments": 0,
+        "answerable": 7,
+        "negative": 1,
+        "falseAbstentions": 2,
+        "conflicts": 0,
+        "citationFallbacks": 0
+      }
+    }
+  ],
+  "development": {
+    "rag": {
+      "observations": 24,
+      "independentQuestions": 24,
+      "taskSuccess": 0.375,
+      "retrievalRecall": 0.8245614035087719,
+      "evidenceCoverage": 0.7833333333333333,
+      "answerCompleteness": 0.5277777777777778,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 0.888888888888889,
+      "correctAbstention": 0.75,
+      "negativeDenominator": 4,
+      "falseAbstention": 0.16666666666666666,
+      "answerableDenominator": 18,
+      "conflictHandled": 0.5,
+      "latencyMs": {
+        "p50": 2007.976125000001,
+        "p95": 2924.677166999987
+      },
+      "modelRequests": 0.9583333333333334,
+      "toolCalls": 1,
+      "tokens": 1508.1666666666667,
+      "estimatedUsd": 0.0022254999999999996,
+      "iterations": 1,
+      "terminationReasons": {
+        "answered": 15,
+        "invalid_citation": 4,
+        "conflicting_evidence": 2,
+        "clarification": 1,
+        "empty_evidence": 1,
+        "answer_abstention": 1
+      }
+    },
+    "workflow": {
+      "observations": 24,
+      "independentQuestions": 24,
+      "taskSuccess": 0.5833333333333334,
+      "retrievalRecall": 0.8245614035087719,
+      "evidenceCoverage": 0.8583333333333332,
+      "answerCompleteness": 0.8,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 1,
+      "correctAbstention": 0.75,
+      "negativeDenominator": 4,
+      "falseAbstention": 0.1111111111111111,
+      "answerableDenominator": 18,
+      "conflictHandled": 1,
+      "latencyMs": {
+        "p50": 1972.4360419999866,
+        "p95": 2983.9613329999847
+      },
+      "modelRequests": 0.9583333333333334,
+      "toolCalls": 2.4583333333333335,
+      "tokens": 1855.6666666666667,
+      "estimatedUsd": 0.0025270625,
+      "iterations": 1,
+      "terminationReasons": {
+        "answered": 16,
+        "provider_error": 1,
+        "invalid_citation": 1,
+        "conflicting_evidence": 2,
+        "clarification": 1,
+        "empty_evidence": 1,
+        "answer_abstention": 2
+      }
+    },
+    "agent": {
+      "observations": 24,
+      "independentQuestions": 24,
+      "taskSuccess": 0.4583333333333333,
+      "retrievalRecall": 0.7368421052631579,
+      "evidenceCoverage": 0.7,
+      "answerCompleteness": 0.4444444444444444,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 1,
+      "correctAbstention": 1,
+      "negativeDenominator": 4,
+      "falseAbstention": 0.4444444444444444,
+      "answerableDenominator": 18,
+      "conflictHandled": 0.5,
+      "latencyMs": {
+        "p50": 4538.371875000012,
+        "p95": 6791.491624999995
+      },
+      "modelRequests": 2.375,
+      "toolCalls": 1.2083333333333333,
+      "tokens": 3124.2916666666665,
+      "estimatedUsd": 0.0042144687499999995,
+      "iterations": 1.75,
+      "terminationReasons": {
+        "answered": 10,
+        "empty_evidence": 3,
+        "provider_error": 3,
+        "invalid_citation": 3,
+        "conflicting_evidence": 1,
+        "clarification": 2,
+        "model_abstention": 2
+      }
+    },
+    "hybrid": {
+      "observations": 24,
+      "independentQuestions": 24,
+      "taskSuccess": 0.2916666666666667,
+      "retrievalRecall": 0.5789473684210527,
+      "evidenceCoverage": 0.55,
+      "answerCompleteness": 0.2166666666666667,
+      "citationValidity": 1,
+      "modelJudgedFindingSupport": 1,
+      "correctAbstention": 1,
+      "negativeDenominator": 4,
+      "falseAbstention": 0.7222222222222222,
+      "answerableDenominator": 18,
+      "conflictHandled": 0,
+      "latencyMs": {
+        "p50": 3274.75670800003,
+        "p95": 7234.807042
+      },
+      "modelRequests": 1.9166666666666667,
+      "toolCalls": 1,
+      "tokens": 2540.625,
+      "estimatedUsd": 0.00358734375,
+      "iterations": 1.5416666666666667,
+      "terminationReasons": {
+        "answered": 6,
+        "provider_error": 8,
+        "empty_evidence": 2,
+        "evidence_gap": 3,
+        "invalid_citation": 1,
+        "clarification": 2,
+        "model_abstention": 2
+      }
+    }
+  },
+  "reliability": {
+    "dev-reviewed-v2": {
+      "observations": 96,
+      "invalidJudgements": 11,
+      "judgeErrors": 0,
+      "providerTerminations": 12,
+      "toolTimeouts": 0,
+      "toolErrors": 0,
+      "recoveredToolFailures": 0,
+      "invalidToolAttempts": 0,
+      "duplicates": 0,
+      "budgetViolations": 0,
+      "deadlineOvershootsOver100ms": 0,
+      "accountingCorrections": 12
+    },
+    "diagnostic-dev-v3": {
+      "observations": 12,
+      "invalidJudgements": 0,
+      "judgeErrors": 0,
+      "providerTerminations": 0,
+      "toolTimeouts": 0,
+      "toolErrors": 0,
+      "recoveredToolFailures": 0,
+      "invalidToolAttempts": 0,
+      "duplicates": 0,
+      "budgetViolations": 0,
+      "deadlineOvershootsOver100ms": 0,
+      "accountingCorrections": 0
+    },
+    "heldout-reviewed-v2": {
+      "observations": 32,
+      "invalidJudgements": 4,
+      "judgeErrors": 0,
+      "providerTerminations": 0,
+      "toolTimeouts": 0,
+      "toolErrors": 0,
+      "recoveredToolFailures": 0,
+      "invalidToolAttempts": 0,
+      "duplicates": 0,
+      "budgetViolations": 0,
+      "deadlineOvershootsOver100ms": 0,
+      "accountingCorrections": 0
+    },
+    "repeat-dev-frozen-v1": {
+      "observations": 12,
+      "invalidJudgements": 1,
+      "judgeErrors": 0,
+      "providerTerminations": 0,
+      "toolTimeouts": 0,
+      "toolErrors": 0,
+      "recoveredToolFailures": 0,
+      "invalidToolAttempts": 0,
+      "duplicates": 0,
+      "budgetViolations": 0,
+      "deadlineOvershootsOver100ms": 0,
+      "accountingCorrections": 0
+    }
+  },
+  "repeats": [
+    {
+      "questionId": "rag-1",
+      "strategy": "rag",
+      "comparisonSource": "dev-reviewed-v2",
+      "comparable": true,
+      "scope": "Answer prompt/model/retriever unchanged; infrastructure logging changes remain",
+      "statusChanged": false,
+      "taskScoreChanged": false,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": true,
+      "afterTaskScore": true,
+      "beforeLatencyMs": 2740.058708,
+      "afterLatencyMs": 1262.8067079999998
+    },
+    {
+      "questionId": "rag-1",
+      "strategy": "workflow",
+      "comparisonSource": "dev-reviewed-v2",
+      "comparable": true,
+      "scope": "Answer prompt/model/retriever unchanged; infrastructure logging changes remain",
+      "statusChanged": false,
+      "taskScoreChanged": false,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": true,
+      "afterTaskScore": true,
+      "beforeLatencyMs": 1334.7412080000004,
+      "afterLatencyMs": 1409.1927500000002
+    },
+    {
+      "questionId": "rag-1",
+      "strategy": "agent",
+      "comparisonSource": null,
+      "comparable": false,
+      "scope": "Planner version changed; no within-version repeatability claim",
+      "statusChanged": null,
+      "taskScoreChanged": null,
+      "byteIdenticalAnswer": null,
+      "beforeTaskScore": null,
+      "afterTaskScore": true,
+      "beforeLatencyMs": null,
+      "afterLatencyMs": 2750.1009160000003
+    },
+    {
+      "questionId": "rag-1",
+      "strategy": "hybrid",
+      "comparisonSource": null,
+      "comparable": false,
+      "scope": "Planner version changed; no within-version repeatability claim",
+      "statusChanged": null,
+      "taskScoreChanged": null,
+      "byteIdenticalAnswer": null,
+      "beforeTaskScore": null,
+      "afterTaskScore": true,
+      "beforeLatencyMs": null,
+      "afterLatencyMs": 2940.527417000001
+    },
+    {
+      "questionId": "project-followup-1",
+      "strategy": "workflow",
+      "comparisonSource": "dev-reviewed-v2",
+      "comparable": true,
+      "scope": "Answer prompt/model/retriever unchanged; infrastructure logging changes remain",
+      "statusChanged": false,
+      "taskScoreChanged": false,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": false,
+      "afterTaskScore": false,
+      "beforeLatencyMs": 2585.166499999992,
+      "afterLatencyMs": 1887.2509580000005
+    },
+    {
+      "questionId": "project-followup-1",
+      "strategy": "agent",
+      "comparisonSource": "diagnostic-dev-v3",
+      "comparable": true,
+      "scope": "Final planner prompt/output limit; extraction helper refactor did not execute with verification off",
+      "statusChanged": false,
+      "taskScoreChanged": true,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": true,
+      "afterTaskScore": false,
+      "beforeLatencyMs": 4784.276458,
+      "afterLatencyMs": 3651.217292000001
+    },
+    {
+      "questionId": "project-followup-1",
+      "strategy": "hybrid",
+      "comparisonSource": "diagnostic-dev-v3",
+      "comparable": true,
+      "scope": "Final planner prompt/output limit; extraction helper refactor did not execute with verification off",
+      "statusChanged": false,
+      "taskScoreChanged": false,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": false,
+      "afterTaskScore": false,
+      "beforeLatencyMs": 3921.752833999999,
+      "afterLatencyMs": 4197.985083
+    },
+    {
+      "questionId": "project-followup-1",
+      "strategy": "rag",
+      "comparisonSource": "dev-reviewed-v2",
+      "comparable": true,
+      "scope": "Answer prompt/model/retriever unchanged; infrastructure logging changes remain",
+      "statusChanged": false,
+      "taskScoreChanged": false,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": false,
+      "afterTaskScore": false,
+      "beforeLatencyMs": 2071.6676669999724,
+      "afterLatencyMs": 1475.0806249999987
+    },
+    {
+      "questionId": "unknown-2",
+      "strategy": "agent",
+      "comparisonSource": null,
+      "comparable": false,
+      "scope": "Planner version changed; no within-version repeatability claim",
+      "statusChanged": null,
+      "taskScoreChanged": null,
+      "byteIdenticalAnswer": null,
+      "beforeTaskScore": null,
+      "afterTaskScore": false,
+      "beforeLatencyMs": null,
+      "afterLatencyMs": 2120.343915999998
+    },
+    {
+      "questionId": "unknown-2",
+      "strategy": "hybrid",
+      "comparisonSource": null,
+      "comparable": false,
+      "scope": "Planner version changed; no within-version repeatability claim",
+      "statusChanged": null,
+      "taskScoreChanged": null,
+      "byteIdenticalAnswer": null,
+      "beforeTaskScore": null,
+      "afterTaskScore": true,
+      "beforeLatencyMs": null,
+      "afterLatencyMs": 2554.2298329999976
+    },
+    {
+      "questionId": "unknown-2",
+      "strategy": "rag",
+      "comparisonSource": "dev-reviewed-v2",
+      "comparable": true,
+      "scope": "Answer prompt/model/retriever unchanged; infrastructure logging changes remain",
+      "statusChanged": false,
+      "taskScoreChanged": true,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": true,
+      "afterTaskScore": false,
+      "beforeLatencyMs": 1579.1198330000043,
+      "afterLatencyMs": 2456.3822500000024
+    },
+    {
+      "questionId": "unknown-2",
+      "strategy": "workflow",
+      "comparisonSource": "dev-reviewed-v2",
+      "comparable": true,
+      "scope": "Answer prompt/model/retriever unchanged; infrastructure logging changes remain",
+      "statusChanged": false,
+      "taskScoreChanged": false,
+      "byteIdenticalAnswer": false,
+      "beforeTaskScore": true,
+      "afterTaskScore": true,
+      "beforeLatencyMs": 1524.838958999957,
+      "afterLatencyMs": 3063.990708999998
+    }
+  ],
+  "policy": {
+    "selected": 4,
+    "audited": 3,
+    "inapplicable": 1,
+    "auditFailures": 0,
+    "flagged": 0,
+    "units": 6,
+    "changedAnswers": 0,
+    "conclusion": "No flagged actual audit: policies identical on the three applicable answers. Negative/false-positive behaviour was exercised only by offline fixtures; no empirical quality benefit established."
+  },
+  "costs": {
+    "estimatedUsd": 0.7227952500000008,
+    "conservativeReservedUsd": 2.840990249999998,
+    "authorizedCapUsd": 4,
+    "requestCap": 634,
+    "requests": 358,
+    "completions": 358,
+    "unknownCompletions": 0,
+    "unpricedCompletions": 0,
+    "statuses": {
+      "completed": 350,
+      "incomplete": 8
+    },
+    "byKind": {
+      "plan": {
+        "requests": 132,
+        "estimatedUsd": 0.18751050000000014
+      },
+      "answer": {
+        "requests": 119,
+        "estimatedUsd": 0.28293599999999997
+      },
+      "judge": {
+        "requests": 104,
+        "estimatedUsd": 0.2487885
+      },
+      "verify": {
+        "requests": 3,
+        "estimatedUsd": 0.00356025
+      }
+    }
+  },
+  "limits": "Strict fallible rubric, eight test questions in four paired families; no significance/equivalence/enterprise claims."
+}

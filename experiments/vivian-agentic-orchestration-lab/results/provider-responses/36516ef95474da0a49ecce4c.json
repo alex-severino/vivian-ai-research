@@ -1,0 +1,26 @@
+{
+  "requestId": "36516ef95474da0a49ecce4c",
+  "responseId": "resp_0da0aa66e811cecb016b1486786f8c87d2a3c1d431eedce9bb",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1720,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 58,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1778
+  },
+  "costUsd": 0.001551,
+  "maximumUsd": 0.009939,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"Manual edits are discouraged because they’re inefficient, error-prone, hard to reproduce, and weaken provenance.\",\"subgoals\":[\"State the main reasons\",\"Mention fallback if unavoidable\"],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

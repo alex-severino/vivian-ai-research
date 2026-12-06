@@ -1,0 +1,26 @@
+{
+  "requestId": "5bd8d030f3a51f308430b8f8",
+  "responseId": "resp_0bc8d9c87486e7af016b1486aeaef487d2b29060a7330c6c1b",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1217,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 155,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1372
+  },
+  "costUsd": 0.00161025,
+  "maximumUsd": 0.007794,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"Photo Rag weighs 308 gsm and is 100% cotton.\",\"findings\":[{\"text\":\"Photo Rag specifications include a weight of 308 gsm.\",\"citations\":[{\"passageId\":\"gc-fine-art-papers#photo-rag\",\"excerpt\":\"Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\"}]},{\"text\":\"Photo Rag is composed of 100% cotton.\",\"citations\":[{\"passageId\":\"gc-fine-art-papers#photo-rag\",\"excerpt\":\"Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}

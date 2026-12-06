@@ -1,0 +1,26 @@
+{
+  "requestId": "8138c5a5f72b2dd70f7bc7f4",
+  "responseId": "resp_0e95f119578cd903016b1485c47ca087d290475f90aa22280d",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1064,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 154,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1218
+  },
+  "costUsd": 0.001491,
+  "maximumUsd": 0.007365,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"rag-2-r1\",\"met\":true,\"answerQuote\":\"Photo Rag is not specified here as 300 gsm; the published specification says 308 gsm.\",\"evidenceQuotes\":[{\"passageId\":\"gc-fine-art-papers#photo-rag\",\"excerpt\":\"Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding that Photo Rag’s published specification is 308 gsm is directly stated in the cited passage.\"}],\"summary\":\"The answer matches the evidence and correctly corrects 300 gsm to 308 gsm.\"}",
+  "incompleteDetails": null
+}

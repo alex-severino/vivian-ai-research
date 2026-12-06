@@ -1,0 +1,26 @@
+{
+  "requestId": "0e1115c1d0d2033d56eced34",
+  "responseId": "resp_013c8a7d3f44588a016b14863436f887d2ae4d6fa7230bc171",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1141,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 145,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1286
+  },
+  "costUsd": 0.00150825,
+  "maximumUsd": 0.00752925,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"The studio publishes a print resolution of 5760 × 1440 DPI for its Epson SureColor P700 printer.\",\"findings\":[{\"text\":\"The Epson SureColor P700 specifications list a print resolution of 5760 × 1440 DPI.\",\"citations\":[{\"passageId\":\"gc-inks-and-printers#epson-surecolor-p700\",\"excerpt\":\"Specifications: Maximum print size: A3; Print resolution: 5760 × 1440 DPI; Technology: Epson MicroPiezo AMC; Ink technology: UltraChrome PRO10; Ink archival life: up to 400 years.\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}

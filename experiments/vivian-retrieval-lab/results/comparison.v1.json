@@ -1,0 +1,2133 @@
+{
+  "status": "provisional; draft labels",
+  "scope": "development only",
+  "inputResultHashes": {
+    "full-dev-baseline-v1": "a8246fa5328c62bc2d6d5f273d0084a8bf34ab59dbc013230c17a084145d79d9",
+    "canonical-score-fix-dev-v1": "9804bdef06ffea618b0e40df4e5cb3354cd4c9da1de986d04493ec08c764fd66"
+  },
+  "receipt": {
+    "verification": "passed",
+    "approvedMaximumUsd": 0.5,
+    "estimatedUsd": 0.011266819999999988,
+    "conservativeReservedUsd": 0.2594153599999995,
+    "usageByKind": {
+      "embedding": {
+        "calls": 576,
+        "estimatedUsd": 0.0001143199999999999
+      },
+      "rerank": {
+        "calls": 192,
+        "estimatedUsd": 0
+      },
+      "rewrite": {
+        "calls": 96,
+        "estimatedUsd": 0.011152500000000003
+      }
+    },
+    "originalHashesVerified": 20,
+    "baselineObservations": 576,
+    "correctionObservations": 96,
+    "heldOutExecutions": 0,
+    "draftQuestions": 60,
+    "reviewedQuestions": 0,
+    "baselineWallMs": 226733.250917,
+    "correctionWallMs": 17482.450167,
+    "canonicalRankingDifferences": [],
+    "notes": [
+      "Cost is an estimate from observed API usage and recorded prices, not an invoice.",
+      "Canonical baseline abstention defect is corrected only in the separately named correction run.",
+      "Original source files and results remain preserved; scores and labels are not silently rewritten.",
+      "Local execution: HF_HUB_OFFLINE=1, OMP_NUM_THREADS=2, TOKENIZERS_PARALLELISM=false; pretrained files already downloaded."
+    ]
+  },
+  "strategies": {
+    "lexical": {
+      "source": "full-dev-baseline-v1",
+      "summary": {
+        "observations": 96,
+        "errors": 0,
+        "answerable": 80,
+        "unanswerable": 16,
+        "metrics": {
+          "1": {
+            "precision": 0.6,
+            "recall": 0.4708333333333334,
+            "hitRate": 0.6,
+            "mrr": 0.6,
+            "ndcg": 0.6
+          },
+          "3": {
+            "precision": 0.3583333333333331,
+            "recall": 0.7479166666666667,
+            "hitRate": 0.875,
+            "mrr": 0.7333333333333333,
+            "ndcg": 0.7011314643742871
+          },
+          "5": {
+            "precision": 0.22499999999999978,
+            "recall": 0.76875,
+            "hitRate": 0.875,
+            "mrr": 0.7333333333333333,
+            "ndcg": 0.7110272241964075
+          },
+          "8": {
+            "precision": 0.140625,
+            "recall": 0.76875,
+            "hitRate": 0.875,
+            "mrr": 0.7333333333333333,
+            "ndcg": 0.7110272241964075
+          }
+        },
+        "latencyMs": {
+          "p50": 0.1431670000019949,
+          "p95": 0.30741600001056213
+        },
+        "estimatedUsd": {
+          "totalKnown": 0,
+          "unpricedQueries": 0
+        },
+        "negatives": {
+          "irrelevantEvidenceRate": 1,
+          "correctAbstentionRate": 0
+        },
+        "answerableFalseAbstentionRate": 0
+      },
+      "categories": {
+        "keyword": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.75,
+              "recall": 0.6875,
+              "hitRate": 0.75,
+              "mrr": 0.75,
+              "ndcg": 0.75
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.8541666666666666,
+              "ndcg": 0.8696455513375022
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.8541666666666666,
+              "ndcg": 0.8696455513375022
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.8541666666666666,
+              "ndcg": 0.8696455513375022
+            }
+          },
+          "latencyMs": {
+            "p50": 0.17933300000731833,
+            "p95": 0.2650420000000082
+          },
+          "estimatedUsd": {
+            "totalKnown": 0,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "paraphrase": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.375,
+              "recall": 0.25,
+              "hitRate": 0.375,
+              "mrr": 0.375,
+              "ndcg": 0.375
+            },
+            "3": {
+              "precision": 0.2916666666666667,
+              "recall": 0.5625,
+              "hitRate": 0.625,
+              "mrr": 0.5,
+              "ndcg": 0.4921879187442733
+            },
+            "5": {
+              "precision": 0.175,
+              "recall": 0.5625,
+              "hitRate": 0.625,
+              "mrr": 0.5,
+              "ndcg": 0.4921879187442733
+            },
+            "8": {
+              "precision": 0.109375,
+              "recall": 0.5625,
+              "hitRate": 0.625,
+              "mrr": 0.5,
+              "ndcg": 0.4921879187442733
+            }
+          },
+          "latencyMs": {
+            "p50": 0.12524999998277053,
+            "p95": 0.3277079999970738
+          },
+          "estimatedUsd": {
+            "totalKnown": 0,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "identifiers": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            }
+          },
+          "latencyMs": {
+            "p50": 0.12070800000219606,
+            "p95": 0.2887090000003809
+          },
+          "estimatedUsd": {
+            "totalKnown": 0,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "ambiguous": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.375,
+              "recall": 0.22916666666666666,
+              "hitRate": 0.375,
+              "mrr": 0.375,
+              "ndcg": 0.375
+            },
+            "3": {
+              "precision": 0.29166666666666663,
+              "recall": 0.5208333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.5625,
+              "ndcg": 0.46521258123001674
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.5625,
+              "hitRate": 0.75,
+              "mrr": 0.5625,
+              "ndcg": 0.48790530529718584
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.5625,
+              "hitRate": 0.75,
+              "mrr": 0.5625,
+              "ndcg": 0.48790530529718584
+            }
+          },
+          "latencyMs": {
+            "p50": 0.08804200000304263,
+            "p95": 0.18995800000266172
+          },
+          "estimatedUsd": {
+            "totalKnown": 0,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "multi_passage": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.5,
+              "recall": 0.25,
+              "hitRate": 0.5,
+              "mrr": 0.5,
+              "ndcg": 0.5
+            },
+            "3": {
+              "precision": 0.5416666666666666,
+              "recall": 0.78125,
+              "hitRate": 1,
+              "mrr": 0.75,
+              "ndcg": 0.7003319384185744
+            },
+            "5": {
+              "precision": 0.3500000000000001,
+              "recall": 0.84375,
+              "hitRate": 1,
+              "mrr": 0.75,
+              "ndcg": 0.7271180134620061
+            },
+            "8": {
+              "precision": 0.21875,
+              "recall": 0.84375,
+              "hitRate": 1,
+              "mrr": 0.75,
+              "ndcg": 0.7271180134620061
+            }
+          },
+          "latencyMs": {
+            "p50": 0.21629199999733828,
+            "p95": 0.32924999999522697
+          },
+          "estimatedUsd": {
+            "totalKnown": 0,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "unanswerable": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 0,
+          "unanswerable": 16,
+          "metrics": {
+            "1": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "3": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "5": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "8": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            }
+          },
+          "latencyMs": {
+            "p50": 0.15708300002734177,
+            "p95": 0.30741600001056213
+          },
+          "estimatedUsd": {
+            "totalKnown": 0,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": 1,
+            "correctAbstentionRate": 0
+          },
+          "answerableFalseAbstentionRate": null
+        }
+      }
+    },
+    "semantic": {
+      "source": "full-dev-baseline-v1",
+      "summary": {
+        "observations": 96,
+        "errors": 0,
+        "answerable": 80,
+        "unanswerable": 16,
+        "metrics": {
+          "1": {
+            "precision": 0.725,
+            "recall": 0.575,
+            "hitRate": 0.725,
+            "mrr": 0.725,
+            "ndcg": 0.725
+          },
+          "3": {
+            "precision": 0.3749999999999998,
+            "recall": 0.7833333333333333,
+            "hitRate": 0.9,
+            "mrr": 0.8,
+            "ndcg": 0.7644139400505326
+          },
+          "5": {
+            "precision": 0.2499999999999997,
+            "recall": 0.8416666666666668,
+            "hitRate": 0.95,
+            "mrr": 0.81125,
+            "ndcg": 0.791113294879967
+          },
+          "8": {
+            "precision": 0.165625,
+            "recall": 0.8666666666666668,
+            "hitRate": 0.95,
+            "mrr": 0.81125,
+            "ndcg": 0.8026785265414356
+          }
+        },
+        "latencyMs": {
+          "p50": 170.16562500000146,
+          "p95": 248.2027090000047
+        },
+        "estimatedUsd": {
+          "totalKnown": 0.000019120000000000013,
+          "unpricedQueries": 0
+        },
+        "negatives": {
+          "irrelevantEvidenceRate": 0.375,
+          "correctAbstentionRate": 0.625
+        },
+        "answerableFalseAbstentionRate": 0.025
+      },
+      "categories": {
+        "keyword": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            }
+          },
+          "latencyMs": {
+            "p50": 169.49283400000058,
+            "p95": 2524.9532919999997
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000232,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "paraphrase": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.75,
+              "recall": 0.5625,
+              "hitRate": 0.75,
+              "mrr": 0.75,
+              "ndcg": 0.75
+            },
+            "3": {
+              "precision": 0.3749999999999999,
+              "recall": 0.8125,
+              "hitRate": 1,
+              "mrr": 0.8541666666666667,
+              "ndcg": 0.7704747169356378
+            },
+            "5": {
+              "precision": 0.25000000000000006,
+              "recall": 0.875,
+              "hitRate": 1,
+              "mrr": 0.8541666666666667,
+              "ndcg": 0.8001244310318
+            },
+            "8": {
+              "precision": 0.171875,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.8541666666666667,
+              "ndcg": 0.8243027314839588
+            }
+          },
+          "latencyMs": {
+            "p50": 169.83708399999887,
+            "p95": 237.36704199999804
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000396,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "identifiers": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.875,
+              "recall": 0.8125,
+              "hitRate": 0.875,
+              "mrr": 0.875,
+              "ndcg": 0.875
+            },
+            "3": {
+              "precision": 0.37499999999999994,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9493587733610138
+            },
+            "5": {
+              "precision": 0.22500000000000006,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9493587733610138
+            },
+            "8": {
+              "precision": 0.140625,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9493587733610138
+            }
+          },
+          "latencyMs": {
+            "p50": 160.9880000000121,
+            "p95": 231.8122919999878
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000388,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "ambiguous": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.25,
+              "recall": 0.1875,
+              "hitRate": 0.25,
+              "mrr": 0.25,
+              "ndcg": 0.25
+            },
+            "3": {
+              "precision": 0.20833333333333334,
+              "recall": 0.35416666666666663,
+              "hitRate": 0.5,
+              "mrr": 0.35416666666666663,
+              "ndcg": 0.32768652128074
+            },
+            "5": {
+              "precision": 0.19999999999999998,
+              "recall": 0.5208333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.41041666666666665,
+              "ndcg": 0.413037474765645
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.5208333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.41041666666666665,
+              "ndcg": 0.413037474765645
+            }
+          },
+          "latencyMs": {
+            "p50": 173.71600000000035,
+            "p95": 300.8104999999923
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0000019200000000000003,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.125
+        },
+        "multi_passage": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.75,
+              "recall": 0.375,
+              "hitRate": 0.75,
+              "mrr": 0.75,
+              "ndcg": 0.75
+            },
+            "3": {
+              "precision": 0.5833333333333334,
+              "recall": 0.8125,
+              "hitRate": 1,
+              "mrr": 0.8541666666666667,
+              "ndcg": 0.7962703565342023
+            },
+            "5": {
+              "precision": 0.3750000000000001,
+              "recall": 0.875,
+              "hitRate": 1,
+              "mrr": 0.8541666666666667,
+              "ndcg": 0.8147664631003065
+            },
+            "8": {
+              "precision": 0.265625,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.8541666666666667,
+              "ndcg": 0.8484143209554912
+            }
+          },
+          "latencyMs": {
+            "p50": 170.08474999999453,
+            "p95": 248.2027090000047
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000408,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "unanswerable": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 0,
+          "unanswerable": 16,
+          "metrics": {
+            "1": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "3": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "5": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "8": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            }
+          },
+          "latencyMs": {
+            "p50": 169.74183400000038,
+            "p95": 201.5347080000065
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000296,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": 0.375,
+            "correctAbstentionRate": 0.625
+          },
+          "answerableFalseAbstentionRate": null
+        }
+      }
+    },
+    "hybrid": {
+      "source": "full-dev-baseline-v1",
+      "summary": {
+        "observations": 96,
+        "errors": 0,
+        "answerable": 80,
+        "unanswerable": 16,
+        "metrics": {
+          "1": {
+            "precision": 0.775,
+            "recall": 0.5958333333333333,
+            "hitRate": 0.775,
+            "mrr": 0.775,
+            "ndcg": 0.775
+          },
+          "3": {
+            "precision": 0.3749999999999998,
+            "recall": 0.7854166666666667,
+            "hitRate": 0.9,
+            "mrr": 0.8333333333333333,
+            "ndcg": 0.7837020232391135
+          },
+          "5": {
+            "precision": 0.23999999999999977,
+            "recall": 0.8229166666666667,
+            "hitRate": 0.9,
+            "mrr": 0.8333333333333333,
+            "ndcg": 0.7986262737978904
+          },
+          "8": {
+            "precision": 0.165625,
+            "recall": 0.8854166666666667,
+            "hitRate": 0.95,
+            "mrr": 0.8400297619047621,
+            "ndcg": 0.823360498883124
+          }
+        },
+        "latencyMs": {
+          "p50": 174.59583399999246,
+          "p95": 214.72912499999984
+        },
+        "estimatedUsd": {
+          "totalKnown": 0.000019040000000000018,
+          "unpricedQueries": 0
+        },
+        "negatives": {
+          "irrelevantEvidenceRate": 1,
+          "correctAbstentionRate": 0.625
+        },
+        "answerableFalseAbstentionRate": 0.025
+      },
+      "categories": {
+        "keyword": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.875,
+              "recall": 0.8125,
+              "hitRate": 0.875,
+              "mrr": 0.875,
+              "ndcg": 0.875
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9321455513375022
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9321455513375022
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9321455513375022
+            }
+          },
+          "latencyMs": {
+            "p50": 178.7560419999936,
+            "p95": 710.4213329999998
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000232,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "paraphrase": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.4375,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.3333333333333333,
+              "recall": 0.6875,
+              "hitRate": 0.75,
+              "mrr": 0.6875,
+              "ndcg": 0.6454747169356378
+            },
+            "5": {
+              "precision": 0.22500000000000003,
+              "recall": 0.75,
+              "hitRate": 0.75,
+              "mrr": 0.6875,
+              "ndcg": 0.6784832322572119
+            },
+            "8": {
+              "precision": 0.15625,
+              "recall": 0.875,
+              "hitRate": 0.875,
+              "mrr": 0.7053571428571428,
+              "ndcg": 0.7201498989238784
+            }
+          },
+          "latencyMs": {
+            "p50": 170.50783300001058,
+            "p95": 249.5392920000013
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000396,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "identifiers": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            },
+            "5": {
+              "precision": 0.22500000000000006,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9931059945699483
+            },
+            "8": {
+              "precision": 0.140625,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9931059945699483
+            }
+          },
+          "latencyMs": {
+            "p50": 171.66754100000253,
+            "p95": 192.4295829999901
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000388,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "ambiguous": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.41666666666666663,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.33333333333333337,
+              "recall": 0.5833333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6666666666666666,
+              "ndcg": 0.5756002769106245
+            },
+            "5": {
+              "precision": 0.2,
+              "recall": 0.5833333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6666666666666666,
+              "ndcg": 0.5756002769106245
+            },
+            "8": {
+              "precision": 0.15625,
+              "recall": 0.7083333333333333,
+              "hitRate": 0.875,
+              "mrr": 0.6822916666666666,
+              "ndcg": 0.6239568778149422
+            }
+          },
+          "latencyMs": {
+            "p50": 168.00229200000467,
+            "p95": 199.06783299997915
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0000019200000000000003,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.125
+        },
+        "multi_passage": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.75,
+              "recall": 0.375,
+              "hitRate": 0.75,
+              "mrr": 0.75,
+              "ndcg": 0.75
+            },
+            "3": {
+              "precision": 0.5416666666666666,
+              "recall": 0.78125,
+              "hitRate": 1,
+              "mrr": 0.875,
+              "ndcg": 0.7870102388707332
+            },
+            "5": {
+              "precision": 0.3500000000000001,
+              "recall": 0.84375,
+              "hitRate": 1,
+              "mrr": 0.875,
+              "ndcg": 0.8137963139141651
+            },
+            "8": {
+              "precision": 0.25,
+              "recall": 0.90625,
+              "hitRate": 1,
+              "mrr": 0.875,
+              "ndcg": 0.8474441717693496
+            }
+          },
+          "latencyMs": {
+            "p50": 173.64037499998813,
+            "p95": 199.642875000005
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000408,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "unanswerable": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 0,
+          "unanswerable": 16,
+          "metrics": {
+            "1": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "3": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "5": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "8": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            }
+          },
+          "latencyMs": {
+            "p50": 176.39370800000324,
+            "p95": 219.81533300000592
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000288,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": 1,
+            "correctAbstentionRate": 0.625
+          },
+          "answerableFalseAbstentionRate": null
+        }
+      }
+    },
+    "hybrid-canonical": {
+      "source": "canonical-score-fix-dev-v1",
+      "summary": {
+        "observations": 96,
+        "errors": 0,
+        "answerable": 80,
+        "unanswerable": 16,
+        "metrics": {
+          "1": {
+            "precision": 0.75,
+            "recall": 0.5708333333333333,
+            "hitRate": 0.75,
+            "mrr": 0.75,
+            "ndcg": 0.75
+          },
+          "3": {
+            "precision": 0.3749999999999998,
+            "recall": 0.7854166666666667,
+            "hitRate": 0.9,
+            "mrr": 0.8208333333333332,
+            "ndcg": 0.7704613065358094
+          },
+          "5": {
+            "precision": 0.23999999999999977,
+            "recall": 0.8229166666666667,
+            "hitRate": 0.9,
+            "mrr": 0.8208333333333332,
+            "ndcg": 0.7853855570945861
+          },
+          "8": {
+            "precision": 0.1625,
+            "recall": 0.8729166666666668,
+            "hitRate": 0.925,
+            "mrr": 0.825,
+            "ndcg": 0.8058559684337554
+          }
+        },
+        "latencyMs": {
+          "p50": 172.85145899999998,
+          "p95": 223.70650000000023
+        },
+        "estimatedUsd": {
+          "totalKnown": 0.000019040000000000018,
+          "unpricedQueries": 0
+        },
+        "negatives": {
+          "irrelevantEvidenceRate": 1,
+          "correctAbstentionRate": 0.625
+        },
+        "answerableFalseAbstentionRate": 0.025
+      },
+      "categories": {
+        "keyword": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.875,
+              "recall": 0.8125,
+              "hitRate": 0.875,
+              "mrr": 0.875,
+              "ndcg": 0.875
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9321455513375022
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9321455513375022
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 0.9375,
+              "ndcg": 0.9321455513375022
+            }
+          },
+          "latencyMs": {
+            "p50": 173.76783299999988,
+            "p95": 438.194583
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000232,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "paraphrase": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.4375,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.3333333333333333,
+              "recall": 0.6875,
+              "hitRate": 0.75,
+              "mrr": 0.6875,
+              "ndcg": 0.6454747169356378
+            },
+            "5": {
+              "precision": 0.22500000000000003,
+              "recall": 0.75,
+              "hitRate": 0.75,
+              "mrr": 0.6875,
+              "ndcg": 0.6784832322572119
+            },
+            "8": {
+              "precision": 0.15625,
+              "recall": 0.875,
+              "hitRate": 0.875,
+              "mrr": 0.7083333333333334,
+              "ndcg": 0.7230091306457145
+            }
+          },
+          "latencyMs": {
+            "p50": 172.85145899999998,
+            "p95": 220.58237499999996
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000396,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "identifiers": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            },
+            "5": {
+              "precision": 0.22500000000000006,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9931059945699483
+            },
+            "8": {
+              "precision": 0.140625,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9931059945699483
+            }
+          },
+          "latencyMs": {
+            "p50": 167.76133300000038,
+            "p95": 198.21354100000008
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000388,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "ambiguous": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.5,
+              "recall": 0.29166666666666663,
+              "hitRate": 0.5,
+              "mrr": 0.5,
+              "ndcg": 0.5
+            },
+            "3": {
+              "precision": 0.33333333333333337,
+              "recall": 0.5833333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6041666666666666,
+              "ndcg": 0.5294664961070568
+            },
+            "5": {
+              "precision": 0.2,
+              "recall": 0.5833333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6041666666666666,
+              "ndcg": 0.5294664961070568
+            },
+            "8": {
+              "precision": 0.140625,
+              "recall": 0.6458333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6041666666666666,
+              "ndcg": 0.5536447965592157
+            }
+          },
+          "latencyMs": {
+            "p50": 162.4526249999999,
+            "p95": 223.70650000000023
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0000019200000000000003,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.125
+        },
+        "multi_passage": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.75,
+              "recall": 0.375,
+              "hitRate": 0.75,
+              "mrr": 0.75,
+              "ndcg": 0.75
+            },
+            "3": {
+              "precision": 0.5416666666666666,
+              "recall": 0.78125,
+              "hitRate": 1,
+              "mrr": 0.875,
+              "ndcg": 0.7669404361577801
+            },
+            "5": {
+              "precision": 0.3500000000000001,
+              "recall": 0.84375,
+              "hitRate": 1,
+              "mrr": 0.875,
+              "ndcg": 0.793726511201212
+            },
+            "8": {
+              "precision": 0.25,
+              "recall": 0.90625,
+              "hitRate": 1,
+              "mrr": 0.875,
+              "ndcg": 0.8273743690563964
+            }
+          },
+          "latencyMs": {
+            "p50": 181.3857079999998,
+            "p95": 363.1969169999993
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000408,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "unanswerable": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 0,
+          "unanswerable": 16,
+          "metrics": {
+            "1": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "3": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "5": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "8": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            }
+          },
+          "latencyMs": {
+            "p50": 179.24266699999953,
+            "p95": 220.38995799999975
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000288,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": 1,
+            "correctAbstentionRate": 0.625
+          },
+          "answerableFalseAbstentionRate": null
+        }
+      }
+    },
+    "rerank": {
+      "source": "full-dev-baseline-v1",
+      "summary": {
+        "observations": 96,
+        "errors": 0,
+        "answerable": 80,
+        "unanswerable": 16,
+        "metrics": {
+          "1": {
+            "precision": 0.725,
+            "recall": 0.5583333333333333,
+            "hitRate": 0.725,
+            "mrr": 0.725,
+            "ndcg": 0.725
+          },
+          "3": {
+            "precision": 0.34999999999999976,
+            "recall": 0.7479166666666667,
+            "hitRate": 0.875,
+            "mrr": 0.8,
+            "ndcg": 0.7438179074401272
+          },
+          "5": {
+            "precision": 0.2399999999999997,
+            "recall": 0.8166666666666668,
+            "hitRate": 0.925,
+            "mrr": 0.81125,
+            "ndcg": 0.7751752531079921
+          },
+          "8": {
+            "precision": 0.159375,
+            "recall": 0.8604166666666668,
+            "hitRate": 0.95,
+            "mrr": 0.8148214285714286,
+            "ndcg": 0.792221939445047
+          }
+        },
+        "latencyMs": {
+          "p50": 317.3297079999902,
+          "p95": 441.10695800000394
+        },
+        "estimatedUsd": {
+          "totalKnown": 0.000019040000000000018,
+          "unpricedQueries": 0
+        },
+        "negatives": {
+          "irrelevantEvidenceRate": 1,
+          "correctAbstentionRate": 1
+        },
+        "answerableFalseAbstentionRate": 0.35
+      },
+      "categories": {
+        "keyword": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            }
+          },
+          "latencyMs": {
+            "p50": 335.76787499999955,
+            "p95": 2647.357333
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000232,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.125
+        },
+        "paraphrase": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.375,
+              "recall": 0.25,
+              "hitRate": 0.375,
+              "mrr": 0.375,
+              "ndcg": 0.375
+            },
+            "3": {
+              "precision": 0.25,
+              "recall": 0.5625,
+              "hitRate": 0.625,
+              "mrr": 0.5,
+              "ndcg": 0.4843758374885467
+            },
+            "5": {
+              "precision": 0.17500000000000002,
+              "recall": 0.625,
+              "hitRate": 0.75,
+              "mrr": 0.525,
+              "ndcg": 0.5140255515847086
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.75,
+              "hitRate": 0.875,
+              "mrr": 0.5428571428571429,
+              "ndcg": 0.5556922182513753
+            }
+          },
+          "latencyMs": {
+            "p50": 349.15616699999373,
+            "p95": 497.16975000000093
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000396,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.75
+        },
+        "identifiers": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            },
+            "5": {
+              "precision": 0.22500000000000006,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9915972986637638
+            },
+            "8": {
+              "precision": 0.140625,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9915972986637638
+            }
+          },
+          "latencyMs": {
+            "p50": 294.8792920000051,
+            "p95": 430.9626669999998
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000388,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "ambiguous": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.35416666666666663,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.29166666666666663,
+              "recall": 0.5208333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6875,
+              "ndcg": 0.5294664961070568
+            },
+            "5": {
+              "precision": 0.225,
+              "recall": 0.6458333333333333,
+              "hitRate": 0.875,
+              "mrr": 0.71875,
+              "ndcg": 0.5954835267502046
+            },
+            "8": {
+              "precision": 0.15625,
+              "recall": 0.7083333333333333,
+              "hitRate": 0.875,
+              "mrr": 0.71875,
+              "ndcg": 0.622784456352475
+            }
+          },
+          "latencyMs": {
+            "p50": 284.6730830000015,
+            "p95": 441.10695800000394
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0000019200000000000003,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.625
+        },
+        "multi_passage": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.3125,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.5416666666666666,
+              "recall": 0.78125,
+              "hitRate": 1,
+              "mrr": 0.8125,
+              "ndcg": 0.748688539322892
+            },
+            "5": {
+              "precision": 0.3750000000000001,
+              "recall": 0.875,
+              "hitRate": 1,
+              "mrr": 0.8125,
+              "ndcg": 0.7964905564002137
+            },
+            "8": {
+              "precision": 0.25,
+              "recall": 0.90625,
+              "hitRate": 1,
+              "mrr": 0.8125,
+              "ndcg": 0.8127563918165511
+            }
+          },
+          "latencyMs": {
+            "p50": 323.72550000000047,
+            "p95": 486.74720800001523
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000408,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.25
+        },
+        "unanswerable": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 0,
+          "unanswerable": 16,
+          "metrics": {
+            "1": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "3": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "5": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "8": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            }
+          },
+          "latencyMs": {
+            "p50": 220.1325419999921,
+            "p95": 382.6096660000039
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00000288,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": 1,
+            "correctAbstentionRate": 1
+          },
+          "answerableFalseAbstentionRate": null
+        }
+      }
+    },
+    "rewrite-rerank": {
+      "source": "full-dev-baseline-v1",
+      "summary": {
+        "observations": 96,
+        "errors": 0,
+        "answerable": 80,
+        "unanswerable": 16,
+        "metrics": {
+          "1": {
+            "precision": 0.725,
+            "recall": 0.5583333333333333,
+            "hitRate": 0.725,
+            "mrr": 0.725,
+            "ndcg": 0.725
+          },
+          "3": {
+            "precision": 0.34999999999999976,
+            "recall": 0.7479166666666667,
+            "hitRate": 0.875,
+            "mrr": 0.8,
+            "ndcg": 0.7438179074401272
+          },
+          "5": {
+            "precision": 0.2399999999999997,
+            "recall": 0.8166666666666668,
+            "hitRate": 0.925,
+            "mrr": 0.81125,
+            "ndcg": 0.7751752531079921
+          },
+          "8": {
+            "precision": 0.159375,
+            "recall": 0.8604166666666668,
+            "hitRate": 0.95,
+            "mrr": 0.8148214285714286,
+            "ndcg": 0.792221939445047
+          }
+        },
+        "latencyMs": {
+          "p50": 1428.1175420000218,
+          "p95": 1729.1250829999917
+        },
+        "estimatedUsd": {
+          "totalKnown": 0.011171539999999985,
+          "unpricedQueries": 0
+        },
+        "negatives": {
+          "irrelevantEvidenceRate": 1,
+          "correctAbstentionRate": 1
+        },
+        "answerableFalseAbstentionRate": 0.35
+      },
+      "categories": {
+        "keyword": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            },
+            "5": {
+              "precision": 0.20000000000000004,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.97827933214107
+            }
+          },
+          "latencyMs": {
+            "p50": 1422.9420420000097,
+            "p95": 3699.4299159999973
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0016433200000000002,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.125
+        },
+        "paraphrase": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.375,
+              "recall": 0.25,
+              "hitRate": 0.375,
+              "mrr": 0.375,
+              "ndcg": 0.375
+            },
+            "3": {
+              "precision": 0.25,
+              "recall": 0.5625,
+              "hitRate": 0.625,
+              "mrr": 0.5,
+              "ndcg": 0.4843758374885467
+            },
+            "5": {
+              "precision": 0.17500000000000002,
+              "recall": 0.625,
+              "hitRate": 0.75,
+              "mrr": 0.525,
+              "ndcg": 0.5140255515847086
+            },
+            "8": {
+              "precision": 0.125,
+              "recall": 0.75,
+              "hitRate": 0.875,
+              "mrr": 0.5428571428571429,
+              "ndcg": 0.5556922182513753
+            }
+          },
+          "latencyMs": {
+            "p50": 1450.6701669999748,
+            "p95": 1731.6411670000016
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.00205446,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.75
+        },
+        "identifiers": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 1,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 1
+            },
+            "3": {
+              "precision": 0.33333333333333326,
+              "recall": 0.9375,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9782793321410699
+            },
+            "5": {
+              "precision": 0.22500000000000006,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9915972986637638
+            },
+            "8": {
+              "precision": 0.140625,
+              "recall": 1,
+              "hitRate": 1,
+              "mrr": 1,
+              "ndcg": 0.9915972986637638
+            }
+          },
+          "latencyMs": {
+            "p50": 1362.4712090000103,
+            "p95": 1616.3127499999828
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0020123800000000002,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0
+        },
+        "ambiguous": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.35416666666666663,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.29166666666666663,
+              "recall": 0.5208333333333333,
+              "hitRate": 0.75,
+              "mrr": 0.6875,
+              "ndcg": 0.5294664961070568
+            },
+            "5": {
+              "precision": 0.225,
+              "recall": 0.6458333333333333,
+              "hitRate": 0.875,
+              "mrr": 0.71875,
+              "ndcg": 0.5954835267502046
+            },
+            "8": {
+              "precision": 0.15625,
+              "recall": 0.7083333333333333,
+              "hitRate": 0.875,
+              "mrr": 0.71875,
+              "ndcg": 0.622784456352475
+            }
+          },
+          "latencyMs": {
+            "p50": 1456.4105839999975,
+            "p95": 1729.1250829999917
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0015379200000000001,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.625
+        },
+        "multi_passage": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 16,
+          "unanswerable": 0,
+          "metrics": {
+            "1": {
+              "precision": 0.625,
+              "recall": 0.3125,
+              "hitRate": 0.625,
+              "mrr": 0.625,
+              "ndcg": 0.625
+            },
+            "3": {
+              "precision": 0.5416666666666666,
+              "recall": 0.78125,
+              "hitRate": 1,
+              "mrr": 0.8125,
+              "ndcg": 0.748688539322892
+            },
+            "5": {
+              "precision": 0.3750000000000001,
+              "recall": 0.875,
+              "hitRate": 1,
+              "mrr": 0.8125,
+              "ndcg": 0.7964905564002137
+            },
+            "8": {
+              "precision": 0.25,
+              "recall": 0.90625,
+              "hitRate": 1,
+              "mrr": 0.8125,
+              "ndcg": 0.8127563918165511
+            }
+          },
+          "latencyMs": {
+            "p50": 1475.1844160000037,
+            "p95": 1696.1942500000005
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0021070800000000003,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": null,
+            "correctAbstentionRate": null
+          },
+          "answerableFalseAbstentionRate": 0.25
+        },
+        "unanswerable": {
+          "observations": 16,
+          "errors": 0,
+          "answerable": 0,
+          "unanswerable": 16,
+          "metrics": {
+            "1": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "3": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "5": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            },
+            "8": {
+              "precision": null,
+              "recall": null,
+              "hitRate": null,
+              "mrr": null,
+              "ndcg": null
+            }
+          },
+          "latencyMs": {
+            "p50": 1356.225207999989,
+            "p95": 1789.8245830000087
+          },
+          "estimatedUsd": {
+            "totalKnown": 0.0018163800000000005,
+            "unpricedQueries": 0
+          },
+          "negatives": {
+            "irrelevantEvidenceRate": 1,
+            "correctAbstentionRate": 1
+          },
+          "answerableFalseAbstentionRate": null
+        }
+      }
+    }
+  }
+}

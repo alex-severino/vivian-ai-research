@@ -1,0 +1,26 @@
+{
+  "requestId": "c75c2b36fbaa77c9bb8f856e",
+  "responseId": "resp_07aab6e7f2723926016b1485cf14d487d2b7bb49d5c1abaa98",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1200,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 175,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1375
+  },
+  "costUsd": 0.0016875,
+  "maximumUsd": 0.00761325,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"calculation-1-r1\",\"met\":true,\"answerQuote\":\"At 300 PPI, 6000 × 4000 pixels prints at 508.0 × 338.7 mm.\",\"evidenceQuotes\":[{\"passageId\":\"calculation#37ec45c1882c\",\"excerpt\":\"At 300 PPI, 6000 × 4000 pixels gives 508.0 × 338.7 mm.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding states the same print dimensions as the retrieved deterministic calculation, with only minor wording difference ('prints at' vs 'gives').\"}],\"summary\":\"The answer is supported by the retrieved calculation evidence and matches the required print dimensions (allowing rounding).\"}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "ffe8c294596f88fbf7765b62",
+  "responseId": "resp_06f1ff25055093b7016b1485caced087d287072db46d28c874",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1471,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 56,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1527
+  },
+  "costUsd": 0.00135525,
+  "maximumUsd": 0.0086175,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"Published spec says Photo Rag is 308 gsm, not 300 gsm.\",\"subgoals\":[\"Identify Photo Rag spec\",\"Verify weight value\",\"State exact published wording\"],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

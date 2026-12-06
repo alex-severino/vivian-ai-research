@@ -1,0 +1,26 @@
+{
+  "requestId": "b95e7c861da2836d5d1c2098",
+  "responseId": "resp_07e8967f6e8b91e8016b148665477887d2a92f463e61aaed65",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 2409,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 245,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2654
+  },
+  "costUsd": 0.00290925,
+  "maximumUsd": 0.012714,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"The FAIR principles are not limited to datasets; the supplied evidence says they also apply to algorithms, tools, workflows, and other scholarly digital research objects.\",\"findings\":[{\"text\":\"The principles apply not only to data, but also to algorithms, tools, and workflows.\",\"citations\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"it is our intent that the principles apply not only to ‘data’ in the conventional sense, but also to the algorithms, tools, and workflows that led to that data.\"}]},{\"text\":\"The scope extends beyond data to all scholarly digital research objects, from data to analytical pipelines.\",\"citations\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"All scholarly digital research objects2—from data to analytical pipelines—benefit from application of these principles\"}]},{\"text\":\"The article explicitly notes software and tool-builders providing reusable workflows among the stakeholders benefiting from these principles.\",\"citations\":[{\"passageId\":\"PMC4792175#p004\",\"excerpt\":\"software and tool-builders providing data analysis and processing services such as reusable workflows\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}

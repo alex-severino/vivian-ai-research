@@ -1,0 +1,26 @@
+{
+  "requestId": "9812c256aa8c5e239a26df41",
+  "responseId": "resp_0e6eea27798e8eda016b148636971087d29579eec914553b45",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 642,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 104,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 746
+  },
+  "costUsd": 0.0009495,
+  "maximumUsd": 0.005877,
+  "outputText": "{\"action\":\"research\",\"summary\":\"Need studio source confirming Epson printer print resolution.\",\"subgoals\":[\"Find Epson printer mention.\",\"Locate published print resolution.\",\"Capture exact wording and source.\"],\"gaps\":[\"No evidence yet.\",\"Printer model unspecified.\"],\"calls\":[{\"tool\":\"search_studio\",\"arguments\":{\"query\":\"Epson printer print resolution studio published resolution Epson printer site:studio OR studio printer Epson resolution\",\"widthPx\":0,\"heightPx\":0,\"ppi\":0}}]}",
+  "incompleteDetails": null
+}

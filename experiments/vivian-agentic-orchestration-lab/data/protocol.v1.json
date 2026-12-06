@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "status": "Predeclared before any Project 3 paid inference",
+  "benchmarkQuestions": 32,
+  "development": 24,
+  "heldout": 8,
+  "primaryStrategies": [
+    "rag",
+    "workflow",
+    "agent",
+    "hybrid"
+  ],
+  "primaryRepetitions": 1,
+  "strategyOrder": "Rotated by question index, serial runs; tools within an independent batch concurrent",
+  "extraRepeatDevelopmentIds": [
+    "rag-1",
+    "project-followup-1",
+    "unknown-2"
+  ],
+  "extraRepetitions": 1,
+  "primaryVerification": "off for all four arms",
+  "verificationAblation": {
+    "developmentIds": [
+      "rag-1",
+      "project-followup-1",
+      "notebook-state-1",
+      "unknown-2"
+    ],
+    "policyComparison": [
+      "flag",
+      "abstain"
+    ],
+    "sameRecordedAnswerAndAudit": true,
+    "maxExtraModelCalls": 4
+  },
+  "retrieval": {
+    "method": "Shared production BM25 implementation, no embeddings",
+    "topK": 4,
+    "maxEvidence": 12,
+    "modelEvidenceExcerptChars": 1000
+  },
+  "model": "gpt-5.4-mini-2026-03-17",
+  "modelInputLimits": {
+    "requestBodyBytes": 24000,
+    "outputTokens": {
+      "plan": 400,
+      "answer": 650,
+      "judge": 650,
+      "verify": 650
+    }
+  },
+  "spendingProposal": {
+    "provider": "OpenAI",
+    "expectedUsd": [
+      0.75,
+      2
+    ],
+    "conservativeHardCapUsd": 4,
+    "maximumRequestsIncludingAllRetriesAndSelectedRepeats": 634,
+    "policy": "Reserve UTF-8 byte-based upper input estimate plus maximum output price before every request. Failed/unknown calls retain reservations. Global cap may stop an incomplete study; never increase automatically."
+  },
+  "qualityEvaluation": "Strategy-blind reference-rubric model judge with exact quote checks; human-approved reference criteria, not human-adjudicated output truth. Deterministic status/provenance/selected-passage recall separately scored.",
+  "heldoutGate": "Explicit Alex reference approval and new API approval, then frozen model/data/prompts/code before held-out; no tuning from held-out outcomes",
+  "limitations": [
+    "32 questions in 16 paired families; sources overlap across some families",
+    "Five methodological papers, not a systematic review or clinical evidence product",
+    "Scientific source disagreement is not manufactured; explicit conflict fixture is synthetic project policy",
+    "Same-family generator/planner/judge correlation; selected evidence labels not exhaustive relevance",
+    "One primary observation per question/arm; repeat subset is not extra independent questions"
+  ]
+}

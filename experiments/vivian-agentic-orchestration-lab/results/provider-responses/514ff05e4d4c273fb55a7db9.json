@@ -1,0 +1,26 @@
+{
+  "requestId": "514ff05e4d4c273fb55a7db9",
+  "responseId": "resp_0757f45a15177237016b1492ff0b1c87d299b7c6eb9155d427",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 386,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 81,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 467
+  },
+  "costUsd": 0.000654,
+  "maximumUsd": 0.00485925,
+  "outputText": "{\"units\":[{\"findingIndex\":0,\"claim\":\"Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.\",\"passageIds\":[\"gc-fine-art-papers#photo-rag\"],\"label\":\"supported\",\"reason\":\"The cited passage explicitly states '308 gsm' and '100% cotton' in the specifications.\"}]}",
+  "incompleteDetails": null
+}

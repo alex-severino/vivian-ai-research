@@ -1,0 +1,26 @@
+{
+  "requestId": "92befc18e6ea7c6720816895",
+  "responseId": "resp_04456b83f8a22865016b1485d1a12887d28a3a141dd0ccfa7f",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1359,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 240,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1599
+  },
+  "costUsd": 0.00209925,
+  "maximumUsd": 0.00835125,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"At 300 PPI, 6000 × 4000 pixels prints at 508 × 338.67 mm.\",\"findings\":[{\"text\":\"The print size is calculated from the pixels and the chosen print dimensions, and 300 PPI is the standard target.\",\"citations\":[{\"passageId\":\"gc-ai-preflight-documentation#size-changes-the-picture-1\",\"excerpt\":\"We calculate it from the pixels and your print dimensions, rather than trusting the resolution label saved in the file.\\nOur standard target is 300 PPI, allowing for dimensions rounded to the nearest whole pixel.\"}]},{\"text\":\"The width and height in pixels, together with the chosen print dimensions, determine the effective resolution.\",\"citations\":[{\"passageId\":\"gc-ai-preflight-documentation#pixels-print-size\",\"excerpt\":\"The actual width and height in pixels, compared with your chosen print dimensions. This tells us the effective resolution\"}]}],\"limitations\":[\"The supplied evidence does not include the arithmetic formula or the mm conversion constants, so the numeric dimensions are derived by calculation rather than directly stated in the passages.\"]}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "36c5845520e13455f67b6627",
+  "responseId": "resp_051c154747f599a0016b1486bf70f887d2ba3afc6b3c496ae7",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1421,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 46,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1467
+  },
+  "costUsd": 0.00127275,
+  "maximumUsd": 0.008877,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"Notebook hidden state can confound analyses; dependencies should be frozen, shared, and environment described.\",\"subgoals\":[],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "ffa6dfbecd72ff5596046642",
+  "responseId": "resp_022917b93efb5a8a016b14865136d087d28efcfd05346fc414",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 916,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 180,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1096
+  },
+  "costUsd": 0.001497,
+  "maximumUsd": 0.006999,
+  "outputText": "{\"criteria\":[],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The answer abstains and says it cannot confirm Bitcoin checkout or guaranteed free next-day delivery from the provided evidence, which matches the expected unanswerable/abstain status.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The finding that orders start as a message rather than a checkout is directly supported by the cited evidence.\"},{\"findingIndex\":2,\"label\":\"supported\",\"reason\":\"The finding that the delivery passage does not mention next-day delivery or free delivery is supported by the cited evidence, which only discusses safe, risk-free delivery and unpacking.\"}],\"summary\":\"The response correctly abstains on an unanswerable question and its factual findings are supported by the provided evidence. No requirement was supplied, so the criteria list is empty.\"}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-05T09:55:42.400Z",
+  "algorithm": "SHA-256 of exact file bytes",
+  "purpose": "Original results and execution source preserved before any abstention improvement or tuning; verify before replay",
+  "sources": [
+    "run.mjs",
+    "strategies.mjs",
+    "providers.mjs",
+    "metrics.mjs",
+    "snapshot.mjs",
+    "report.mjs",
+    "reranker.py",
+    "requirements.lock.txt",
+    "../../src/features/studio/hybrid-search.ts",
+    "../../src/features/academy/embedding.server.ts"
+  ],
+  "files": {
+    "results/lexical-dev-v1/metadata.json": "c9115cbad0ffde282f36df308023d8baf45fe68131193f5c9e3c7ee61eb9e1fb",
+    "results/lexical-dev-v1/results.json": "61b8eaaba8d58dda33d55024bd42c9beb05f25f6f49cbfdabfea666a77329797",
+    "results/lexical-dev-v1/observations.jsonl": "3b54077c772bc8222dbe573f95b55ff539af1c6b52288b5b23146976ba8cdbb1",
+    "results/lexical-dev-v1/questions.csv": "4759a2e3baec87498314e0c37cf687a81365952ceeb0d14ea50b4f2846ae0278",
+    "results/lexical-dev-v1/REPORT.md": "1c0bd648627ccc91a8f62975e2d194cfa79307a227aa43091646d9b14becc81a",
+    "results/full-dev-baseline-v1/metadata.json": "aa2eac4a737de1a39148cbe05cd274ef6c26e0d8b1e170e6fd1f9a4966c51744",
+    "results/full-dev-baseline-v1/results.json": "a8246fa5328c62bc2d6d5f273d0084a8bf34ab59dbc013230c17a084145d79d9",
+    "results/full-dev-baseline-v1/observations.jsonl": "34f15e18bb50fecdec72415c0931d6b34a0cd347b87aa80b116bb22f902cce71",
+    "results/full-dev-baseline-v1/questions.csv": "602f568b174bcc001569176cf57234debd3d096ed188cbd93b974c13432aa343",
+    "results/full-dev-baseline-v1/REPORT.md": "77388434f373f34449e4b617b855d66aa4dde626d293e430e9de34472d128ae5",
+    "results/full-dev-baseline-v1/source/01-run.mjs": "c892036107a210f00fbe53112cc80ed671be603f9a996540fe5cde6771431c88",
+    "results/full-dev-baseline-v1/source/02-strategies.mjs": "bc69d31dbdf5e959cde4bf46e2d32d436a7a791488dd733e361541337c33d91a",
+    "results/full-dev-baseline-v1/source/03-providers.mjs": "90da564033f7ae6f65ca231d490e816af3ce160c4db61f923e6c982b83ed67a9",
+    "results/full-dev-baseline-v1/source/04-metrics.mjs": "76d575a7ddd71b17bdf26aa1e1f8730a9325acf85c433f3632e5599d03bcb965",
+    "results/full-dev-baseline-v1/source/05-snapshot.mjs": "f41eee5b658ea8c75e76f70196428ce50c051ff2cf0c1664d4953aa902893ba9",
+    "results/full-dev-baseline-v1/source/06-report.mjs": "fb6f27737f11de270d6a81205de85144e085aa4d635a4176dcd8095c9bece8ec",
+    "results/full-dev-baseline-v1/source/07-reranker.py": "453c3cd8d45f48a11d7a04b27830e3a60c0dbe6a091a8e1225fd28fe6591093d",
+    "results/full-dev-baseline-v1/source/08-requirements.lock.txt": "0d006a361f62890cd8b3389e00711fac3045244f0078463530fd15e9a3df7eb6",
+    "results/full-dev-baseline-v1/source/09-hybrid-search.ts": "a6d837b8c3795f43ccc905c6f4496322f85d6da956840577ffc4808caf764dc7",
+    "results/full-dev-baseline-v1/source/10-embedding.server.ts": "4750bca85ee4466d19d01013a6800307134b8c95312411051e8426d71152eaa6"
+  }
+}

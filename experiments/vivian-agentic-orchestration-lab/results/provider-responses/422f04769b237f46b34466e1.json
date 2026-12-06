@@ -1,0 +1,26 @@
+{
+  "requestId": "422f04769b237f46b34466e1",
+  "responseId": "resp_053560e99eb470a3016b1486670ee487d28f1144cd72fc0bba",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 2233,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 297,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2530
+  },
+  "costUsd": 0.00301125,
+  "maximumUsd": 0.0123765,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"fair-2-r1\",\"met\":true,\"answerQuote\":\"The FAIR principles are not limited to datasets; the supplied evidence says they also apply to algorithms, tools, workflows, and other scholarly digital research objects.\",\"evidenceQuotes\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"it is our intent that the principles apply not only to ‘data’ in the conventional sense, but also to the algorithms, tools, and workflows that led to that data.\"},{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"All scholarly digital research objects2—from data to analytical pipelines—benefit from application of these principles\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding directly matches the passage stating the principles apply not only to data but also to algorithms, tools, and workflows.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The finding is supported by the passage that all scholarly digital research objects, from data to analytical pipelines, benefit from these principles.\"},{\"findingIndex\":2,\"label\":\"supported\",\"reason\":\"The passage names software and tool-builders providing reusable workflows among stakeholders benefiting from the principles.\"}],\"summary\":\"The answer is supported by the retrieved evidence: FAIR is described as applying beyond data to algorithms, tools, workflows, and broader scholarly digital research objects.\"}",
+  "incompleteDetails": null
+}

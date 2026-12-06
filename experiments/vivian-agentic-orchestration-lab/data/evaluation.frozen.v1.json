@@ -1,0 +1,188 @@
+{
+  "status": "frozen-before-heldout",
+  "createdAt": "2026-12-05T21:46:03.003Z",
+  "datasetSha256": "9532884039c2e207da14e98e66fd0d70d854871642d01ebb3ad97edf76e2f35b",
+  "corpusSha256": "6d73632b88b0c3a106359618bb0e7c7e185824b21e787aef1a5de7626c02cc3d",
+  "sourceHashes": {
+    "core.mjs": "cfb836eec282c5a12c5d33f83e43668a5b186d18dabd2d8433ee0ab335189c37",
+    "registry.mjs": "8a5d15bc23ffe94f49f58f0c981d2af52cda668e7e68bc5bfc690e05fbb4e3a5",
+    "engine.mjs": "37fc8586836aa42e31c4b089539b363c58ed8d1ee18d04a0bc73fe103dd70ffb",
+    "schema.mjs": "40ee1104cd765699c3b3b73a509ff81c8a2f5f1b159d7406608aaf1dbd77a3f4",
+    "provider.mjs": "cf35cff0195ca3fb3a0f3b6d97416949f1aa53c6d97c9bef12358f3c0ee8a632",
+    "prompts.mjs": "f46679d3c248a995e44d85e3fbc04eb1b913e3c9b97c0afed7701bd37d7e3f5b",
+    "scoring.mjs": "0c48a2060bac6fcb02369a9be619b92c82d892936168ea2aa2fbfe7973d141ac",
+    "run.mjs": "96cc332ae4b2edf4e56f801ba95af2fba72db451b5f5f567774b5df7c18f2c3b"
+  },
+  "sharedLexicalSourceSha256": "a6d837b8c3795f43ccc905c6f4496322f85d6da956840577ffc4808caf764dc7",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "limits": {
+    "maxToolCalls": 6,
+    "maxIterations": 3,
+    "maxModelRequests": 5,
+    "maxElapsedMs": 30000,
+    "toolTimeoutMs": 1500,
+    "maxRetries": 1,
+    "maxTokens": 100000,
+    "maxReservedUsd": 0.08,
+    "maxEvidence": 12
+  },
+  "consumers": {
+    "research": {
+      "allowed": [
+        "search_all",
+        "search_studio",
+        "search_science",
+        "search_project",
+        "calculate"
+      ],
+      "collections": [
+        "studio",
+        "science",
+        "project"
+      ],
+      "verification": "off",
+      "output": "findings"
+    },
+    "studio": {
+      "allowed": [
+        "search_all",
+        "search_studio",
+        "calculate"
+      ],
+      "collections": [
+        "studio"
+      ],
+      "verification": "off",
+      "output": "findings"
+    },
+    "literature": {
+      "allowed": [
+        "search_all",
+        "search_science"
+      ],
+      "collections": [
+        "science"
+      ],
+      "verification": "off",
+      "output": "evidence_brief"
+    }
+  },
+  "strategies": [
+    "rag",
+    "workflow",
+    "agent",
+    "hybrid"
+  ],
+  "search": {
+    "type": "BM25",
+    "topK": 4,
+    "maxEvidence": 12,
+    "modelExcerptChars": 1000,
+    "semanticEmbeddings": false
+  },
+  "configuration": {
+    "version": 2,
+    "status": "Development corrections before held-out; original protocol and development run preserved",
+    "benchmarkQuestions": 32,
+    "development": 24,
+    "heldout": 8,
+    "primaryStrategies": [
+      "rag",
+      "workflow",
+      "agent",
+      "hybrid"
+    ],
+    "primaryRepetitions": 1,
+    "strategyOrder": "Rotated by question index, serial runs; tools within an independent batch concurrent",
+    "extraRepeatDevelopmentIds": [
+      "rag-1",
+      "project-followup-1",
+      "unknown-2"
+    ],
+    "extraRepetitions": 1,
+    "primaryVerification": "off for all four arms",
+    "verificationAblation": {
+      "developmentIds": [
+        "rag-1",
+        "project-followup-1",
+        "notebook-state-1",
+        "unknown-2"
+      ],
+      "policyComparison": [
+        "flag",
+        "abstain"
+      ],
+      "sameRecordedAnswerAndAudit": true,
+      "maxExtraModelCalls": 4
+    },
+    "retrieval": {
+      "method": "Shared production BM25 implementation, no embeddings",
+      "topK": 4,
+      "maxEvidence": 12,
+      "modelEvidenceExcerptChars": 1000
+    },
+    "model": "gpt-5.4-mini-2026-03-17",
+    "modelInputLimits": {
+      "requestBodyBytes": 24000,
+      "outputTokens": {
+        "plan": 650,
+        "answer": 650,
+        "judge": 650,
+        "verify": 650
+      }
+    },
+    "spendingProposal": {
+      "provider": "OpenAI",
+      "expectedUsd": [
+        0.75,
+        2
+      ],
+      "conservativeHardCapUsd": 4,
+      "maximumRequestsIncludingAllRetriesAndSelectedRepeats": 634,
+      "policy": "Reserve UTF-8 byte-based upper input estimate plus maximum output price before every request. Failed/unknown calls retain reservations. Global cap may stop an incomplete study; never increase automatically."
+    },
+    "qualityEvaluation": "Strategy-blind reference-rubric model judge with exact quote checks; human-approved reference criteria, not human-adjudicated output truth. Deterministic status/provenance/selected-passage recall separately scored.",
+    "heldoutGate": "Explicit Alex reference approval and new API approval, then frozen model/data/prompts/code before held-out; no tuning from held-out outcomes",
+    "limitations": [
+      "32 questions in 16 paired families; sources overlap across some families",
+      "Five methodological papers, not a systematic review or clinical evidence product",
+      "Scientific source disagreement is not manufactured; explicit conflict fixture is synthetic project policy",
+      "Same-family generator/planner/judge correlation; selected evidence labels not exhaustive relevance",
+      "One primary observation per question/arm; repeat subset is not extra independent questions"
+    ],
+    "parent": "data/protocol.v1.json",
+    "developmentCorrections": {
+      "diagnosticIds": [
+        "rag-2",
+        "calculation-1",
+        "project-followup-1"
+      ],
+      "reasons": [
+        "Increase plan output allowance and require concise mutually consistent action/calls",
+        "Execute pending requested calls before accepting any stop decision",
+        "Preserve returned public output text for failure diagnostics",
+        "Include observed usage from failed/incomplete responses in per-run accounting"
+      ],
+      "maximumDiagnosticExtraRequests": 54,
+      "referenceLabelsChanged": false
+    }
+  },
+  "authorizationSha256": "76570e0314611b04a24c5b94a5813a784e72285c922fb3776dc645f6b1f85f00",
+  "heldoutIds": [
+    "epson-1",
+    "epson-2",
+    "ordering-1",
+    "ordering-2",
+    "fair-1",
+    "fair-2",
+    "manual-automation-1",
+    "manual-automation-2"
+  ],
+  "rules": [
+    "No tuning on held-out outcomes",
+    "One primary run; no selected retries of successful model outputs",
+    "Rotate strategy order by question index",
+    "Expected references available only to separate scoring call, not planner/generator",
+    "No production integration or deployment"
+  ]
+}

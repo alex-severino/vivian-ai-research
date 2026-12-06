@@ -1,0 +1,26 @@
+{
+  "requestId": "1deae74249d7317114146e28",
+  "responseId": "resp_0f1ed5ad0172e812016b14865944b087d29143f9105c4ec826",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1076,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 104,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1180
+  },
+  "costUsd": 0.001275,
+  "maximumUsd": 0.00764175,
+  "outputText": "{\"criteria\":[],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The answer is abstaining, which matches the expected unanswerable/abstain status.\"}],\"summary\":\"The response correctly abstains rather than claiming Bitcoin payment or guaranteed free next-day delivery. The supplied evidence supports the uncertainty: it says orders start as a message, not a checkout, and explicitly notes the relevant details are not established.\"}",
+  "incompleteDetails": null
+}

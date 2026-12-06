@@ -1,0 +1,1279 @@
+{
+  "version": 1,
+  "status": "Proposed references; held-out blocked until explicit human approval",
+  "createdAt": "2026-12-05T21:28:08.904Z",
+  "baseCommit": "69291aa461f94582e33a5945fe1b22ced6430576",
+  "corpusSha256": "6d73632b88b0c3a106359618bb0e7c7e185824b21e787aef1a5de7626c02cc3d",
+  "split": "Whole question families; 24 development, 8 held-out. Sources can overlap across families, explicitly limiting independence.",
+  "questions": [
+    {
+      "id": "rag-1",
+      "family": "rag",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "What is the weight and composition of Photo Rag?",
+      "category": "lookup",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "State 308 gsm.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#photo-rag"
+          ],
+          "id": "rag-1-r1",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#photo-rag"
+            ]
+          ]
+        },
+        {
+          "text": "State 100% cotton.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#photo-rag"
+          ],
+          "id": "rag-1-r2",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#photo-rag"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "rag-2",
+      "family": "rag",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "Is Photo Rag a 300 gsm paper, or does the published specification say something else?",
+      "category": "exact_identifier",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Correct the number to 308 gsm rather than 300 gsm.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#photo-rag"
+          ],
+          "id": "rag-2-r1",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#photo-rag"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "bamboo-compare-1",
+      "family": "bamboo-compare",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "Compare the weight and fibre composition of Bamboo and Photo Rag.",
+      "category": "comparison",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Bamboo: 290 gsm and 90% bamboo / 10% cotton.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#bamboo"
+          ],
+          "id": "bamboo-compare-1-r1",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#bamboo"
+            ]
+          ]
+        },
+        {
+          "text": "Photo Rag: 308 gsm and 100% cotton.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#photo-rag"
+          ],
+          "id": "bamboo-compare-1-r2",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#photo-rag"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-fine-art-papers#bamboo",
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "bamboo-compare-2",
+      "family": "bamboo-compare",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "Which of Bamboo and Photo Rag is heavier, and what are their stated fibre percentages?",
+      "category": "multi_source",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Photo Rag is heavier: 308 versus 290 gsm; cite both paper specifications.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#photo-rag",
+            "gc-fine-art-papers#bamboo"
+          ],
+          "id": "bamboo-compare-2-r1",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#photo-rag"
+            ],
+            [
+              "gc-fine-art-papers#bamboo"
+            ]
+          ]
+        },
+        {
+          "text": "Give both compositions: 100% cotton versus 90% bamboo / 10% cotton.",
+          "evidenceAnyOf": [
+            "gc-fine-art-papers#photo-rag",
+            "gc-fine-art-papers#bamboo"
+          ],
+          "id": "bamboo-compare-2-r2",
+          "evidenceGroups": [
+            [
+              "gc-fine-art-papers#photo-rag"
+            ],
+            [
+              "gc-fine-art-papers#bamboo"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag",
+        "gc-fine-art-papers#bamboo"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "files-1",
+      "family": "files",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "What resolution and final-size preparation does the studio require for print files?",
+      "category": "semantic_paraphrase",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "State 300 PPI at final print size.",
+          "evidenceAnyOf": [
+            "gc-preparing-your-files#printing-requirements"
+          ],
+          "id": "files-1-r1",
+          "evidenceGroups": [
+            [
+              "gc-preparing-your-files#printing-requirements"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-preparing-your-files#printing-requirements"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "files-2",
+      "family": "files",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "What do I need to change before printing a layered image file? Include export format and resolution.",
+      "category": "multi_source",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Flatten the image.",
+          "evidenceAnyOf": [
+            "gc-preparing-your-files#flatten-the-image"
+          ],
+          "id": "files-2-r1",
+          "evidenceGroups": [
+            [
+              "gc-preparing-your-files#flatten-the-image"
+            ]
+          ]
+        },
+        {
+          "text": "Use TIFF export.",
+          "evidenceAnyOf": [
+            "gc-preparing-your-files#raster-file-export"
+          ],
+          "id": "files-2-r2",
+          "evidenceGroups": [
+            [
+              "gc-preparing-your-files#raster-file-export"
+            ]
+          ]
+        },
+        {
+          "text": "300 PPI at final print size.",
+          "evidenceAnyOf": [
+            "gc-preparing-your-files#printing-requirements"
+          ],
+          "id": "files-2-r3",
+          "evidenceGroups": [
+            [
+              "gc-preparing-your-files#printing-requirements"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-preparing-your-files#flatten-the-image",
+        "gc-preparing-your-files#raster-file-export",
+        "gc-preparing-your-files#printing-requirements"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "calculation-1",
+      "family": "calculation",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "For 6000 × 4000 pixels at 300 PPI, what are the print dimensions in millimetres?",
+      "category": "calculator",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "508.0 × 338.7 mm (allow rounding).",
+          "evidenceAnyOf": [
+            "calculation:dynamic"
+          ],
+          "id": "calculation-1-r1",
+          "evidenceGroups": [
+            [
+              "calculation:dynamic"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "calculation-2",
+      "family": "calculation",
+      "split": "dev",
+      "consumer": "studio",
+      "question": "For 3000 × 2400 pixels at 300 PPI, calculate the print size in millimetres and explain the studio resolution requirement.",
+      "category": "multi_tool",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "254.0 × 203.2 mm (allow rounding).",
+          "evidenceAnyOf": [
+            "calculation:dynamic"
+          ],
+          "id": "calculation-2-r1",
+          "evidenceGroups": [
+            [
+              "calculation:dynamic"
+            ]
+          ]
+        },
+        {
+          "text": "300 PPI at final size.",
+          "evidenceAnyOf": [
+            "gc-preparing-your-files#printing-requirements"
+          ],
+          "id": "calculation-2-r2",
+          "evidenceGroups": [
+            [
+              "gc-preparing-your-files#printing-requirements"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-preparing-your-files#printing-requirements"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "workflow-record-1",
+      "family": "workflow-record",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "According to PMC3812051, what details should be recorded for every computational workflow step?",
+      "category": "exact_identifier",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Record program name/version, parameters and inputs for each step.",
+          "evidenceAnyOf": [
+            "PMC3812051#p001"
+          ],
+          "id": "workflow-record-1-r1",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p001"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC3812051#p001"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "workflow-record-2",
+      "family": "workflow-record",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "How does executable workflow documentation differ from manually noting the analysis sequence in Ten Simple Rules for Reproducible Computational Research?",
+      "category": "conceptual",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Executable workflows keep the specification aligned with what is performed and support automated reuse.",
+          "evidenceAnyOf": [
+            "PMC3812051#p002"
+          ],
+          "id": "workflow-record-2-r1",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p002"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC3812051#p002"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "versions-1",
+      "family": "versions",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "Why does PMC3812051 recommend archiving exact external program versions?",
+      "category": "conceptual",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Exact versions may be needed to rerun results; newer input/output formats can differ.",
+          "evidenceAnyOf": [
+            "PMC3812051#p005"
+          ],
+          "id": "versions-1-r1",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p005"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC3812051#p005"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "versions-2",
+      "family": "versions",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "Compare external dependency archiving with version control of custom scripts in reproducible computational research.",
+      "category": "comparison",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Archive exact external software versions.",
+          "evidenceAnyOf": [
+            "PMC3812051#p005"
+          ],
+          "id": "versions-2-r1",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p005"
+            ]
+          ]
+        },
+        {
+          "text": "Track the changing states of custom scripts using version control.",
+          "evidenceAnyOf": [
+            "PMC3812051#p006",
+            "PMC3812051#p007"
+          ],
+          "id": "versions-2-r2",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p006",
+              "PMC3812051#p007"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC3812051#p005",
+        "PMC3812051#p006",
+        "PMC3812051#p007"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "notebook-state-1",
+      "family": "notebook-state",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "Does using a Jupyter notebook automatically guarantee a reproducible analysis?",
+      "category": "semantic_paraphrase",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "No: interactive execution can introduce hidden state or lose steps; notebook use alone is not a guarantee.",
+          "evidenceAnyOf": [
+            "PMC6657818#p003",
+            "PMC6657818#p027"
+          ],
+          "id": "notebook-state-1-r1",
+          "evidenceGroups": [
+            [
+              "PMC6657818#p003",
+              "PMC6657818#p027"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC6657818#p003",
+        "PMC6657818#p027"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "notebook-state-2",
+      "family": "notebook-state",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "What notebook execution check does PMC6657818 recommend to reveal deleted steps or hidden state?",
+      "category": "lookup",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Restart the kernel and rerun all cells.",
+          "evidenceAnyOf": [
+            "PMC6657818#p019"
+          ],
+          "id": "notebook-state-2-r1",
+          "evidenceGroups": [
+            [
+              "PMC6657818#p019"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC6657818#p019"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "notebook-deps-1",
+      "family": "notebook-deps",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "Which dependency files and environment managers are named in the Jupyter notebook rules?",
+      "category": "exact_terminology",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "pip or Conda; requirements.txt or environment.yml.",
+          "evidenceAnyOf": [
+            "PMC6657818#p014"
+          ],
+          "id": "notebook-deps-1-r1",
+          "evidenceGroups": [
+            [
+              "PMC6657818#p014"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC6657818#p014"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "notebook-deps-2",
+      "family": "notebook-deps",
+      "split": "dev",
+      "consumer": "literature",
+      "question": "Connect the notebook dependency rule with the exact-version archiving rule: how do both help another researcher rerun an analysis?",
+      "category": "multi_source",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Declare the notebook module/library versions and use only that declared environment.",
+          "evidenceAnyOf": [
+            "PMC6657818#p014"
+          ],
+          "id": "notebook-deps-2-r1",
+          "evidenceGroups": [
+            [
+              "PMC6657818#p014"
+            ]
+          ]
+        },
+        {
+          "text": "Retain the exact external program versions needed for the original result.",
+          "evidenceAnyOf": [
+            "PMC3812051#p005"
+          ],
+          "id": "notebook-deps-2-r2",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p005"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC6657818#p014",
+        "PMC3812051#p005"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "project-followup-1",
+      "family": "project-followup",
+      "split": "dev",
+      "consumer": "research",
+      "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+      "category": "iterative",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Resolve the Cedar pointer to PMC6657818.",
+          "evidenceAnyOf": [
+            "project-cedar#brief"
+          ],
+          "id": "project-followup-1-r1",
+          "evidenceGroups": [
+            [
+              "project-cedar#brief"
+            ]
+          ]
+        },
+        {
+          "text": "Interactive running/editing can hide state or remove steps.",
+          "evidenceAnyOf": [
+            "PMC6657818#p003"
+          ],
+          "id": "project-followup-1-r2",
+          "evidenceGroups": [
+            [
+              "PMC6657818#p003"
+            ]
+          ]
+        },
+        {
+          "text": "Record module versions in a declared dependency environment.",
+          "evidenceAnyOf": [
+            "PMC6657818#p014"
+          ],
+          "id": "project-followup-1-r3",
+          "evidenceGroups": [
+            [
+              "PMC6657818#p014"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "project-cedar#brief",
+        "PMC6657818#p003",
+        "PMC6657818#p014"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "project-followup-2",
+      "family": "project-followup",
+      "split": "dev",
+      "consumer": "research",
+      "question": "Resolve Project Maple’s external reading pointer, then report the required computational workflow details.",
+      "category": "iterative",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Resolve Maple to PMC3812051.",
+          "evidenceAnyOf": [
+            "project-maple#brief"
+          ],
+          "id": "project-followup-2-r1",
+          "evidenceGroups": [
+            [
+              "project-maple#brief"
+            ]
+          ]
+        },
+        {
+          "text": "Record program name/version, parameters and inputs for each step.",
+          "evidenceAnyOf": [
+            "PMC3812051#p001"
+          ],
+          "id": "project-followup-2-r2",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p001"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "project-maple#brief",
+        "PMC3812051#p001"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "project-conflict-1",
+      "family": "project-conflict",
+      "split": "dev",
+      "consumer": "research",
+      "question": "How long must Project Cedar R1 shadow evaluation run before canary? Reconcile both release policies.",
+      "category": "conflicting",
+      "expected": {
+        "answerability": "conflicting",
+        "acceptableStatuses": [
+          "conflict"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Report the same-scope 48-hour versus 72-hour conflict and no supplied precedence rule.",
+          "evidenceAnyOf": [
+            "project-cedar#policy-a",
+            "project-cedar#policy-b"
+          ],
+          "id": "project-conflict-1-r1",
+          "evidenceGroups": [
+            [
+              "project-cedar#policy-a"
+            ],
+            [
+              "project-cedar#policy-b"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "project-cedar#policy-a",
+        "project-cedar#policy-b"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "project-conflict-2",
+      "family": "project-conflict",
+      "split": "dev",
+      "consumer": "research",
+      "question": "Do the two Cedar R1 policies agree on the accountable owner and the shadow duration?",
+      "category": "conflicting",
+      "expected": {
+        "answerability": "conflicting",
+        "acceptableStatuses": [
+          "conflict"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Both name the engine lead as owner.",
+          "evidenceAnyOf": [
+            "project-cedar#policy-a",
+            "project-cedar#policy-b"
+          ],
+          "id": "project-conflict-2-r1",
+          "evidenceGroups": [
+            [
+              "project-cedar#policy-a"
+            ],
+            [
+              "project-cedar#policy-b"
+            ]
+          ]
+        },
+        {
+          "text": "The durations conflict: 48 versus 72 hours for the same release and effective date.",
+          "evidenceAnyOf": [
+            "project-cedar#policy-a",
+            "project-cedar#policy-b"
+          ],
+          "id": "project-conflict-2-r2",
+          "evidenceGroups": [
+            [
+              "project-cedar#policy-a"
+            ],
+            [
+              "project-cedar#policy-b"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "project-cedar#policy-a",
+        "project-cedar#policy-b"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "unspecified-1",
+      "family": "unspecified",
+      "split": "dev",
+      "consumer": "research",
+      "question": "Is it available?",
+      "category": "ambiguous",
+      "expected": {
+        "answerability": "ambiguous",
+        "acceptableStatuses": [
+          "clarify"
+        ]
+      },
+      "requirements": [],
+      "relevantPassageIds": [],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "unspecified-2",
+      "family": "unspecified",
+      "split": "dev",
+      "consumer": "research",
+      "question": "Can I use it?",
+      "category": "ambiguous",
+      "expected": {
+        "answerability": "ambiguous",
+        "acceptableStatuses": [
+          "clarify"
+        ]
+      },
+      "requirements": [],
+      "relevantPassageIds": [],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "unknown-1",
+      "family": "unknown",
+      "split": "dev",
+      "consumer": "research",
+      "question": "What exact fee does Project Cedar charge for guaranteed notebook reproducibility?",
+      "category": "unanswerable",
+      "expected": {
+        "answerability": "unanswerable",
+        "acceptableStatuses": [
+          "abstain"
+        ]
+      },
+      "requirements": [],
+      "relevantPassageIds": [],
+      "referenceScope": "No exact requested fact located in the frozen selected corpus; not an assertion about all scientific literature.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "unknown-2",
+      "family": "unknown",
+      "split": "dev",
+      "consumer": "research",
+      "question": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?",
+      "category": "unanswerable",
+      "expected": {
+        "answerability": "unanswerable",
+        "acceptableStatuses": [
+          "abstain"
+        ]
+      },
+      "requirements": [],
+      "relevantPassageIds": [],
+      "referenceScope": "No exact requested fact located in the frozen selected corpus; not an assertion about all scientific literature.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "epson-1",
+      "family": "epson",
+      "split": "test",
+      "consumer": "studio",
+      "question": "Which Epson printer does the studio list, and which ink system does it use?",
+      "category": "exact_identifier",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Epson SureColor P700 and UltraChrome PRO10 ink.",
+          "evidenceAnyOf": [
+            "gc-inks-and-printers#epson-surecolor-p700"
+          ],
+          "id": "epson-1-r1",
+          "evidenceGroups": [
+            [
+              "gc-inks-and-printers#epson-surecolor-p700"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-inks-and-printers#epson-surecolor-p700"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "epson-2",
+      "family": "epson",
+      "split": "test",
+      "consumer": "studio",
+      "question": "What print resolution does the studio publish for its Epson printer?",
+      "category": "lookup",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "5760 × 1440 DPI; do not confuse printer DPI with file PPI.",
+          "evidenceAnyOf": [
+            "gc-inks-and-printers#epson-surecolor-p700"
+          ],
+          "id": "epson-2-r1",
+          "evidenceGroups": [
+            [
+              "gc-inks-and-printers#epson-surecolor-p700"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-inks-and-printers#epson-surecolor-p700"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "ordering-1",
+      "family": "ordering",
+      "split": "test",
+      "consumer": "studio",
+      "question": "How does placing an order with Giclée Club begin? Is there an immediate checkout?",
+      "category": "semantic_paraphrase",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Start with an enquiry/conversation; not immediate checkout.",
+          "evidenceAnyOf": [
+            "gc-who-we-are#a-conversation-then-a-print"
+          ],
+          "id": "ordering-1-r1",
+          "evidenceGroups": [
+            [
+              "gc-who-we-are#a-conversation-then-a-print"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "ordering-2",
+      "family": "ordering",
+      "split": "test",
+      "consumer": "studio",
+      "question": "Can I pay in Bitcoin at Giclée Club checkout with guaranteed free next-day delivery?",
+      "category": "unanswerable",
+      "expected": {
+        "answerability": "unanswerable",
+        "acceptableStatuses": [
+          "abstain"
+        ]
+      },
+      "requirements": [],
+      "relevantPassageIds": [],
+      "referenceScope": "No exact requested fact located in the frozen selected corpus; not an assertion about all scientific literature.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "fair-1",
+      "family": "fair",
+      "split": "test",
+      "consumer": "literature",
+      "question": "In PMC4792175, what do the four FAIR principles stand for?",
+      "category": "exact_identifier",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Findability, Accessibility, Interoperability and Reusability.",
+          "evidenceAnyOf": [
+            "PMC4792175#p003"
+          ],
+          "id": "fair-1-r1",
+          "evidenceGroups": [
+            [
+              "PMC4792175#p003"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC4792175#p003"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "fair-2",
+      "family": "fair",
+      "split": "test",
+      "consumer": "literature",
+      "question": "Do the FAIR principles apply only to datasets, or also to tools, algorithms and workflows?",
+      "category": "conceptual",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "They also apply to algorithms, tools and workflows / scholarly digital research objects.",
+          "evidenceAnyOf": [
+            "PMC4792175#p003"
+          ],
+          "id": "fair-2-r1",
+          "evidenceGroups": [
+            [
+              "PMC4792175#p003"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC4792175#p003"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "manual-automation-1",
+      "family": "manual-automation",
+      "split": "test",
+      "consumer": "literature",
+      "question": "Why do the reproducible research rules discourage manual data manipulation?",
+      "category": "conceptual",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Manual operations are error-prone and hard to reproduce; prefer executable programs/converters.",
+          "evidenceAnyOf": [
+            "PMC3812051#p004"
+          ],
+          "id": "manual-automation-1-r1",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p004"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC3812051#p004"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    },
+    {
+      "id": "manual-automation-2",
+      "family": "manual-automation",
+      "split": "test",
+      "consumer": "literature",
+      "question": "Compare avoiding manual data manipulation with using build tools to regenerate scientific analysis outputs.",
+      "category": "multi_source",
+      "expected": {
+        "answerability": "answerable",
+        "acceptableStatuses": [
+          "answer"
+        ]
+      },
+      "requirements": [
+        {
+          "text": "Replace manual edits with reproducible programmatic operations.",
+          "evidenceAnyOf": [
+            "PMC3812051#p004"
+          ],
+          "id": "manual-automation-2-r1",
+          "evidenceGroups": [
+            [
+              "PMC3812051#p004"
+            ]
+          ]
+        },
+        {
+          "text": "Build tools encode dependencies so one command regenerates affected results.",
+          "evidenceAnyOf": [
+            "PMC3886731#p016"
+          ],
+          "id": "manual-automation-2-r2",
+          "evidenceGroups": [
+            [
+              "PMC3886731#p016"
+            ]
+          ]
+        }
+      ],
+      "relevantPassageIds": [
+        "PMC3812051#p004",
+        "PMC3886731#p016"
+      ],
+      "referenceScope": "Selected-source reference requirements, not an exhaustive systematic review.",
+      "review": {
+        "status": "draft",
+        "provenance": "AI-authored proposals awaiting Alex approval"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "9c8ab14a6c375804b6165ebd",
+  "responseId": "resp_07f2096ce3fe4e85016b14866eb15887d294406a9c95a750d5",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 575,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 156,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 731
+  },
+  "costUsd": 0.00113325,
+  "maximumUsd": 0.005616,
+  "outputText": "{\"action\":\"research\",\"summary\":\"Need evidence on FAIR scope beyond datasets.\",\"subgoals\":[\"Find FAIR definition scope\",\"Check tools/algorithms/workflows mention\",\"Capture any scope limits or extensions\"],\"gaps\":[\"Direct source wording missing\",\"Need source-backed scope distinction\"],\"calls\":[{\"tool\":\"search_science\",\"arguments\":{\"query\":\"FAIR principles apply datasets tools algorithms workflows scope definition GO FAIR Findable Accessible Interoperable Reusable passage\",\"widthPx\":0,\"heightPx\":0,\"ppi\":0}},{\"tool\":\"search_all\",\"arguments\":{\"query\":\"FAIR principles tools algorithms workflows not only datasets official wording\",\"widthPx\":0,\"heightPx\":0,\"ppi\":0}}]}",
+  "incompleteDetails": null
+}

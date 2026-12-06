@@ -1,0 +1,142 @@
+# Vivian Retrieval Lab — Human review and final evaluation
+
+Alex Severino has reviewed the proposed primary evidence across all 60 benchmark questions, including the 12 held-out questions, through a separate interactive human review.
+
+The human review was based on source passages or extracts, not retrieval rankings. No held-out retrieval was executed.
+
+Apply the following recorded human judgments. Preserve the original draft dataset and original benchmark results.
+
+## 1. Human relevance corrections
+
+All displayed positive relevance grades were accepted as proposed except the following explicit changes.
+
+Map each correction to its exact passage ID.
+
+| Question ID | Passage ID | Original | Human grade |
+|---|---|---:|---:|
+| paraphrase-04 | gc-sample-packs#intro | 2 | 1 |
+| paraphrase-05 | gc-proof-printing-strip#intro | 2 | 1 |
+| paraphrase-07 | gc-preparing-your-files#flatten-the-image | 2 | 1 |
+| ambiguous-02 | gc-ai-preflight-documentation#the-local-check | 2 | 1 |
+| ambiguous-02 | gc-ai-preflight-documentation#optional-ai | 2 | 1 |
+| ambiguous-03 | gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution | 2 | 1 |
+| ambiguous-04 | gc-preparing-your-files#raster-file-export | 2 | 1 |
+| ambiguous-05 | gc-preparing-your-files#borders | 2 | 1 |
+| ambiguous-06 | gc-fine-art-papers#photo-rag | 2 | 1 |
+| ambiguous-06 | gc-fine-art-papers#german-etching | 2 | 1 |
+| ambiguous-06 | gc-fine-art-papers#bamboo | 2 | 1 |
+| ambiguous-07 | gc-ai-preflight-documentation#useful-questions-grounded-answers | 2 | 0 |
+| ambiguous-08 | gc-ai-preflight-documentation#your-report | 2 | 0 |
+| identifiers-10 | gc-ai-preflight-documentation#your-studio-message | 2 | 1 |
+
+All other displayed primary evidence grades remain unchanged.
+
+The keyword questions, numerical identifier development questions and multi-passage development questions were accepted as proposed.
+
+The explicit irrelevant control passages were generally not separately graded by Alex during the interactive review. Do not describe these as individually human-reviewed.
+
+## 2. Answerability judgments
+
+Alex confirmed the following development questions as unanswerable from the frozen knowledge base:
+
+- unanswerable-02
+- unanswerable-03
+- unanswerable-04
+- unanswerable-05
+- unanswerable-06
+- unanswerable-07
+- unanswerable-08
+
+Alex marked unanswerable-01 (exact price for an A2 Photo Rag print) as uncertain.
+
+Both held-out unanswerable questions, unanswerable-09 and unanswerable-10, were judged unanswerable.
+
+## 3. Resolve outstanding validation issues
+
+Perform a systematic missing-relevant-evidence audit against all 93 frozen passages, independently of retrieval rankings.
+
+Pay particular attention to:
+
+- ambiguous-06: FineArt Pearl also has a delicately textured surface. Consider adding it as relevant evidence.
+- ambiguous-07 and ambiguous-08: the human grades remove every currently labelled positive passage. Resolve the inconsistency between answerability and relevance labels with Alex rather than silently overriding his judgment.
+- unanswerable-01: investigate whether the exact requested price exists anywhere in the frozen corpus.
+- paraphrase-04: check other sample-pack passages.
+- multi_passage-10: check the sustainability introduction, which mentions both solar energy and recyclable packaging.
+- Other potentially omitted relevant evidence across the corpus.
+
+Return a concise review packet containing only unresolved issues, proposed additions and any corrections requiring Alex's explicit confirmation.
+
+Distinguish human judgments from additional AI-assisted corpus auditing. Do not falsely represent the latter as exhaustive human annotation.
+
+## 4. Version the reviewed dataset
+
+Preserve the original draft dataset and create a reviewed revision with:
+
+- Exact passage-level human judgments.
+- Reviewer identity: Alex Severino.
+- Review provenance.
+- Date.
+- Remaining uncertainties.
+- Any separately approved missing-passage additions.
+
+Maintain consistency between relevantPassageIds, relevance grades and answerability.
+
+Use the existing approval mechanism only after the required review conditions have genuinely been satisfied.
+
+## 5. Recalculate development results
+
+Re-score the preserved development observations against the revised relevance labels without unnecessarily repeating inference calls.
+
+Compare:
+
+- Original draft-label metrics.
+- Revised-label metrics.
+- Changes attributable to human relevance corrections.
+
+Do not overwrite the original reports.
+
+## 6. Freeze the evaluation configuration
+
+Before running held-out retrieval, record the exact configuration, corpus and dataset hashes, retrieval parameters, model revisions, prompts and abstention thresholds.
+
+Include the original reranker threshold of 0 and the development-fitted threshold of approximately -3.7235 as predeclared alternatives.
+
+Do not select or adjust configurations using held-out retrieval outcomes.
+
+## 7. Execute held-out evaluation
+
+Once outstanding label questions are resolved, all required approval gates are satisfied and API expenditure is explicitly authorised, execute the 12 held-out questions across the same six retrieval strategies.
+
+Report:
+
+- Recall@k.
+- Precision@k.
+- MRR@k.
+- nDCG@k.
+- Latency.
+- Estimated cost.
+- Correct abstention.
+- False abstention.
+- Development versus held-out comparison.
+- Question-level failure analysis.
+- Limitations arising from the small, partly correlated test dataset.
+
+Do not claim statistical significance or enterprise-scale generalisation from this experiment.
+
+## 8. Final deliverables
+
+Produce:
+
+- HUMAN_REVIEW.md
+- Versioned reviewed relevance dataset
+- Updated development comparison
+- Frozen configuration manifest
+- Held-out benchmark report
+- FINAL_REPORT.md
+- A concise interview case study describing the experiment, findings, human validation, held-out results, limitations and product recommendation.
+
+Commit and push the completed experiment to its existing branch.
+
+Do not merge into main, modify production Vivian or deploy.
+
+Prioritise completing the evaluation cycle efficiently. No additional dashboard or unrelated engineering work is required.

@@ -1,0 +1,26 @@
+{
+  "requestId": "d0e3e06fab3040954808d0e8",
+  "responseId": "resp_09a4751b25855372016b1486b5f46487d281e0e2f33034f381",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 638,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 104,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 742
+  },
+  "costUsd": 0.0009465,
+  "maximumUsd": 0.0058575,
+  "outputText": "{\"action\":\"research\",\"summary\":\"Need source passage identifying Photo Rag weight and material composition.\",\"subgoals\":[\"Find product spec for Photo Rag\",\"Extract weight value\",\"Extract composition details\"],\"gaps\":[\"No supporting passage yet\"],\"calls\":[{\"tool\":\"search_all\",\"arguments\":{\"query\":\"\\\"Photo Rag\\\" weight composition photo paper Hahnemühle spec 308 gsm cotton alpha-cellulose?\",\"widthPx\":0,\"heightPx\":0,\"ppi\":0}}]}",
+  "incompleteDetails": null
+}

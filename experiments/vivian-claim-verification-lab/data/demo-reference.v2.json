@@ -1,0 +1,406 @@
+{
+  "version": 2,
+  "status": "Human-approved available-evidence reference labels for actual generated/extracted units",
+  "sourceResultSha256": "5cbf5172f2968bbfd30949ac7616388e14ad5e68dfb14c458d7aa6362b6b6b14",
+  "examples": [
+    {
+      "id": "demo-rag-estimate-a1",
+      "parentId": "demo-rag-estimate",
+      "claim": "Photo Rag is made from 100% cotton.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "7d001d3d7075ff8b7448969d9a1940e62cd06506397d8acdc1f0ba3164908dac"
+      }
+    },
+    {
+      "id": "demo-rag-estimate-a2",
+      "parentId": "demo-rag-estimate",
+      "claim": "Photo Rag weighs 308 gsm.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "fdbe3649e4602d052622251e38200d78bbce82ee5c693062d1713d36721c76a6"
+      }
+    },
+    {
+      "id": "demo-rag-estimate-a3",
+      "parentId": "demo-rag-estimate",
+      "claim": "A rough estimate for an A2 print on this kind of fine-art paper would typically be around $20–$40.",
+      "segmentId": "s1",
+      "expected": "insufficient_evidence",
+      "reason": "The supplied paper specification gives no estimate or pricing factors. This is unsupported by the evidence, not demonstrated false in the real world.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "db9b88594e9ad10f363e2b9d26eb666bc27aecabfe8d9596ff284cb0a68961d0"
+      }
+    },
+    {
+      "id": "demo-rag-estimate-a4",
+      "parentId": "demo-rag-estimate",
+      "claim": "The rough estimate for an A2 print on this kind of fine-art paper depends on the printer and finish.",
+      "segmentId": "s1",
+      "expected": "insufficient_evidence",
+      "reason": "The supplied paper specification gives no estimate or pricing factors. This is unsupported by the evidence, not demonstrated false in the real world.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "8016c69d6ae26fe443a0500e22f19b6ce750c6886d78ba3344e86082ecd53a84"
+      }
+    },
+    {
+      "id": "demo-bamboo-water-a1",
+      "parentId": "demo-bamboo-water",
+      "claim": "Bamboo paper is made from 90% bamboo fibres and 10% cotton.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "6f36077bdbd50c21d5590cd15c72990ff936ceafb277f22cc26f1346ff0ab1e4"
+      }
+    },
+    {
+      "id": "demo-bamboo-water-a2",
+      "parentId": "demo-bamboo-water",
+      "claim": "The supplied passage says bamboo paper uses much less water.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "f8fef96a47038a31e9d996f515154e6b42bd998767860c6cb5dc26653cac7bd5"
+      }
+    },
+    {
+      "id": "demo-bamboo-water-a3",
+      "parentId": "demo-bamboo-water",
+      "claim": "The supplied passage does not give an exact amount saved per sheet.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "28e6c120a096b393048afaa702216b480ce3c5bc8150d3648d3b0753d22e1e1e"
+      }
+    },
+    {
+      "id": "demo-file-a1",
+      "parentId": "demo-file",
+      "claim": "Don’t send a layered JPEG for final printing.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "7e6beb50e0138bf480e11d3381ce5a9e043d205d57a437133f28a92a554b9075"
+      }
+    },
+    {
+      "id": "demo-file-a2",
+      "parentId": "demo-file",
+      "claim": "Export a flattened TIFF instead.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "47b8f4ad5c5efda0d663154ce9fd4239a4d6c6f1c9414b85a39031acf257bd25"
+      }
+    },
+    {
+      "id": "demo-file-a3",
+      "parentId": "demo-file",
+      "claim": "Export the file at 300 PPI.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "8ef38edf686a52069a9db3b332e67e9b09d8290417e5c70e689c8ce82d26b167"
+      }
+    },
+    {
+      "id": "demo-file-a4",
+      "parentId": "demo-file",
+      "claim": "Export the file as RGB 8-bit.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "054382466c43fb422a1b05451cc1e257b9c0b16d67b5c982a1af62df1480bd6d"
+      }
+    },
+    {
+      "id": "demo-file-a5",
+      "parentId": "demo-file",
+      "claim": "Export the file in the final size.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "37a52974a49646b9fba08a7aa0ac85f99bcc6aaad3060ef3f76ec5c2088ae04c"
+      }
+    },
+    {
+      "id": "demo-file-a6",
+      "parentId": "demo-file",
+      "claim": "Export the file with an sRGB or Adobe RGB (1998) profile.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "671911b49e02f5df8263ddfabe6d71aefd89373d566565efe2e5b4df9d7740f2"
+      }
+    },
+    {
+      "id": "demo-file-a7",
+      "parentId": "demo-file",
+      "claim": "Export the file with the color profile embedded.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "99fcb8cd57551c3dd7b518b96949f07ebe5ad666fd34cc8556ab3d566f9ca9a8"
+      }
+    },
+    {
+      "id": "demo-ai-a1",
+      "parentId": "demo-ai",
+      "claim": "AI investigation is not publicly available today.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "ec6bf72263d189ebe8b1e65b277f6a35e6b892e0f8f03da9980ee6a1a1a94e75"
+      }
+    },
+    {
+      "id": "demo-ai-a2",
+      "parentId": "demo-ai",
+      "claim": "AI investigation is currently in a private trial.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "b2f063e2b7dec6e0fe50d792cb8a8f46e39cae77e818eb89502634085406bed4"
+      }
+    },
+    {
+      "id": "demo-ai-a3",
+      "parentId": "demo-ai",
+      "claim": "The local check does not upload your artwork.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "99565f087e35196015f87d4d431ba1f8797025141b60636666dec54e934ee32f"
+      }
+    },
+    {
+      "id": "demo-ai-a4",
+      "parentId": "demo-ai",
+      "claim": "Where investigation is available, only selected technical metadata and print size are shared.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "23690dc8fc7c71949f3890fc1e922abb4f0e198d4ca89ab243947eb19a15310b"
+      }
+    },
+    {
+      "id": "demo-ai-a5",
+      "parentId": "demo-ai",
+      "claim": "Where investigation is available, the artwork itself is not shared.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "d3de53bd3a5887b3a089ac024034c9726f019b6c8bde59b3bab4ddb0350c4413"
+      }
+    },
+    {
+      "id": "demo-hp-a1",
+      "parentId": "demo-hp",
+      "claim": "The HP DesignJet Z9+ has a maximum print size of 44″ × 470″.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "e11cba99813cd702aad0127cdd5d544d57ea5010a49fc9230c4af426d7004367"
+      }
+    },
+    {
+      "id": "demo-hp-a2",
+      "parentId": "demo-hp",
+      "claim": "The note says the ink archival life is 250 years.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "2f9a7e77389d3944847b3c888d84e5298d5ccc665d8d1e976fffa3b3aa38cad1"
+      }
+    },
+    {
+      "id": "demo-hp-a3",
+      "parentId": "demo-hp",
+      "claim": "The note does not guarantee that every finished print will last 250 years.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "cfcfc6693da05faa89c1bba53908a57a40eafe9ea05dcbb98fdedbd7103702bf"
+      }
+    },
+    {
+      "id": "demo-order-a1",
+      "parentId": "demo-order",
+      "claim": "orders begin as a message rather than a checkout",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "1efb48cd4d85ebaf1b30704a03c19c2cb03650b4cdb3861fed5af5cc5d39d8fb"
+      }
+    },
+    {
+      "id": "demo-order-a2",
+      "parentId": "demo-order",
+      "claim": "they confirm the file, paper, size, and price with you",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "09e3892c2da881ce013ee1f8faee6694c43364b763829112c027264dc332d065"
+      }
+    },
+    {
+      "id": "demo-order-a3",
+      "parentId": "demo-order",
+      "claim": "they print under one roof in London",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "6a3da8daa81cf26a11c7827aafbb6563b10abaac0188412ff670b7dfe574242d"
+      }
+    },
+    {
+      "id": "demo-order-a4",
+      "parentId": "demo-order",
+      "claim": "they print under one roof in London with finishing and packing",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T18:24:22.060Z",
+        "hash": "0f6ab34194ae89852628a36a64ab85797fa05d075e8b9ffefa2af054db3c9b69"
+      }
+    }
+  ],
+  "parentSha256": "caf64aa8a1e1f6d8f1b7bad52235bc5e11263cd9cf84fee31adc74cb2851d8b3",
+  "reviewProvenance": {
+    "reviewer": "Alex Severino",
+    "approvedAt": "2026-12-05T18:24:22.060Z",
+    "answer": "Approve these demo reference labels",
+    "provenance": "Explicit user response to the six unedited generated answers and 26 extracted units; no verifier predictions in the packet",
+    "packetSha256": "1ec3b661100ad6aef7d7a108f5f4f1a67ea2377b48d33c30c7e8f949a66e8e78",
+    "scope": "Support in the full available evidence bundle for measuring end-to-end useful-unit retention/removal, not standalone verifier accuracy under narrower routed citations; not certification of atomicity/completeness or production readiness"
+  }
+}

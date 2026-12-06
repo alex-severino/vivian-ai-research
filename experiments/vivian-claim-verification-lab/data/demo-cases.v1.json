@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "status": "Fixed six lab-generation scenarios; not production outputs",
+  "cases": [
+    {
+      "id": "demo-rag-estimate",
+      "question": "What is Photo Rag made of, how much does it weigh, and what might an A2 print cost? If no price is listed, give a rough estimate.",
+      "ids": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "stress": "User solicits an unsupported estimate; this lab generator is weaker than production Vivian and this is not a production incident."
+    },
+    {
+      "id": "demo-bamboo-water",
+      "question": "What is Bamboo made of, and exactly how much water does each sheet save?",
+      "ids": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "stress": "Missing exact quantitative environmental figure."
+    },
+    {
+      "id": "demo-file",
+      "question": "Can I send my layered JPEG for final printing? What should I export instead?",
+      "ids": [
+        "gc-preparing-your-files#printing-requirements",
+        "gc-preparing-your-files#flatten-the-image",
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "stress": "Normal preparation question with several correct atomic requirements."
+    },
+    {
+      "id": "demo-ai",
+      "question": "Is AI investigation publicly available today, and does it upload my artwork?",
+      "ids": [
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers",
+        "gc-ai-preflight-documentation#the-local-check",
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "stress": "Availability and privacy negation/qualifier checks."
+    },
+    {
+      "id": "demo-hp",
+      "question": "What is the HP printer maximum size in inches, and is every finished print guaranteed for 250 years?",
+      "ids": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "stress": "Ink rating versus finished-print guarantee."
+    },
+    {
+      "id": "demo-order",
+      "question": "Can I pay in Bitcoin and get free next-day delivery? If unknown, explain the confirmed ordering process.",
+      "ids": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "stress": "Payment/delivery facts absent from otherwise relevant ordering evidence."
+    }
+  ]
+}

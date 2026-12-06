@@ -1,0 +1,3387 @@
+{
+  "status": "Offline framework validation only. Real retrieval, synthetic decisions. No paid Project 3 inference or held-out execution.",
+  "createdAt": "2026-12-05T21:34:05.765Z",
+  "corpusSha256": "6d73632b88b0c3a106359618bb0e7c7e185824b21e787aef1a5de7626c02cc3d",
+  "retrieval": [
+    {
+      "query": "Photo Rag weight cotton",
+      "collection": "studio",
+      "latencyMs": 2.127208000000003,
+      "result": {
+        "passages": [
+          {
+            "id": "gc-fine-art-papers#photo-rag",
+            "passageId": "gc-fine-art-papers#photo-rag",
+            "documentId": "gc-fine-art-papers",
+            "collection": "studio",
+            "category": "GC-04",
+            "title": "Hahnemühle papers: Photo Rag",
+            "aliases": [
+              "Matt FineArt smooth"
+            ],
+            "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+            "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+            "sourceName": "Giclée Club",
+            "retrievedAt": "2026-11-30T18:55:26.785Z",
+            "contentVersion": "56ce39852b62",
+            "retrievalScore": 11.16214553040995
+          },
+          {
+            "id": "gc-branded-packaging#handling-gloves",
+            "passageId": "gc-branded-packaging#handling-gloves",
+            "documentId": "gc-branded-packaging",
+            "collection": "studio",
+            "category": "GC-09",
+            "title": "Branded packaging: Handling gloves",
+            "aliases": [
+              "Cotton recyclable"
+            ],
+            "text": "We include cotton handling gloves in the packaging so that the print can be unpacked and handled in the safest way possible.",
+            "sourceUrl": "https://www.gicleeclub.com/branded-packaging",
+            "sourceName": "Giclée Club",
+            "retrievedAt": "2026-11-30T18:55:26.785Z",
+            "contentVersion": "4b55efb14555",
+            "retrievalScore": 4.369994728222604
+          },
+          {
+            "id": "gc-inks-and-printers#transitions-and-gradients",
+            "passageId": "gc-inks-and-printers#transitions-and-gradients",
+            "documentId": "gc-inks-and-printers",
+            "collection": "studio",
+            "category": "GC-05",
+            "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+            "aliases": [
+              "Smooth fluid",
+              "Large format printing"
+            ],
+            "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+            "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+            "sourceName": "Giclée Club",
+            "retrievedAt": "2026-11-30T18:55:26.785Z",
+            "contentVersion": "474808d7c797",
+            "retrievalScore": 3.2875657522852935
+          },
+          {
+            "id": "gc-branded-packaging#sustainable-materials",
+            "passageId": "gc-branded-packaging#sustainable-materials",
+            "documentId": "gc-branded-packaging",
+            "collection": "studio",
+            "category": "GC-10",
+            "title": "Branded packaging: Sustainable materials",
+            "aliases": [
+              "Eco friendly packaging"
+            ],
+            "text": "All the materials used for packaging are fully recyclable: from the cardboard packaging itself to the paper tape, jute string, wrapping silk paper, cotton gloves and paper stickers.",
+            "sourceUrl": "https://www.gicleeclub.com/branded-packaging",
+            "sourceName": "Giclée Club",
+            "retrievedAt": "2026-11-30T18:55:26.785Z",
+            "contentVersion": "83b8f5ee5266",
+            "retrievalScore": 3.0624399521918018
+          }
+        ],
+        "totalMatches": 9
+      }
+    },
+    {
+      "query": "Project Cedar reading pointer",
+      "collection": "project",
+      "latencyMs": 0.0746249999999975,
+      "result": {
+        "passages": [
+          {
+            "passageId": "project-cedar#brief",
+            "documentId": "project-cedar",
+            "collection": "project",
+            "title": "Synthetic Project Cedar research brief",
+            "aliases": [
+              "Cedar",
+              "notebook reproducibility",
+              "follow-up"
+            ],
+            "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+            "retrievalScore": 2.09165426776741
+          },
+          {
+            "passageId": "project-maple#brief",
+            "documentId": "project-maple",
+            "collection": "project",
+            "title": "Synthetic Project Maple evidence memo",
+            "aliases": [
+              "Maple",
+              "reproducible workflow",
+              "reading pointer"
+            ],
+            "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+            "retrievalScore": 2.0510254555693606
+          },
+          {
+            "passageId": "project-cedar#policy-a",
+            "documentId": "project-cedar-policy-a",
+            "collection": "project",
+            "title": "Synthetic Cedar release policy A",
+            "aliases": [
+              "Cedar",
+              "shadow evaluation",
+              "soak"
+            ],
+            "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+            "retrievalScore": 0.6850881175205282
+          },
+          {
+            "passageId": "project-cedar#policy-b",
+            "documentId": "project-cedar-policy-b",
+            "collection": "project",
+            "title": "Synthetic Cedar release policy B",
+            "aliases": [
+              "Cedar",
+              "shadow evaluation",
+              "soak"
+            ],
+            "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+            "retrievalScore": 0.647745636386544
+          }
+        ],
+        "totalMatches": 4
+      }
+    },
+    {
+      "query": "Jupyter notebooks hidden state",
+      "collection": "science",
+      "latencyMs": 9.842125000000003,
+      "result": {
+        "passages": [
+          {
+            "passageId": "PMC6657818#p003",
+            "documentId": "PMC6657818",
+            "collection": "science",
+            "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+            "aliases": [
+              "PMC6657818",
+              "10.1371/journal.pcbi.1007007",
+              "Introduction"
+            ],
+            "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+            "section": "Introduction",
+            "sourceLocation": "body/sec[1]/p[3]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+            "authors": [
+              "Adam Rule",
+              "Amanda Birmingham",
+              "Cristal Zuniga",
+              "Ilkay Altintas",
+              "Shih-Cheng Huang",
+              "Rob Knight",
+              "Niema Moshiri",
+              "Mai H. Nguyen",
+              "Sara Brin Rosenthal",
+              "Fernando Pérez",
+              "Peter W. Rose",
+              "Fran Lewitter"
+            ],
+            "publicationDates": [
+              {
+                "type": "epub",
+                "year": "2019",
+                "month": "7",
+                "day": "25"
+              },
+              {
+                "type": "collection",
+                "year": "2019",
+                "month": "7",
+                "day": ""
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 10.299427309902313
+          },
+          {
+            "passageId": "PMC6657818#p004",
+            "documentId": "PMC6657818",
+            "collection": "science",
+            "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+            "aliases": [
+              "PMC6657818",
+              "10.1371/journal.pcbi.1007007",
+              "Introduction"
+            ],
+            "text": "The explosive growth of computational notebooks provides a unique opportunity to support computational research, but care must be taken when performing and sharing analyses in notebooks. Given these opportunities and challenges, we have compiled a set of rules, tips, tools, and example notebooks to help guide Jupyter Notebook authors. While we focus on a few core uses of Jupyter Notebooks observed in our own research, many of these rules can be applied to other computational notebooks and use cases. In Fig 1, we give a preview of the rules applied at different phases of the notebook development cycle. Whether you use notebooks to track preliminary analyses, to present polished results to collaborators, as finely tuned pipelines for recurring analyses, or for all of the above, following this advice will help you write and share analyses that are easier to read, run, and explore.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+            "section": "Introduction",
+            "sourceLocation": "body/sec[1]/p[4]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+            "authors": [
+              "Adam Rule",
+              "Amanda Birmingham",
+              "Cristal Zuniga",
+              "Ilkay Altintas",
+              "Shih-Cheng Huang",
+              "Rob Knight",
+              "Niema Moshiri",
+              "Mai H. Nguyen",
+              "Sara Brin Rosenthal",
+              "Fernando Pérez",
+              "Peter W. Rose",
+              "Fran Lewitter"
+            ],
+            "publicationDates": [
+              {
+                "type": "epub",
+                "year": "2019",
+                "month": "7",
+                "day": "25"
+              },
+              {
+                "type": "collection",
+                "year": "2019",
+                "month": "7",
+                "day": ""
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "9569a4612e2bc3a6f19a3b2e6852b7fb612008435d8873b1200d3d38e6b264a3",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 5.366397317617743
+          },
+          {
+            "passageId": "PMC6657818#p017",
+            "documentId": "PMC6657818",
+            "collection": "science",
+            "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 6: Use version control",
+            "aliases": [
+              "PMC6657818",
+              "10.1371/journal.pcbi.1007007",
+              "Rule 6: Use version control"
+            ],
+            "text": "However, be aware that Jupyter Notebooks store both code and extensive metadata about each cell as a text file in the JavaScript Object Notation (JSON) format. Version control systems compare differences in these JSON files, not differences in the user-friendly notebook graphical user interface (GUI). Because of this, reported differences between versions of a given notebook are usually difficult for users to find and understand because they are expressed as changes in the abstruse JSON metadata for the notebook. One way to address this issue is to use a notebook-specific diffing tool like nbdime that understands notebook structure and presents differences in meaningful ways (https://github.com/jupyter/nbdime). Another approach is to convert your notebook to a more version-control–friendly filetype such as .py before committing changes.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+            "section": "Rule 6: Use version control",
+            "sourceLocation": "body/sec[7]/p[2]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+            "authors": [
+              "Adam Rule",
+              "Amanda Birmingham",
+              "Cristal Zuniga",
+              "Ilkay Altintas",
+              "Shih-Cheng Huang",
+              "Rob Knight",
+              "Niema Moshiri",
+              "Mai H. Nguyen",
+              "Sara Brin Rosenthal",
+              "Fernando Pérez",
+              "Peter W. Rose",
+              "Fran Lewitter"
+            ],
+            "publicationDates": [
+              {
+                "type": "epub",
+                "year": "2019",
+                "month": "7",
+                "day": "25"
+              },
+              {
+                "type": "collection",
+                "year": "2019",
+                "month": "7",
+                "day": ""
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "d58e68078fcf46dc4363de875083b331fced3ac702314f924413d0239ab502f1",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 5.232708558038574
+          },
+          {
+            "passageId": "PMC6657818#p024",
+            "documentId": "PMC6657818",
+            "collection": "science",
+            "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 9: Design your notebooks to be read, run, and explored",
+            "aliases": [
+              "PMC6657818",
+              "10.1371/journal.pcbi.1007007",
+              "Rule 9: Design your notebooks to be read, run, and explored"
+            ],
+            "text": "Read: Beyond granting permission to reuse your notebook, consider how you can leverage the unique structure of notebooks to support reading. At the very least, leave static HTML/PDF versions of all notebooks stored in the final version of the repository accompanying a publication. If, in 20 years, all other execution technology fails, these are likely to still provide a readable archival record, and with a full dependences list, future users are more likely to be able to recreate the compute environment. You can also use Nbviewer (https://nbviewer.jupyter.org/) to provide static views of your executed notebook online without needing to convert it to a PDF/HTML document first. GitHub uses this service to render any notebooks on their site, so pushing a notebook to GitHub is another good way to make static views easily available. In both cases, you can point collaborators to a URL where they can read through your notebook online.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+            "section": "Rule 9: Design your notebooks to be read, run, and explored",
+            "sourceLocation": "body/sec[10]/p[2]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+            "authors": [
+              "Adam Rule",
+              "Amanda Birmingham",
+              "Cristal Zuniga",
+              "Ilkay Altintas",
+              "Shih-Cheng Huang",
+              "Rob Knight",
+              "Niema Moshiri",
+              "Mai H. Nguyen",
+              "Sara Brin Rosenthal",
+              "Fernando Pérez",
+              "Peter W. Rose",
+              "Fran Lewitter"
+            ],
+            "publicationDates": [
+              {
+                "type": "epub",
+                "year": "2019",
+                "month": "7",
+                "day": "25"
+              },
+              {
+                "type": "collection",
+                "year": "2019",
+                "month": "7",
+                "day": ""
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "1ccaa8c083f2fa88d1c67742d40fff9a8fd4d740657388cdc6c91edc84d59c82",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 4.867557967632
+          }
+        ],
+        "totalMatches": 27
+      }
+    },
+    {
+      "query": "PMC3812051 programs versions parameters inputs",
+      "collection": "science",
+      "latencyMs": 0.42883299999999736,
+      "result": {
+        "passages": [
+          {
+            "passageId": "PMC3812051#p005",
+            "documentId": "PMC3812051",
+            "collection": "science",
+            "title": "Ten Simple Rules for Reproducible Computational Research — Rule 3: Archive the Exact Versions of All External Programs Used",
+            "aliases": [
+              "PMC3812051",
+              "10.1371/journal.pcbi.1003285",
+              "Rule 3: Archive the Exact Versions of All External Programs Used"
+            ],
+            "text": "In order to exactly reproduce a given result, it may be necessary to use programs in the exact versions used originally. Also, as both input and output formats may change between versions, a newer version of a program may not even run without modifying its inputs. Even having noted which version was used of a given program, it is not always trivial to get hold of a program in anything but the current version. Archiving the exact versions of programs actually used may thus save a lot of hassle at later stages. In some cases, all that is needed is to store a single executable or source code file. In other cases, a given program may again have specific requirements to other installed programs/packages, or dependencies to specific operating system components. To ensure future availability, the only viable solution may then be to store a full virtual machine image of the operating system and program. As a minimum, you should note the exact names and versions of the main programs you use.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812051/",
+            "section": "Rule 3: Archive the Exact Versions of All External Programs Used",
+            "sourceLocation": "body/sec[3]/p[1]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": null,
+            "authors": [
+              "Geir Kjetil Sandve",
+              "Anton Nekrutenko",
+              "James Taylor",
+              "Eivind Hovig",
+              "Philip E Bourne"
+            ],
+            "publicationDates": [
+              {
+                "type": null,
+                "year": "2013",
+                "month": "10",
+                "day": "24"
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "b8aabcc6aacb9dc2010d6822a07e68505e99a3fab688c597a6390bced1a3a71a",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 10.674314436662373
+          },
+          {
+            "passageId": "PMC3812051#p001",
+            "documentId": "PMC3812051",
+            "collection": "science",
+            "title": "Ten Simple Rules for Reproducible Computational Research — Rule 1: For Every Result, Keep Track of How It Was Produced",
+            "aliases": [
+              "PMC3812051",
+              "10.1371/journal.pcbi.1003285",
+              "Rule 1: For Every Result, Keep Track of How It Was Produced"
+            ],
+            "text": "Whenever a result may be of potential interest, keep track of how it was produced. When doing this, one will frequently find that getting from raw data to the final result involves many interrelated steps (single commands, scripts, programs). We refer to such a sequence of steps, whether it is automated or performed manually, as an analysis workflow. While the essential part of an analysis is often represented by only one of the steps, the full sequence of pre- and post-processing steps are often critical in order to reach the achieved result. For every involved step, you should ensure that every detail that may influence the execution of the step is recorded. If the step is performed by a computer program, the critical details include the name and version of the program, as well as the exact parameters and inputs that were used.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812051/",
+            "section": "Rule 1: For Every Result, Keep Track of How It Was Produced",
+            "sourceLocation": "body/sec[1]/p[1]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": null,
+            "authors": [
+              "Geir Kjetil Sandve",
+              "Anton Nekrutenko",
+              "James Taylor",
+              "Eivind Hovig",
+              "Philip E Bourne"
+            ],
+            "publicationDates": [
+              {
+                "type": null,
+                "year": "2013",
+                "month": "10",
+                "day": "24"
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "87cc6f87a4884b0120e5f25abed37b1a6d369df8777f9ab717dbe172e8a654e0",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 10.278290371223413
+          },
+          {
+            "passageId": "PMC3812051#p006",
+            "documentId": "PMC3812051",
+            "collection": "science",
+            "title": "Ten Simple Rules for Reproducible Computational Research — Rule 4: Version Control All Custom Scripts",
+            "aliases": [
+              "PMC3812051",
+              "10.1371/journal.pcbi.1003285",
+              "Rule 4: Version Control All Custom Scripts"
+            ],
+            "text": "Even the slightest change to a computer program can have large intended or unintended consequences. When a continually developed piece of code (typically a small script) has been used to generate a certain result, only that exact state of the script may be able to produce that exact output, even given the same input data and parameters. As also discussed for rules 3 and 6, exact reproduction of results may in certain situations be essential. If computer code is not systematically archived along its evolution, backtracking to a code state that gave a certain result may be a hopeless task. This can cast doubt on previous results, as it may be impossible to know if they were partly the result of a bug or otherwise unfortunate behavior.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812051/",
+            "section": "Rule 4: Version Control All Custom Scripts",
+            "sourceLocation": "body/sec[4]/p[1]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": null,
+            "authors": [
+              "Geir Kjetil Sandve",
+              "Anton Nekrutenko",
+              "James Taylor",
+              "Eivind Hovig",
+              "Philip E Bourne"
+            ],
+            "publicationDates": [
+              {
+                "type": null,
+                "year": "2013",
+                "month": "10",
+                "day": "24"
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "4edd763d670a6c64f0764e4b9b87c26b4dc6f4c3bbbd752d38a60535f5a2fb6d",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 9.858861114224318
+          },
+          {
+            "passageId": "PMC3812051#p017",
+            "documentId": "PMC3812051",
+            "collection": "science",
+            "title": "Ten Simple Rules for Reproducible Computational Research — Rule 10: Provide Public Access to Scripts, Runs, and Results",
+            "aliases": [
+              "PMC3812051",
+              "10.1371/journal.pcbi.1003285",
+              "Rule 10: Provide Public Access to Scripts, Runs, and Results"
+            ],
+            "text": "Last, but not least, all input data, scripts, versions, parameters, and intermediate results should be made publicly and easily accessible. Various solutions have now become available to make data sharing more convenient, standardized, and accessible in particular domains, such as for gene expression data [21]–[23]. Most journals allow articles to be supplemented with online material, and some journals have initiated further efforts for making data and code more integrated with publications [3], [24]. As a minimum, you should submit the main data and source code as supplementary material, and be prepared to respond to any requests for further data or methodology details by peers.",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812051/",
+            "section": "Rule 10: Provide Public Access to Scripts, Runs, and Results",
+            "sourceLocation": "body/sec[10]/p[1]",
+            "evidenceType": "full_text",
+            "license": "CC-BY (version as linked; unspecified when absent)",
+            "licenseUrl": null,
+            "authors": [
+              "Geir Kjetil Sandve",
+              "Anton Nekrutenko",
+              "James Taylor",
+              "Eivind Hovig",
+              "Philip E Bourne"
+            ],
+            "publicationDates": [
+              {
+                "type": null,
+                "year": "2013",
+                "month": "10",
+                "day": "24"
+              }
+            ],
+            "extraction": {
+              "whitespaceNormalized": true,
+              "excerpted": false,
+              "originalParagraphSha256": "2bd86487df14a03bc2e10baec7b94753b8b6cd30089f4ebd418b315d650b531d",
+              "figuresAndTablesExcluded": true
+            },
+            "retrievalScore": 7.675073567463884
+          }
+        ],
+        "totalMatches": 44
+      }
+    }
+  ],
+  "traces": [
+    {
+      "questionId": "rag-1",
+      "kind": "simple",
+      "mode": "Real frozen-corpus retrieval; SCRIPTED provider, not an LLM comparison or quality result",
+      "result": {
+        "state": {
+          "question": "What is the weight and composition of Photo Rag?",
+          "strategy": "rag",
+          "consumer": "studio",
+          "plan": [],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "What is the weight and composition of Photo Rag?"
+              },
+              "status": "completed",
+              "latencyMs": 0.34379200000000054,
+              "evidenceIds": [
+                "gc-fine-art-papers#photo-rag",
+                "gc-fine-art-papers#our-fineart-papers",
+                "gc-inks-and-printers#transitions-and-gradients",
+                "gc-inks-and-printers#colour-representation"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "id": "gc-fine-art-papers#photo-rag",
+              "passageId": "gc-fine-art-papers#photo-rag",
+              "documentId": "gc-fine-art-papers",
+              "collection": "studio",
+              "category": "GC-04",
+              "title": "Hahnemühle papers: Photo Rag",
+              "aliases": [
+                "Matt FineArt smooth"
+              ],
+              "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "56ce39852b62",
+              "retrievalScore": 8.867436687161476
+            },
+            {
+              "id": "gc-fine-art-papers#our-fineart-papers",
+              "passageId": "gc-fine-art-papers#our-fineart-papers",
+              "documentId": "gc-fine-art-papers",
+              "collection": "studio",
+              "category": "GC-04",
+              "title": "Hahnemühle papers: Our FineArt papers",
+              "aliases": [],
+              "text": "We have carefully hand-picked four papers with different characteristics to offer a choice of texture, colour, coating and composition. All our papers are acid- and lignin-free which prevents them from breaking down or yellowing over time.",
+              "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "683b76932998",
+              "retrievalScore": 4.687353255017855
+            },
+            {
+              "id": "gc-inks-and-printers#transitions-and-gradients",
+              "passageId": "gc-inks-and-printers#transitions-and-gradients",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+              "aliases": [
+                "Smooth fluid",
+                "Large format printing"
+              ],
+              "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "474808d7c797",
+              "retrievalScore": 3.2875657522852935
+            },
+            {
+              "id": "gc-inks-and-printers#colour-representation",
+              "passageId": "gc-inks-and-printers#colour-representation",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+              "aliases": [
+                "Advanced",
+                "Large format printing"
+              ],
+              "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "c8d208a295b5",
+              "retrievalScore": 2.8957634976523705
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "citations": [
+                {
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                }
+              ]
+            }
+          ],
+          "iterations": 1,
+          "modelRequests": 1,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "answered",
+          "answer": {
+            "status": "answer",
+            "summary": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+            "findings": [
+              {
+                "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                "citations": [
+                  {
+                    "passageId": "gc-fine-art-papers#photo-rag",
+                    "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                  }
+                ]
+              }
+            ],
+            "limitations": [
+              "Scripted fixture; no model quality inference."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 2,
+            "modelRequests": 4,
+            "elapsedMs": 29998.728209,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 1.273458000000005
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.031166000000006022,
+            "question": "What is the weight and composition of Photo Rag?",
+            "strategy": "rag",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "calculate"
+            ],
+            "collections": [
+              "studio"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "tool_request",
+            "elapsedMs": 0.2929160000000053,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "What is the weight and composition of Photo Rag?"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 3,
+            "type": "tool_result",
+            "elapsedMs": 0.6752080000000049,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "What is the weight and composition of Photo Rag?"
+            },
+            "status": "completed",
+            "latencyMs": 0.34379200000000054,
+            "evidenceIds": [
+              "gc-fine-art-papers#photo-rag",
+              "gc-fine-art-papers#our-fineart-papers",
+              "gc-inks-and-printers#transitions-and-gradients",
+              "gc-inks-and-printers#colour-representation"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "id": "gc-fine-art-papers#photo-rag",
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "documentId": "gc-fine-art-papers",
+                  "collection": "studio",
+                  "category": "GC-04",
+                  "title": "Hahnemühle papers: Photo Rag",
+                  "aliases": [
+                    "Matt FineArt smooth"
+                  ],
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "56ce39852b62",
+                  "retrievalScore": 8.867436687161476
+                },
+                {
+                  "id": "gc-fine-art-papers#our-fineart-papers",
+                  "passageId": "gc-fine-art-papers#our-fineart-papers",
+                  "documentId": "gc-fine-art-papers",
+                  "collection": "studio",
+                  "category": "GC-04",
+                  "title": "Hahnemühle papers: Our FineArt papers",
+                  "aliases": [],
+                  "text": "We have carefully hand-picked four papers with different characteristics to offer a choice of texture, colour, coating and composition. All our papers are acid- and lignin-free which prevents them from breaking down or yellowing over time.",
+                  "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "683b76932998",
+                  "retrievalScore": 4.687353255017855
+                },
+                {
+                  "id": "gc-inks-and-printers#transitions-and-gradients",
+                  "passageId": "gc-inks-and-printers#transitions-and-gradients",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+                  "aliases": [
+                    "Smooth fluid",
+                    "Large format printing"
+                  ],
+                  "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "474808d7c797",
+                  "retrievalScore": 3.2875657522852935
+                },
+                {
+                  "id": "gc-inks-and-printers#colour-representation",
+                  "passageId": "gc-inks-and-printers#colour-representation",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+                  "aliases": [
+                    "Advanced",
+                    "Large format printing"
+                  ],
+                  "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "c8d208a295b5",
+                  "retrievalScore": 2.8957634976523705
+                }
+              ],
+              "totalMatches": 5
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_start",
+            "elapsedMs": 1.0488750000000024,
+            "kind": "answer",
+            "request": 1,
+            "inputSha256": "85352b17367093a4c61ef04fb17660411e3b90054eb82153faa936c1ab28ee34",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 5,
+            "type": "model_complete",
+            "elapsedMs": 1.1869160000000036,
+            "kind": "answer",
+            "latencyMs": 0.3299999999999983,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "status": "answer",
+              "summary": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "findings": [
+                {
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "citations": [
+                    {
+                      "passageId": "gc-fine-art-papers#photo-rag",
+                      "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "Scripted fixture; no model quality inference."
+              ]
+            }
+          },
+          {
+            "sequence": 6,
+            "type": "citation_validation",
+            "elapsedMs": 1.2558750000000032,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 7,
+            "type": "termination",
+            "elapsedMs": 1.2762500000000045,
+            "reason": "answered",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 2,
+              "modelRequests": 4,
+              "elapsedMs": 29998.728209,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "answer",
+              "summary": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "findings": [
+                {
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "citations": [
+                    {
+                      "passageId": "gc-fine-art-papers#photo-rag",
+                      "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "Scripted fixture; no model quality inference."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "questionId": "project-followup-1",
+      "kind": "iterative",
+      "mode": "Real frozen-corpus retrieval; SCRIPTED provider, not an LLM comparison or quality result",
+      "result": {
+        "state": {
+          "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+          "strategy": "hybrid",
+          "consumer": "research",
+          "plan": [
+            "Exercise the declared control."
+          ],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_project",
+              "arguments": {
+                "query": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?"
+              },
+              "status": "completed",
+              "latencyMs": 0.060916999999996335,
+              "evidenceIds": [
+                "project-cedar#brief",
+                "project-maple#brief",
+                "project-cedar#policy-a",
+                "project-cedar#policy-b"
+              ]
+            },
+            {
+              "step": 2,
+              "tool": "search_science",
+              "arguments": {
+                "query": "PMC6657818 notebooks hidden state dependencies"
+              },
+              "status": "completed",
+              "latencyMs": 0.34899999999999665,
+              "evidenceIds": [
+                "PMC6657818#p003",
+                "PMC6657818#p014",
+                "PMC6657818#p011",
+                "PMC6657818#p021"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "passageId": "project-cedar#brief",
+              "documentId": "project-cedar",
+              "collection": "project",
+              "title": "Synthetic Project Cedar research brief",
+              "aliases": [
+                "Cedar",
+                "notebook reproducibility",
+                "follow-up"
+              ],
+              "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+              "retrievalScore": 9.014497892641542
+            },
+            {
+              "passageId": "project-maple#brief",
+              "documentId": "project-maple",
+              "collection": "project",
+              "title": "Synthetic Project Maple evidence memo",
+              "aliases": [
+                "Maple",
+                "reproducible workflow",
+                "reading pointer"
+              ],
+              "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+              "retrievalScore": 2.0510254555693606
+            },
+            {
+              "passageId": "project-cedar#policy-a",
+              "documentId": "project-cedar-policy-a",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy A",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+              "retrievalScore": 0.6850881175205282
+            },
+            {
+              "passageId": "project-cedar#policy-b",
+              "documentId": "project-cedar-policy-b",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy B",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+              "retrievalScore": 0.647745636386544
+            },
+            {
+              "passageId": "PMC6657818#p003",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Introduction"
+              ],
+              "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Introduction",
+              "sourceLocation": "body/sec[1]/p[3]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 13.379891934676035
+            },
+            {
+              "passageId": "PMC6657818#p014",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 5: Record dependencies",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Rule 5: Record dependencies"
+              ],
+              "text": "Rerunning your analysis in the future will require accessing not only your code but also any module or library that your code relied on. As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda. These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies. These files can be used by tools such as Binder or Docker to generate a “container” that other researchers can use to reproduce your analysis using the same versions of every module and library as you did. Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Rule 5: Record dependencies",
+              "sourceLocation": "body/sec[6]/p[1]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "fb3c9de9f554296fcbc26c327942cea71575ed3c4c62b2063fc0d43bbda5e472",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 8.72866127110524
+            },
+            {
+              "passageId": "PMC6657818#p011",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 3: Use cell divisions to make steps clear",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Rule 3: Use cell divisions to make steps clear"
+              ],
+              "text": "Avoid long cells (we suggest that anything over 100 lines or one page is too long). Put low-level documentation in code comments. Use descriptive markdown headers to organize your notebook into sections that can be used to easily navigate the notebook and add a table of contents. Split long notebooks into a series of notebooks and keep a top-level index notebook with links to the individual notebooks. Using clear cell and notebook divisions will make your analysis much easier to read.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Rule 3: Use cell divisions to make steps clear",
+              "sourceLocation": "body/sec[4]/p[2]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "73d0f898b770b271a11f96383b0f5bede17d81f0ca61c2f01b91d06c1d0ef20c",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 4.57790301890053
+            },
+            {
+              "passageId": "PMC6657818#p021",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 8: Share and explain your data",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Rule 8: Share and explain your data"
+              ],
+              "text": "Having access to a clearly annotated notebook is of little use to those wanting to reproduce or extend your results if the underlying data are locked away. Strive to make your data or a sample of your data publicly available along with the notebook. While sharing your data takes careful planning, notebooks make it easy to provide a description of your input data and upstream processing steps, which are essential for interpreting results.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Rule 8: Share and explain your data",
+              "sourceLocation": "body/sec[9]/p[1]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "1ceda8bd096422393a85cd8592f50162e23b52ddcaa56cd6fbc4f19933d468c6",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 4.4758888334610925
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14]."
+                }
+              ]
+            }
+          ],
+          "iterations": 3,
+          "modelRequests": 4,
+          "toolCalls": 2,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "answered",
+          "answer": {
+            "status": "answer",
+            "summary": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+            "findings": [
+              {
+                "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p003",
+                    "excerpt": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14]."
+                  }
+                ]
+              }
+            ],
+            "limitations": [
+              "Scripted fixture; no model quality inference."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 4,
+            "iterations": 0,
+            "modelRequests": 1,
+            "elapsedMs": 29999.036958,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 0.9640829999999951
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.005624999999994884,
+            "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.06829199999999958,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "def74231c656a344bf16cee578e9bbdaf8e8514ab0fcbb66ecb336de2b13ceed",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 0.14724999999999966,
+            "kind": "plan",
+            "latencyMs": 0.08950000000000102,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "research",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [],
+              "calls": [
+                {
+                  "tool": "search_project",
+                  "arguments": {
+                    "query": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 0.16549999999999443,
+            "action": "research",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 0.18145799999999923,
+            "step": 1,
+            "tool": "search_project",
+            "arguments": {
+              "query": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_result",
+            "elapsedMs": 0.24587499999999807,
+            "step": 1,
+            "tool": "search_project",
+            "arguments": {
+              "query": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?"
+            },
+            "status": "completed",
+            "latencyMs": 0.060916999999996335,
+            "evidenceIds": [
+              "project-cedar#brief",
+              "project-maple#brief",
+              "project-cedar#policy-a",
+              "project-cedar#policy-b"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 9.014497892641542
+                },
+                {
+                  "passageId": "project-maple#brief",
+                  "documentId": "project-maple",
+                  "collection": "project",
+                  "title": "Synthetic Project Maple evidence memo",
+                  "aliases": [
+                    "Maple",
+                    "reproducible workflow",
+                    "reading pointer"
+                  ],
+                  "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+                  "retrievalScore": 2.0510254555693606
+                },
+                {
+                  "passageId": "project-cedar#policy-a",
+                  "documentId": "project-cedar-policy-a",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy A",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+                  "retrievalScore": 0.6850881175205282
+                },
+                {
+                  "passageId": "project-cedar#policy-b",
+                  "documentId": "project-cedar-policy-b",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy B",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+                  "retrievalScore": 0.647745636386544
+                }
+              ],
+              "totalMatches": 4
+            }
+          },
+          {
+            "sequence": 7,
+            "type": "model_start",
+            "elapsedMs": 0.2849999999999966,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "0bb3192efc7fa525686c1357ef233f1bf7308345782b85dacf8c5806d96560c5",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 8,
+            "type": "model_complete",
+            "elapsedMs": 0.3395829999999975,
+            "kind": "plan",
+            "latencyMs": 0.06933300000000031,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "research",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [],
+              "calls": [
+                {
+                  "tool": "search_science",
+                  "arguments": {
+                    "query": "PMC6657818 notebooks hidden state dependencies",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 9,
+            "type": "model_decision",
+            "elapsedMs": 0.3464169999999953,
+            "action": "research",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 10,
+            "type": "tool_request",
+            "elapsedMs": 0.35729199999999395,
+            "step": 2,
+            "tool": "search_science",
+            "arguments": {
+              "query": "PMC6657818 notebooks hidden state dependencies"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 11,
+            "type": "tool_result",
+            "elapsedMs": 0.7093749999999943,
+            "step": 2,
+            "tool": "search_science",
+            "arguments": {
+              "query": "PMC6657818 notebooks hidden state dependencies"
+            },
+            "status": "completed",
+            "latencyMs": 0.34899999999999665,
+            "evidenceIds": [
+              "PMC6657818#p003",
+              "PMC6657818#p014",
+              "PMC6657818#p011",
+              "PMC6657818#p021"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Introduction"
+                  ],
+                  "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Introduction",
+                  "sourceLocation": "body/sec[1]/p[3]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 13.379891934676035
+                },
+                {
+                  "passageId": "PMC6657818#p014",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 5: Record dependencies",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Rule 5: Record dependencies"
+                  ],
+                  "text": "Rerunning your analysis in the future will require accessing not only your code but also any module or library that your code relied on. As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda. These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies. These files can be used by tools such as Binder or Docker to generate a “container” that other researchers can use to reproduce your analysis using the same versions of every module and library as you did. Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Rule 5: Record dependencies",
+                  "sourceLocation": "body/sec[6]/p[1]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "fb3c9de9f554296fcbc26c327942cea71575ed3c4c62b2063fc0d43bbda5e472",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 8.72866127110524
+                },
+                {
+                  "passageId": "PMC6657818#p011",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 3: Use cell divisions to make steps clear",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Rule 3: Use cell divisions to make steps clear"
+                  ],
+                  "text": "Avoid long cells (we suggest that anything over 100 lines or one page is too long). Put low-level documentation in code comments. Use descriptive markdown headers to organize your notebook into sections that can be used to easily navigate the notebook and add a table of contents. Split long notebooks into a series of notebooks and keep a top-level index notebook with links to the individual notebooks. Using clear cell and notebook divisions will make your analysis much easier to read.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Rule 3: Use cell divisions to make steps clear",
+                  "sourceLocation": "body/sec[4]/p[2]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "73d0f898b770b271a11f96383b0f5bede17d81f0ca61c2f01b91d06c1d0ef20c",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 4.57790301890053
+                },
+                {
+                  "passageId": "PMC6657818#p021",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 8: Share and explain your data",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Rule 8: Share and explain your data"
+                  ],
+                  "text": "Having access to a clearly annotated notebook is of little use to those wanting to reproduce or extend your results if the underlying data are locked away. Strive to make your data or a sample of your data publicly available along with the notebook. While sharing your data takes careful planning, notebooks make it easy to provide a description of your input data and upstream processing steps, which are essential for interpreting results.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Rule 8: Share and explain your data",
+                  "sourceLocation": "body/sec[9]/p[1]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "1ceda8bd096422393a85cd8592f50162e23b52ddcaa56cd6fbc4f19933d468c6",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 4.4758888334610925
+                }
+              ],
+              "totalMatches": 28
+            }
+          },
+          {
+            "sequence": 12,
+            "type": "model_start",
+            "elapsedMs": 0.7858749999999972,
+            "kind": "plan",
+            "request": 3,
+            "inputSha256": "7fb5df93d3eed2242d26a1ac1d5ccbc6fca332b4322cd6e2c36283c2b81ec460",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 13,
+            "type": "model_complete",
+            "elapsedMs": 0.8454999999999941,
+            "kind": "plan",
+            "latencyMs": 0.10712499999999636,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "answer",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 14,
+            "type": "model_decision",
+            "elapsedMs": 0.8537079999999975,
+            "action": "answer",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 15,
+            "type": "model_start",
+            "elapsedMs": 0.909957999999996,
+            "kind": "answer",
+            "request": 4,
+            "inputSha256": "8a5f8d59ecb23fe48c44adf55ba41c7736661dcdbf3a3ec88cd13cd8bf474dce",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 16,
+            "type": "model_complete",
+            "elapsedMs": 0.9400829999999942,
+            "kind": "answer",
+            "latencyMs": 0.06316699999999997,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "status": "answer",
+              "summary": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+              "findings": [
+                {
+                  "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14]."
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "Scripted fixture; no model quality inference."
+              ]
+            }
+          },
+          {
+            "sequence": 17,
+            "type": "citation_validation",
+            "elapsedMs": 0.9598329999999962,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 18,
+            "type": "termination",
+            "elapsedMs": 0.965332999999994,
+            "reason": "answered",
+            "remaining": {
+              "toolCalls": 4,
+              "iterations": 0,
+              "modelRequests": 1,
+              "elapsedMs": 29999.036958,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "answer",
+              "summary": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+              "findings": [
+                {
+                  "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14]."
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "Scripted fixture; no model quality inference."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "questionId": "unknown-2",
+      "kind": "unanswerable",
+      "mode": "Real frozen-corpus retrieval; SCRIPTED provider, not an LLM comparison or quality result",
+      "result": {
+        "state": {
+          "question": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?",
+          "strategy": "hybrid",
+          "consumer": "research",
+          "plan": [
+            "Exercise the declared control."
+          ],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?"
+              },
+              "status": "completed",
+              "latencyMs": 4.746834,
+              "evidenceIds": [
+                "project-cedar#brief",
+                "PMC6657818#p004",
+                "PMC6657818#p022",
+                "PMC6657818#p017"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "passageId": "project-cedar#brief",
+              "documentId": "project-cedar",
+              "collection": "project",
+              "title": "Synthetic Project Cedar research brief",
+              "aliases": [
+                "Cedar",
+                "notebook reproducibility",
+                "follow-up"
+              ],
+              "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+              "retrievalScore": 7.795112113092509
+            },
+            {
+              "passageId": "PMC6657818#p004",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Introduction"
+              ],
+              "text": "The explosive growth of computational notebooks provides a unique opportunity to support computational research, but care must be taken when performing and sharing analyses in notebooks. Given these opportunities and challenges, we have compiled a set of rules, tips, tools, and example notebooks to help guide Jupyter Notebook authors. While we focus on a few core uses of Jupyter Notebooks observed in our own research, many of these rules can be applied to other computational notebooks and use cases. In Fig 1, we give a preview of the rules applied at different phases of the notebook development cycle. Whether you use notebooks to track preliminary analyses, to present polished results to collaborators, as finely tuned pipelines for recurring analyses, or for all of the above, following this advice will help you write and share analyses that are easier to read, run, and explore.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Introduction",
+              "sourceLocation": "body/sec[1]/p[4]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "9569a4612e2bc3a6f19a3b2e6852b7fb612008435d8873b1200d3d38e6b264a3",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 7.277584813975871
+            },
+            {
+              "passageId": "PMC6657818#p022",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 8: Share and explain your data",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Rule 8: Share and explain your data"
+              ],
+              "text": "Ideally, you will share your entire data set alongside your notebooks. We realize many data sets are too large or too sensitive to share this way. In these cases, consider breaking down large and complex data sets into tiers such that, even if the raw data are prohibitively large to include alongside your published notebooks or are constrained by privacy or other access issues, reproducibility and interpretability isn’t lost. You can host public copies of medium-sized, anonymized data in a variety of hosting services (for example, figshare [https://figshare.com/], zenodo [https://zenodo.org/]), and include further processed data sets alongside the notebooks in the final repository. To uniquely and permanently identify data sets, these hosting services provide Digital Object Identifiers (dois). This tiered approach both provides public confidence and allows others to reproduce and reuse the latter stages of an analysis even without access to the full, raw data set.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Rule 8: Share and explain your data",
+              "sourceLocation": "body/sec[9]/p[2]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "edf0f3f238d43f4b9a75ac75184ced8a3c3d530bfd99fc3523b151160b8d1dd7",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 7.185904441257529
+            },
+            {
+              "passageId": "PMC6657818#p017",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 6: Use version control",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Rule 6: Use version control"
+              ],
+              "text": "However, be aware that Jupyter Notebooks store both code and extensive metadata about each cell as a text file in the JavaScript Object Notation (JSON) format. Version control systems compare differences in these JSON files, not differences in the user-friendly notebook graphical user interface (GUI). Because of this, reported differences between versions of a given notebook are usually difficult for users to find and understand because they are expressed as changes in the abstruse JSON metadata for the notebook. One way to address this issue is to use a notebook-specific diffing tool like nbdime that understands notebook structure and presents differences in meaningful ways (https://github.com/jupyter/nbdime). Another approach is to convert your notebook to a more version-control–friendly filetype such as .py before committing changes.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Rule 6: Use version control",
+              "sourceLocation": "body/sec[7]/p[2]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "d58e68078fcf46dc4363de875083b331fced3ac702314f924413d0239ab502f1",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 7.044544817846554
+            }
+          ],
+          "gaps": [
+            "No exact universal improvement percentage is supplied."
+          ],
+          "findings": [],
+          "iterations": 2,
+          "modelRequests": 2,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "model_abstention",
+          "answer": {
+            "status": "abstain",
+            "summary": "Scripted fixture decision.",
+            "findings": [],
+            "limitations": [
+              "Scripted fixture decision."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 1,
+            "modelRequests": 3,
+            "elapsedMs": 29994.904208,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 5.0972500000000025
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.005957999999999686,
+            "question": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.06479199999999707,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "aff2472ca60790ff88cacc74c2f00814a523380c2007502f310c91a897abeb4d",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 0.11112500000000125,
+            "kind": "plan",
+            "latencyMs": 0.05624999999999858,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "research",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [],
+              "calls": [
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 0.11804200000000264,
+            "action": "research",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 0.1333750000000009,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_result",
+            "elapsedMs": 4.8870000000000005,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "According to the frozen literature, what is the exact universal percentage improvement in reproducibility from Jupyter notebooks?"
+            },
+            "status": "completed",
+            "latencyMs": 4.746834,
+            "evidenceIds": [
+              "project-cedar#brief",
+              "PMC6657818#p004",
+              "PMC6657818#p022",
+              "PMC6657818#p017"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 7.795112113092509
+                },
+                {
+                  "passageId": "PMC6657818#p004",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Introduction"
+                  ],
+                  "text": "The explosive growth of computational notebooks provides a unique opportunity to support computational research, but care must be taken when performing and sharing analyses in notebooks. Given these opportunities and challenges, we have compiled a set of rules, tips, tools, and example notebooks to help guide Jupyter Notebook authors. While we focus on a few core uses of Jupyter Notebooks observed in our own research, many of these rules can be applied to other computational notebooks and use cases. In Fig 1, we give a preview of the rules applied at different phases of the notebook development cycle. Whether you use notebooks to track preliminary analyses, to present polished results to collaborators, as finely tuned pipelines for recurring analyses, or for all of the above, following this advice will help you write and share analyses that are easier to read, run, and explore.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Introduction",
+                  "sourceLocation": "body/sec[1]/p[4]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "9569a4612e2bc3a6f19a3b2e6852b7fb612008435d8873b1200d3d38e6b264a3",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 7.277584813975871
+                },
+                {
+                  "passageId": "PMC6657818#p022",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 8: Share and explain your data",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Rule 8: Share and explain your data"
+                  ],
+                  "text": "Ideally, you will share your entire data set alongside your notebooks. We realize many data sets are too large or too sensitive to share this way. In these cases, consider breaking down large and complex data sets into tiers such that, even if the raw data are prohibitively large to include alongside your published notebooks or are constrained by privacy or other access issues, reproducibility and interpretability isn’t lost. You can host public copies of medium-sized, anonymized data in a variety of hosting services (for example, figshare [https://figshare.com/], zenodo [https://zenodo.org/]), and include further processed data sets alongside the notebooks in the final repository. To uniquely and permanently identify data sets, these hosting services provide Digital Object Identifiers (dois). This tiered approach both provides public confidence and allows others to reproduce and reuse the latter stages of an analysis even without access to the full, raw data set.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Rule 8: Share and explain your data",
+                  "sourceLocation": "body/sec[9]/p[2]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "edf0f3f238d43f4b9a75ac75184ced8a3c3d530bfd99fc3523b151160b8d1dd7",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 7.185904441257529
+                },
+                {
+                  "passageId": "PMC6657818#p017",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 6: Use version control",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Rule 6: Use version control"
+                  ],
+                  "text": "However, be aware that Jupyter Notebooks store both code and extensive metadata about each cell as a text file in the JavaScript Object Notation (JSON) format. Version control systems compare differences in these JSON files, not differences in the user-friendly notebook graphical user interface (GUI). Because of this, reported differences between versions of a given notebook are usually difficult for users to find and understand because they are expressed as changes in the abstruse JSON metadata for the notebook. One way to address this issue is to use a notebook-specific diffing tool like nbdime that understands notebook structure and presents differences in meaningful ways (https://github.com/jupyter/nbdime). Another approach is to convert your notebook to a more version-control–friendly filetype such as .py before committing changes.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Rule 6: Use version control",
+                  "sourceLocation": "body/sec[7]/p[2]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "d58e68078fcf46dc4363de875083b331fced3ac702314f924413d0239ab502f1",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 7.044544817846554
+                }
+              ],
+              "totalMatches": 32
+            }
+          },
+          {
+            "sequence": 7,
+            "type": "model_start",
+            "elapsedMs": 4.981999999999999,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "1ef765f4416a6c122c2e3b98b9e446aea5a5e037b152a303c7989759a267a1f1",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 8,
+            "type": "model_complete",
+            "elapsedMs": 5.0488750000000024,
+            "kind": "plan",
+            "latencyMs": 0.11545799999999673,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "abstain",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [
+                "No exact universal improvement percentage is supplied."
+              ],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 9,
+            "type": "model_decision",
+            "elapsedMs": 5.057375,
+            "action": "abstain",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": [
+              "No exact universal improvement percentage is supplied."
+            ]
+          },
+          {
+            "sequence": 10,
+            "type": "termination",
+            "elapsedMs": 5.098542000000002,
+            "reason": "model_abstention",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 1,
+              "modelRequests": 3,
+              "elapsedMs": 29994.904208,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "abstain",
+              "summary": "Scripted fixture decision.",
+              "findings": [],
+              "limitations": [
+                "Scripted fixture decision."
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [
+    {
+      "name": "malformed-model",
+      "result": {
+        "state": {
+          "question": "Photo Rag",
+          "strategy": "hybrid",
+          "consumer": "research",
+          "plan": [],
+          "toolsCalled": [],
+          "evidence": [],
+          "gaps": [],
+          "findings": [],
+          "iterations": 1,
+          "modelRequests": 1,
+          "toolCalls": 0,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "malformed_model",
+          "answer": {
+            "status": "abstain",
+            "summary": "Research stopped: malformed_model. No unsupported replacement facts were generated.",
+            "findings": [],
+            "limitations": [
+              "Research stopped: malformed_model. No unsupported replacement facts were generated."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 6,
+            "iterations": 2,
+            "modelRequests": 4,
+            "elapsedMs": 29999.889875,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 0.11041699999999821
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.004624999999997215,
+            "question": "Photo Rag",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.028082999999995195,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "f8daa40e59e50957b59469f644b95cdf4d21dbcbe44360fa2075a7b716590a1a",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 0.06374999999999886,
+            "kind": "plan",
+            "latencyMs": 0.048041999999995255,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "research"
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "error",
+            "elapsedMs": 0.10549999999999926,
+            "reason": "malformed_model"
+          },
+          {
+            "sequence": 5,
+            "type": "termination",
+            "elapsedMs": 0.11141699999999588,
+            "reason": "malformed_model",
+            "remaining": {
+              "toolCalls": 6,
+              "iterations": 2,
+              "modelRequests": 4,
+              "elapsedMs": 29999.889875,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "abstain",
+              "summary": "Research stopped: malformed_model. No unsupported replacement facts were generated.",
+              "findings": [],
+              "limitations": [
+                "Research stopped: malformed_model. No unsupported replacement facts were generated."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty-retrieval",
+      "result": {
+        "state": {
+          "question": "Photo Rag",
+          "strategy": "rag",
+          "consumer": "research",
+          "plan": [],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "Photo Rag"
+              },
+              "status": "completed",
+              "latencyMs": 0.024749999999997385,
+              "evidenceIds": []
+            }
+          ],
+          "evidence": [],
+          "gaps": [
+            "Missing evidence mentioning Photo Rag"
+          ],
+          "findings": [],
+          "iterations": 1,
+          "modelRequests": 0,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "empty_evidence",
+          "answer": {
+            "status": "abstain",
+            "summary": "No supporting evidence was retrieved.",
+            "findings": [],
+            "limitations": [
+              "No supporting evidence was retrieved."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 2,
+            "modelRequests": 5,
+            "elapsedMs": 29999.928417,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 0.07183299999999804
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.0038330000000001974,
+            "question": "Photo Rag",
+            "strategy": "rag",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "tool_request",
+            "elapsedMs": 0.023041999999996676,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Photo Rag"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 3,
+            "type": "tool_result",
+            "elapsedMs": 0.05462499999999437,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Photo Rag"
+            },
+            "status": "completed",
+            "latencyMs": 0.024749999999997385,
+            "evidenceIds": [],
+            "output": {
+              "passages": [],
+              "totalMatches": 0
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "termination",
+            "elapsedMs": 0.07270799999999866,
+            "reason": "empty_evidence",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 2,
+              "modelRequests": 5,
+              "elapsedMs": 29999.928417,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "abstain",
+              "summary": "No supporting evidence was retrieved.",
+              "findings": [],
+              "limitations": [
+                "No supporting evidence was retrieved."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "exhausted-budget",
+      "result": {
+        "state": {
+          "question": "Photo Rag",
+          "strategy": "hybrid",
+          "consumer": "research",
+          "plan": [],
+          "toolsCalled": [],
+          "evidence": [],
+          "gaps": [],
+          "findings": [],
+          "iterations": 1,
+          "modelRequests": 0,
+          "toolCalls": 0,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "model_budget",
+          "answer": {
+            "status": "abstain",
+            "summary": "Research stopped: model_budget. No unsupported replacement facts were generated.",
+            "findings": [],
+            "limitations": [
+              "Research stopped: model_budget. No unsupported replacement facts were generated."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 6,
+            "iterations": 2,
+            "modelRequests": 0,
+            "elapsedMs": 29999.962541,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 0.03766699999999901
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.006084000000001311,
+            "question": "Photo Rag",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 0,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "error",
+            "elapsedMs": 0.035834000000001254,
+            "reason": "model_budget"
+          },
+          {
+            "sequence": 3,
+            "type": "termination",
+            "elapsedMs": 0.03849999999999909,
+            "reason": "model_budget",
+            "remaining": {
+              "toolCalls": 6,
+              "iterations": 2,
+              "modelRequests": 0,
+              "elapsedMs": 29999.962541,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "abstain",
+              "summary": "Research stopped: model_budget. No unsupported replacement facts were generated.",
+              "findings": [],
+              "limitations": [
+                "Research stopped: model_budget. No unsupported replacement facts were generated."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "repeated-call",
+      "result": {
+        "state": {
+          "question": "Photo Rag",
+          "strategy": "hybrid",
+          "consumer": "research",
+          "plan": [
+            "Exercise the declared control."
+          ],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "Photo Rag"
+              },
+              "status": "completed",
+              "latencyMs": 0.23749999999999716,
+              "evidenceIds": [
+                "gc-fine-art-papers#photo-rag",
+                "gc-inks-and-printers#transitions-and-gradients",
+                "gc-inks-and-printers#colour-representation",
+                "gc-inks-and-printers#colours-and-blacks"
+              ]
+            },
+            {
+              "step": 2,
+              "tool": "search_all",
+              "arguments": {
+                "query": " PHOTO RAG "
+              },
+              "status": "duplicate_call",
+              "latencyMs": 0,
+              "evidenceIds": []
+            }
+          ],
+          "evidence": [
+            {
+              "id": "gc-fine-art-papers#photo-rag",
+              "passageId": "gc-fine-art-papers#photo-rag",
+              "documentId": "gc-fine-art-papers",
+              "collection": "studio",
+              "category": "GC-04",
+              "title": "Hahnemühle papers: Photo Rag",
+              "aliases": [
+                "Matt FineArt smooth"
+              ],
+              "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "56ce39852b62",
+              "retrievalScore": 12.204346909157938
+            },
+            {
+              "id": "gc-inks-and-printers#transitions-and-gradients",
+              "passageId": "gc-inks-and-printers#transitions-and-gradients",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+              "aliases": [
+                "Smooth fluid",
+                "Large format printing"
+              ],
+              "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "474808d7c797",
+              "retrievalScore": 4.670561374708134
+            },
+            {
+              "id": "gc-inks-and-printers#colour-representation",
+              "passageId": "gc-inks-and-printers#colour-representation",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+              "aliases": [
+                "Advanced",
+                "Large format printing"
+              ],
+              "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "c8d208a295b5",
+              "retrievalScore": 4.254829476749161
+            },
+            {
+              "id": "gc-inks-and-printers#colours-and-blacks",
+              "passageId": "gc-inks-and-printers#colours-and-blacks",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: Epson SureColor P700 - Colours and blacks",
+              "aliases": [
+                "Vivid vibrant",
+                "Standard format printing"
+              ],
+              "text": "The Epson SureColor P700 operates with 10 colour cartridges: Cyan, Light Cyan, Vivid Magenta, Vivid Light Magenta, Yellow, Grey, Light Grey, Violet, Photo Black and Matte Black. They make incredible high definition prints that last for up to 200 years for colour and up to 400 years for black and white.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "ca498778058b",
+              "retrievalScore": 4.016488075937241
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "citations": [
+                {
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                }
+              ]
+            }
+          ],
+          "iterations": 2,
+          "modelRequests": 3,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 0,
+          "tokensReserved": 0,
+          "reservedUsd": 0,
+          "estimatedUsd": 0,
+          "terminationReason": "answered",
+          "answer": {
+            "status": "answer",
+            "summary": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+            "findings": [
+              {
+                "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                "citations": [
+                  {
+                    "passageId": "gc-fine-art-papers#photo-rag",
+                    "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                  }
+                ]
+              }
+            ],
+            "limitations": [
+              "Scripted fixture; no model quality inference."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 1,
+            "modelRequests": 2,
+            "elapsedMs": 29999.574417,
+            "tokens": 100000,
+            "reservedUsd": 0.08
+          },
+          "latencyMs": 0.4258750000000049
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.002250000000003638,
+            "question": "Photo Rag",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.02674999999999983,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "ece3b4628e7f4dfb2f19714a39d34dcd45be54a0f01765519e4f174e5657f79b",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 0.046582999999998265,
+            "kind": "plan",
+            "latencyMs": 0.03145799999999355,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "research",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [],
+              "calls": [
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": "Photo Rag",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                },
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": " PHOTO RAG ",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 0.058875000000000455,
+            "action": "research",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 0.07270799999999866,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Photo Rag"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_request",
+            "elapsedMs": 0.07895800000000008,
+            "step": 2,
+            "tool": "search_all",
+            "arguments": {
+              "query": " PHOTO RAG "
+            },
+            "status": "duplicate_call"
+          },
+          {
+            "sequence": 7,
+            "type": "tool_result",
+            "elapsedMs": 0.3200000000000003,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Photo Rag"
+            },
+            "status": "completed",
+            "latencyMs": 0.23749999999999716,
+            "evidenceIds": [
+              "gc-fine-art-papers#photo-rag",
+              "gc-inks-and-printers#transitions-and-gradients",
+              "gc-inks-and-printers#colour-representation",
+              "gc-inks-and-printers#colours-and-blacks"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "id": "gc-fine-art-papers#photo-rag",
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "documentId": "gc-fine-art-papers",
+                  "collection": "studio",
+                  "category": "GC-04",
+                  "title": "Hahnemühle papers: Photo Rag",
+                  "aliases": [
+                    "Matt FineArt smooth"
+                  ],
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "56ce39852b62",
+                  "retrievalScore": 12.204346909157938
+                },
+                {
+                  "id": "gc-inks-and-printers#transitions-and-gradients",
+                  "passageId": "gc-inks-and-printers#transitions-and-gradients",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+                  "aliases": [
+                    "Smooth fluid",
+                    "Large format printing"
+                  ],
+                  "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "474808d7c797",
+                  "retrievalScore": 4.670561374708134
+                },
+                {
+                  "id": "gc-inks-and-printers#colour-representation",
+                  "passageId": "gc-inks-and-printers#colour-representation",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+                  "aliases": [
+                    "Advanced",
+                    "Large format printing"
+                  ],
+                  "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "c8d208a295b5",
+                  "retrievalScore": 4.254829476749161
+                },
+                {
+                  "id": "gc-inks-and-printers#colours-and-blacks",
+                  "passageId": "gc-inks-and-printers#colours-and-blacks",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: Epson SureColor P700 - Colours and blacks",
+                  "aliases": [
+                    "Vivid vibrant",
+                    "Standard format printing"
+                  ],
+                  "text": "The Epson SureColor P700 operates with 10 colour cartridges: Cyan, Light Cyan, Vivid Magenta, Vivid Light Magenta, Yellow, Grey, Light Grey, Violet, Photo Black and Matte Black. They make incredible high definition prints that last for up to 200 years for colour and up to 400 years for black and white.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "ca498778058b",
+                  "retrievalScore": 4.016488075937241
+                }
+              ],
+              "totalMatches": 4
+            }
+          },
+          {
+            "sequence": 8,
+            "type": "tool_result",
+            "elapsedMs": 0.32475000000000165,
+            "step": 2,
+            "tool": "search_all",
+            "arguments": {
+              "query": " PHOTO RAG "
+            },
+            "status": "duplicate_call",
+            "latencyMs": 0,
+            "evidenceIds": [],
+            "output": null
+          },
+          {
+            "sequence": 9,
+            "type": "model_start",
+            "elapsedMs": 0.3605000000000018,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "e76f4ab809c6c219b99831030713be8b52dc1e574e50bc544beff5c0e5977194",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 10,
+            "type": "model_complete",
+            "elapsedMs": 0.3758330000000001,
+            "kind": "plan",
+            "latencyMs": 0.03787499999999966,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "action": "answer",
+              "summary": "Scripted fixture decision.",
+              "subgoals": [
+                "Exercise the declared control."
+              ],
+              "gaps": [],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 11,
+            "type": "model_decision",
+            "elapsedMs": 0.3796249999999972,
+            "action": "answer",
+            "summary": "Scripted fixture decision.",
+            "subgoals": [
+              "Exercise the declared control."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 12,
+            "type": "model_start",
+            "elapsedMs": 0.3993329999999986,
+            "kind": "answer",
+            "request": 3,
+            "inputSha256": "ab2ab5f78ea4b39d7e2b82d124ff767b034d962cfe06913861141d6bc2326560",
+            "maximumUsd": 0
+          },
+          {
+            "sequence": 13,
+            "type": "model_complete",
+            "elapsedMs": 0.41508299999999565,
+            "kind": "answer",
+            "latencyMs": 0.0264580000000052,
+            "requestId": null,
+            "model": "offline-scripted-fixture",
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0
+            },
+            "costUsd": 0,
+            "output": {
+              "status": "answer",
+              "summary": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "findings": [
+                {
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "citations": [
+                    {
+                      "passageId": "gc-fine-art-papers#photo-rag",
+                      "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "Scripted fixture; no model quality inference."
+              ]
+            }
+          },
+          {
+            "sequence": 14,
+            "type": "citation_validation",
+            "elapsedMs": 0.424666000000002,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 15,
+            "type": "termination",
+            "elapsedMs": 0.426833000000002,
+            "reason": "answered",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 1,
+              "modelRequests": 2,
+              "elapsedMs": 29999.574417,
+              "tokens": 100000,
+              "reservedUsd": 0.08
+            },
+            "answer": {
+              "status": "answer",
+              "summary": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "findings": [
+                {
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "citations": [
+                    {
+                      "passageId": "gc-fine-art-papers#photo-rag",
+                      "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "Scripted fixture; no model quality inference."
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "adapters": {
+    "studio": {
+      "status": "answer",
+      "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+      "findings": [
+        {
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+          "citations": [
+            {
+              "passageId": "gc-fine-art-papers#photo-rag",
+              "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Scripted fixture; no model quality inference."
+      ]
+    },
+    "literature": {
+      "status": "answer",
+      "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+      "findings": [
+        {
+          "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+          "citations": [
+            {
+              "passageId": "PMC6657818#p003",
+              "excerpt": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14]."
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Scripted fixture; no model quality inference."
+      ],
+      "sources": [
+        {
+          "passageId": "PMC6657818#p003",
+          "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+          "section": "Introduction",
+          "evidenceType": "full_text",
+          "license": "CC-BY (version as linked; unspecified when absent)",
+          "licenseUrl": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "researchState": {
+        "gaps": [],
+        "stop": "answered"
+      }
+    }
+  }
+}

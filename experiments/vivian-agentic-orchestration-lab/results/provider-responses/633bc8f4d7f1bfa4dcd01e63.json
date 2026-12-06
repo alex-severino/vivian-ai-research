@@ -1,0 +1,26 @@
+{
+  "requestId": "633bc8f4d7f1bfa4dcd01e63",
+  "responseId": "resp_08f088e1628f8f0b016b14866396b487d29b82a85a209a0df5",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 570,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 105,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 675
+  },
+  "costUsd": 0.0009,
+  "maximumUsd": 0.0055875,
+  "outputText": "{\"action\":\"research\",\"summary\":\"Need source passage identifying the four FAIR principles in PMC4792175.\",\"subgoals\":[\"Find PMC4792175 text\",\"Locate FAIR acronym definition\",\"Verify exact wording\"],\"gaps\":[\"No source excerpt yet\"],\"calls\":[{\"tool\":\"search_all\",\"arguments\":{\"query\":\"PMC4792175 FAIR principles stand for Findable Accessible Interoperable Reusable exact wording\",\"widthPx\":0,\"heightPx\":0,\"ppi\":0}}]}",
+  "incompleteDetails": null
+}

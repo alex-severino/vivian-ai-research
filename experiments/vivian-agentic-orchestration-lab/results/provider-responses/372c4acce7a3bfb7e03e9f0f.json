@@ -1,0 +1,26 @@
+{
+  "requestId": "372c4acce7a3bfb7e03e9f0f",
+  "responseId": "resp_064fa15606815209016b14867eee0c87d28b7427e84c65c7eb",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1493,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 63,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1556
+  },
+  "costUsd": 0.00140325,
+  "maximumUsd": 0.009078,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"They discourage manual edits because they are inefficient, error-prone, and hard to reproduce or audit.\",\"subgoals\":[\"Identify stated reasons.\",\"Link to reproducibility.\",\"Note minimum recordkeeping if unavoidable.\"],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "bbbdf31d3e0efb38abfd18cc",
+  "responseId": "resp_0d122c0ccdb5e760016b14864a8a0087d2bef034f70cfa6686",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1321,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 132,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1453
+  },
+  "costUsd": 0.00158475,
+  "maximumUsd": 0.00822075,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"An order with Giclée Club begins as a message or studio enquiry, not an immediate checkout.\",\"findings\":[{\"text\":\"Orders start as a message, not a checkout.\",\"citations\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout.\"}]},{\"text\":\"Orders begin with a studio enquiry.\",\"citations\":[{\"passageId\":\"gc-who-we-are#our-vision-1\",\"excerpt\":\"Orders begin with a studio enquiry.\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}

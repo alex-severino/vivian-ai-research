@@ -1,0 +1,26 @@
+{
+  "requestId": "d8d10b940b11cb37d80244ad",
+  "responseId": "resp_03acf3ab2ff1f8fc016b1485cdede887d28cf1cbc5b9db270a",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1650,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 127,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1777
+  },
+  "costUsd": 0.001809,
+  "maximumUsd": 0.00914025,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"At 300 PPI, 6000 × 4000 pixels prints at 508.0 × 338.7 mm.\",\"findings\":[{\"text\":\"At 300 PPI, 6000 × 4000 pixels gives 508.0 × 338.7 mm.\",\"citations\":[{\"passageId\":\"calculation#37ec45c1882c\",\"excerpt\":\"At 300 PPI, 6000 × 4000 pixels gives 508.0 × 338.7 mm.\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}

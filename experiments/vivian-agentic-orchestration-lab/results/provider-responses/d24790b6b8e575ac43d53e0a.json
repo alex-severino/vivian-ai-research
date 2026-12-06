@@ -1,0 +1,26 @@
+{
+  "requestId": "d24790b6b8e575ac43d53e0a",
+  "responseId": "resp_0f8dcbe8af5e849b016b148672a37887d2ae7279918b4e548c",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1913,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 228,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2141
+  },
+  "costUsd": 0.00246075,
+  "maximumUsd": 0.0111615,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"fair-2-r1\",\"met\":true,\"answerQuote\":\"They also apply to tools, algorithms, and workflows, not only to datasets.\",\"evidenceQuotes\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"Importantly, it is our intent that the principles apply not only to ‘data’ in the conventional sense, but also to the algorithms, tools, and workflows that led to that data.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding directly matches the cited passage stating the principles apply not only to data but also to algorithms, tools, and workflows.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The finding is consistent with the cited passage that all scholarly digital research objects, from data to analytical pipelines, benefit from these principles.\"}],\"summary\":\"The answer is supported by the retrieved evidence: the FAIR principles are described as applying not only to data, but also to algorithms, tools, and workflows, and more broadly to scholarly digital research objects.\"}",
+  "incompleteDetails": null
+}

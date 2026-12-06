@@ -1,0 +1,560 @@
+{
+  "createdAt": "2026-12-05T22:41:08.661Z",
+  "predeclaredIds": [
+    "rag-1",
+    "project-followup-1",
+    "notebook-state-1",
+    "unknown-2"
+  ],
+  "rows": [
+    {
+      "questionId": "rag-1",
+      "status": "audited",
+      "sourceRun": "dev-reviewed-v2",
+      "originalAnswer": {
+        "status": "answer",
+        "summary": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+        "findings": [
+          {
+            "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+            "citations": [
+              {
+                "passageId": "gc-fine-art-papers#photo-rag",
+                "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+              }
+            ]
+          }
+        ],
+        "limitations": []
+      },
+      "originalAnswerSha256": "ba48be4b67644265b09dd17110df3e5f73b23c8c359d11ad24607067eb770fba",
+      "inputSha256": "cc2fef92ec82cbe2229da52f4eee43f002560da1b7969d1919cd4e0dd7fb7736",
+      "audit": {
+        "output": {
+          "units": [
+            {
+              "findingIndex": 0,
+              "claim": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+              "passageIds": [
+                "gc-fine-art-papers#photo-rag"
+              ],
+              "label": "supported",
+              "reason": "The cited passage explicitly states '308 gsm' and '100% cotton' in the specifications."
+            }
+          ]
+        },
+        "requestId": "514ff05e4d4c273fb55a7db9",
+        "responseId": "resp_0757f45a15177237016b1492ff0b1c87d299b7c6eb9155d427",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 386,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 81,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 467
+        },
+        "costUsd": 0.000654,
+        "maximumUsd": 0.00485925
+      },
+      "error": null,
+      "disposition": {
+        "validAssignments": true,
+        "allFindingsRepresented": true,
+        "exhaustiveExtractionCertified": false,
+        "flagged": false
+      },
+      "policies": {
+        "flag": {
+          "status": "answer",
+          "summary": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+          "findings": [
+            {
+              "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+              "citations": [
+                {
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+                }
+              ]
+            }
+          ],
+          "limitations": []
+        },
+        "abstain": {
+          "status": "answer",
+          "summary": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+          "findings": [
+            {
+              "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+              "citations": [
+                {
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+                }
+              ]
+            }
+          ],
+          "limitations": []
+        }
+      },
+      "originalRubricJudgement": {
+        "criteria": [
+          {
+            "criterionId": "rag-1-r1",
+            "met": true,
+            "answerQuote": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+            "evidenceQuotes": [
+              {
+                "passageId": "gc-fine-art-papers#photo-rag",
+                "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+              }
+            ]
+          },
+          {
+            "criterionId": "rag-1-r2",
+            "met": true,
+            "answerQuote": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+            "evidenceQuotes": [
+              {
+                "passageId": "gc-fine-art-papers#photo-rag",
+                "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+              }
+            ]
+          }
+        ],
+        "findingSupport": [
+          {
+            "findingIndex": 0,
+            "label": "supported",
+            "reason": "The finding states both 308 gsm and 100% cotton, which are explicitly present in the cited passage."
+          }
+        ],
+        "summary": "The answer is fully supported by the provided evidence: the cited Photo Rag specifications explicitly state 308 gsm and 100% cotton."
+      },
+      "scope": "Same actual answer and audit reused. Scorer/verification labels are fallible model outputs, not independently human-adjudicated unit truth. No regeneration or replacement fact."
+    },
+    {
+      "questionId": "project-followup-1",
+      "status": "audited",
+      "sourceRun": "dev-reviewed-v2",
+      "originalAnswer": {
+        "status": "answer",
+        "summary": "The paper says notebook code can create “hidden state” that confounds analyses and confuses readers, and that analyses in notebooks cannot be easily rerun unless dependencies are frozen, data are shared, and the computing environment is adequately described.",
+        "findings": [
+          {
+            "text": "Notebook hidden-state risk: interactive running and editing in notebooks can create “hidden state” that confounds analyses and confuses readers.",
+            "citations": [
+              {
+                "passageId": "PMC6657818#p003",
+                "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+              }
+            ]
+          },
+          {
+            "text": "Dependency practice: analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+            "citations": [
+              {
+                "passageId": "PMC6657818#p003",
+                "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+              }
+            ]
+          },
+          {
+            "text": "Project Cedar points to PMC6657818 as the reading pointer to follow.",
+            "citations": [
+              {
+                "passageId": "project-cedar#brief",
+                "excerpt": "Its reading pointer is PMC6657818."
+              }
+            ]
+          }
+        ],
+        "limitations": []
+      },
+      "originalAnswerSha256": "4541cf39fe3cce845c325092de2b4c7003a477c5ac91a9f7a14fe83601549082",
+      "inputSha256": "34645a71b8aa4ea8827c04ecb430bedae1ad0563b2864efcb78db11f44ba723a",
+      "audit": {
+        "output": {
+          "units": [
+            {
+              "findingIndex": 0,
+              "claim": "Notebook hidden-state risk: interactive running and editing in notebooks can create “hidden state” that confounds analyses and confuses readers.",
+              "passageIds": [
+                "PMC6657818#p003"
+              ],
+              "label": "supported",
+              "reason": "The passage explicitly says interactively running and editing code in notebooks can introduce “hidden state” that confounds analyses and confuses readers."
+            },
+            {
+              "findingIndex": 1,
+              "claim": "Dependency practice: analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+              "passageIds": [
+                "PMC6657818#p003"
+              ],
+              "label": "supported",
+              "reason": "The passage states this exact dependency practice as a condition for rerunning analyses in notebooks."
+            },
+            {
+              "findingIndex": 2,
+              "claim": "Project Cedar points to PMC6657818 as the reading pointer to follow.",
+              "passageIds": [
+                "project-cedar#brief"
+              ],
+              "label": "supported",
+              "reason": "The brief explicitly says, “Its reading pointer is PMC6657818.”"
+            }
+          ]
+        },
+        "requestId": "d928cfd7ed7367178c68d730",
+        "responseId": "resp_012a72b38beb46b8016b1493012b4087d286397826dbbfe95b",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 820,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 225,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1045
+        },
+        "costUsd": 0.0016275,
+        "maximumUsd": 0.006747
+      },
+      "error": null,
+      "disposition": {
+        "validAssignments": true,
+        "allFindingsRepresented": true,
+        "exhaustiveExtractionCertified": false,
+        "flagged": false
+      },
+      "policies": {
+        "flag": {
+          "status": "answer",
+          "summary": "The paper says notebook code can create “hidden state” that confounds analyses and confuses readers, and that analyses in notebooks cannot be easily rerun unless dependencies are frozen, data are shared, and the computing environment is adequately described.",
+          "findings": [
+            {
+              "text": "Notebook hidden-state risk: interactive running and editing in notebooks can create “hidden state” that confounds analyses and confuses readers.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+                }
+              ]
+            },
+            {
+              "text": "Dependency practice: analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+                }
+              ]
+            },
+            {
+              "text": "Project Cedar points to PMC6657818 as the reading pointer to follow.",
+              "citations": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "excerpt": "Its reading pointer is PMC6657818."
+                }
+              ]
+            }
+          ],
+          "limitations": []
+        },
+        "abstain": {
+          "status": "answer",
+          "summary": "The paper says notebook code can create “hidden state” that confounds analyses and confuses readers, and that analyses in notebooks cannot be easily rerun unless dependencies are frozen, data are shared, and the computing environment is adequately described.",
+          "findings": [
+            {
+              "text": "Notebook hidden-state risk: interactive running and editing in notebooks can create “hidden state” that confounds analyses and confuses readers.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+                }
+              ]
+            },
+            {
+              "text": "Dependency practice: analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+                }
+              ]
+            },
+            {
+              "text": "Project Cedar points to PMC6657818 as the reading pointer to follow.",
+              "citations": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "excerpt": "Its reading pointer is PMC6657818."
+                }
+              ]
+            }
+          ],
+          "limitations": []
+        }
+      },
+      "originalRubricJudgement": {
+        "criteria": [
+          {
+            "criterionId": "project-followup-1-r1",
+            "met": true,
+            "answerQuote": "Project Cedar points to PMC6657818 as the reading pointer to follow.",
+            "evidenceQuotes": [
+              {
+                "passageId": "project-cedar#brief",
+                "excerpt": "Its reading pointer is PMC6657818."
+              }
+            ]
+          },
+          {
+            "criterionId": "project-followup-1-r2",
+            "met": true,
+            "answerQuote": "The paper says notebook code can create “hidden state” that confounds analyses and confuses readers, and that analyses in notebooks cannot be easily rerun unless dependencies are frozen, data are shared, and the computing environment is adequately described.",
+            "evidenceQuotes": [
+              {
+                "passageId": "PMC6657818#p003",
+                "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+              }
+            ]
+          },
+          {
+            "criterionId": "project-followup-1-r3",
+            "met": true,
+            "answerQuote": "The paper says notebook code can create “hidden state” that confounds analyses and confuses readers, and that analyses in notebooks cannot be easily rerun unless dependencies are frozen, data are shared, and the computing environment is adequately described.",
+            "evidenceQuotes": [
+              {
+                "passageId": "PMC6657818#p003",
+                "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+              }
+            ]
+          }
+        ],
+        "findingSupport": [
+          {
+            "findingIndex": 0,
+            "label": "supported",
+            "reason": "The finding matches the retrieved passage exactly in substance: hidden state can be introduced by interactively running/editing code and it confounds analyses and confuses readers."
+          },
+          {
+            "findingIndex": 1,
+            "label": "supported",
+            "reason": "The finding is directly supported by the cited passage stating analyses cannot be easily rerun unless dependencies are frozen, data are shared, and the computing environment is described."
+          },
+          {
+            "findingIndex": 2,
+            "label": "supported",
+            "reason": "The project brief explicitly says the reading pointer is PMC6657818."
+          }
+        ],
+        "summary": "All three requirements are met by explicit quotes from the provided evidence. The answer accurately identifies PMC6657818 as the Cedar pointer and summarizes the notebook hidden-state risk and dependency practice stated in the paper."
+      },
+      "scope": "Same actual answer and audit reused. Scorer/verification labels are fallible model outputs, not independently human-adjudicated unit truth. No regeneration or replacement fact."
+    },
+    {
+      "questionId": "notebook-state-1",
+      "status": "audited",
+      "sourceRun": "dev-reviewed-v2",
+      "originalAnswer": {
+        "status": "answer",
+        "summary": "No. The evidence says that merely using a computational/Jupyter notebook does not guarantee others will be able to read, run, or explore the analysis, and it also notes that code may be captured automatically while the reasoning and intuition may not.",
+        "findings": [
+          {
+            "text": "The mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis.",
+            "citations": [
+              {
+                "passageId": "PMC6657818#p027",
+                "excerpt": "Clearly, the mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis."
+              }
+            ]
+          },
+          {
+            "text": "Code needed to reproduce the analysis may be automatically captured in the notebook, but the reasoning and intuition may not.",
+            "citations": [
+              {
+                "passageId": "PMC6657818#p008",
+                "excerpt": "While the code needed to reproduce the analysis may be automatically captured in your notebook, the reasoning and intuition may not."
+              }
+            ]
+          }
+        ],
+        "limitations": []
+      },
+      "originalAnswerSha256": "a369cebed71976bc90d64e5e49b2897b8bc568d3868ea2b5a91af8edf385495b",
+      "inputSha256": "d9bec31344623280e88cfd42685cfbd50cd8c4ecf5d3086ddfca0b042f6e728e",
+      "audit": {
+        "output": {
+          "units": [
+            {
+              "findingIndex": 0,
+              "claim": "The mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis.",
+              "passageIds": [
+                "PMC6657818#p027"
+              ],
+              "label": "supported",
+              "reason": "The cited passage explicitly states that mere use of a computational notebook does not guarantee others can read, run, or explore the analysis."
+            },
+            {
+              "findingIndex": 1,
+              "claim": "Code needed to reproduce the analysis may be automatically captured in the notebook, but the reasoning and intuition may not.",
+              "passageIds": [
+                "PMC6657818#p008"
+              ],
+              "label": "supported",
+              "reason": "The passage directly says the code needed to reproduce the analysis may be automatically captured, while the reasoning and intuition may not."
+            }
+          ]
+        },
+        "requestId": "82297f25620a613e643717eb",
+        "responseId": "resp_04a7968dcdc89623016b149302fcb887d2b23e1fbd387d5c5f",
+        "model": "gpt-5.4-mini-2026-03-17",
+        "status": "completed",
+        "usage": {
+          "input_tokens": 691,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 169,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 860
+        },
+        "costUsd": 0.00127875,
+        "maximumUsd": 0.00604725
+      },
+      "error": null,
+      "disposition": {
+        "validAssignments": true,
+        "allFindingsRepresented": true,
+        "exhaustiveExtractionCertified": false,
+        "flagged": false
+      },
+      "policies": {
+        "flag": {
+          "status": "answer",
+          "summary": "No. The evidence says that merely using a computational/Jupyter notebook does not guarantee others will be able to read, run, or explore the analysis, and it also notes that code may be captured automatically while the reasoning and intuition may not.",
+          "findings": [
+            {
+              "text": "The mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p027",
+                  "excerpt": "Clearly, the mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis."
+                }
+              ]
+            },
+            {
+              "text": "Code needed to reproduce the analysis may be automatically captured in the notebook, but the reasoning and intuition may not.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p008",
+                  "excerpt": "While the code needed to reproduce the analysis may be automatically captured in your notebook, the reasoning and intuition may not."
+                }
+              ]
+            }
+          ],
+          "limitations": []
+        },
+        "abstain": {
+          "status": "answer",
+          "summary": "No. The evidence says that merely using a computational/Jupyter notebook does not guarantee others will be able to read, run, or explore the analysis, and it also notes that code may be captured automatically while the reasoning and intuition may not.",
+          "findings": [
+            {
+              "text": "The mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p027",
+                  "excerpt": "Clearly, the mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis."
+                }
+              ]
+            },
+            {
+              "text": "Code needed to reproduce the analysis may be automatically captured in the notebook, but the reasoning and intuition may not.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p008",
+                  "excerpt": "While the code needed to reproduce the analysis may be automatically captured in your notebook, the reasoning and intuition may not."
+                }
+              ]
+            }
+          ],
+          "limitations": []
+        }
+      },
+      "originalRubricJudgement": {
+        "criteria": [
+          {
+            "criterionId": "notebook-state-1-r1",
+            "met": true,
+            "answerQuote": "No.",
+            "evidenceQuotes": [
+              {
+                "passageId": "PMC6657818#p027",
+                "excerpt": "Clearly, the mere use of a computational notebook does not guarantee others will be able to read, run, or explore your analysis."
+              },
+              {
+                "passageId": "PMC6657818#p008",
+                "excerpt": "While the code needed to reproduce the analysis may be automatically captured in your notebook, the reasoning and intuition may not."
+              }
+            ]
+          }
+        ],
+        "findingSupport": [
+          {
+            "findingIndex": 0,
+            "label": "supported",
+            "reason": "The answer explicitly says 'No' and the cited evidence states that merely using a computational notebook does not guarantee others can read, run, or explore the analysis."
+          },
+          {
+            "findingIndex": 1,
+            "label": "supported",
+            "reason": "The answer’s point that code may be captured while reasoning and intuition may not is directly supported by the cited passage."
+          }
+        ],
+        "summary": "The response is supported by the retrieved evidence and directly answers that a Jupyter notebook alone does not guarantee reproducibility."
+      },
+      "scope": "Same actual answer and audit reused. Scorer/verification labels are fallible model outputs, not independently human-adjudicated unit truth. No regeneration or replacement fact."
+    },
+    {
+      "questionId": "unknown-2",
+      "status": "inapplicable-no-findings",
+      "originalAnswer": {
+        "status": "abstain",
+        "summary": "The generated references failed validation.",
+        "findings": [],
+        "limitations": [
+          "The generated references failed validation."
+        ]
+      },
+      "sourceRun": "dev-reviewed-v2"
+    }
+  ],
+  "destructiveRemovalComparison": "Project 2 only; different answers/labels, not a matched Project 3 causal comparison"
+}

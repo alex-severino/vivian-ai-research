@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "recordedAt": "2026-12-05T11:36:57.716Z",
+  "oldBaselineHashesVerified": 20,
+  "canonicalCorrectionHashesVerified": 5,
+  "originalDraftMatchesPushedCommit": "6de04e31b9f578fa13ddf8156fe44bfd8625785b",
+  "approvedQuestions": 60,
+  "approvedAiAssistedAdditions": 62,
+  "heldoutQuestions": 12,
+  "heldoutObservations": 144,
+  "developmentObservationsRescored": 576,
+  "developmentInferenceCallsRepeated": 0,
+  "unresolvedApprovalIssues": 0,
+  "frozenAt": "2026-12-05T11:29:31.299Z",
+  "heldoutStartedAt": "2026-12-05T11:29:46.849Z",
+  "heldoutEstimatedUsd": 0.0027620000000000014,
+  "cumulativeEstimatedUsd": 0.01402881999999999,
+  "cumulativeConservativeReservedUsd": 0.32423335999999947,
+  "thresholdAlternatives": {
+    "original": 0,
+    "developmentFitted": -3.7235450744628906
+  },
+  "artifactFileHashes": {
+    "data/questions.v2.json": "362a48909b449d1c9d719dc7bfad7acdcf1ee7fc5a3b177b4fb63e483a470108",
+    "data/evaluation.frozen.v1.json": "0170ea558d1d5a04d78ebd01a330551ca51c3639c89afcd968996b87b82dea3d",
+    "human-review/alex-confirmations.v1.json": "c090a4d30eb007a88ab1e903b3a55469d89a2255628f43aeff578d655d739586",
+    "results/reviewed-dev-v2/comparison.json": "b3225c7ab5b4a8602203d5fe2ba130b0cf985efe31600635a0a598ac9700bcdd",
+    "results/heldout-reviewed-v2/results.json": "859916c7959d1a4fafa9cce70332230549d539ae44f89a23a3fafffa34cf1538",
+    "results/heldout-reviewed-v2/observations.jsonl": "32c56adbb40234b2e779af9f23b95aeec9495841b154d9fc33441c1a17125af2",
+    "results/heldout-reviewed-v2/questions.csv": "a05f1541bb24fd673a685a566e0f26d7a421e21f3451c06fd7b9c7d433ec04e9",
+    "results/heldout-reviewed-v2/REPORT.md": "44f8dc7eb05c4744cd5b48733e8af7cab44bb290a95ac4facbf86ef9668a02f6",
+    "results/final-evaluation-v2/results.json": "122eb054c6d29c57e6951c9ae96a8f65315553bbbb4a4fec6b87ea9621c92d24"
+  },
+  "annotationScope": "Displayed positive primary evidence and stated answerability judgments only. Original irrelevant controls were not individually human-graded. Additional AI-assisted audit judgments are not attributed to Alex."
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "Alex Severino",
+  "approvedAt": "2026-12-05T17:55:15.753Z",
+  "provenance": "Explicit responses to the compact review packet and Project 2 API authorization in this conversation",
+  "decisions": [
+    {
+      "question": "Approve the proposed semantic/citation-validity labels for 56 examples and eight atomic-decomposition reference lists",
+      "answer": "Approve the proposed labels and extraction references"
+    },
+    {
+      "question": "Authorize public studio evidence, authored claims/error variants, extraction fixtures and generated demo answers for OpenAI verification/extraction/generation up to US$0.50; held-out after approval and freeze",
+      "answer": "Authorize these OpenAI calls up to US$0.50"
+    }
+  ],
+  "packetFileSha256": "3b7e2b396bc1bf6cc7bf3bd310a7c5e3dbf1be7a872b04c0cbd00db09fc55fff",
+  "draftDatasetSha256": "8b46ad2f1a9129c0283f15d070603a5d4de308f5f10e8a1d0c1b139b3b72549a",
+  "draftExtractionSha256": "1f891713d5e79a8ad7c38eaed42d383de2501de8d72e95fddb0553049325e7f7"
+}

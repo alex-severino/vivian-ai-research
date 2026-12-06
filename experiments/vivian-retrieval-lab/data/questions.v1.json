@@ -1,0 +1,1805 @@
+{
+  "version": 1,
+  "status": "draft; human review required",
+  "corpusSha256": "99f766fec99cdc3aa7cb7491e0853e1509436d61f39cd87cfdc2e4a7e7c13d81",
+  "grading": {
+    "0": "irrelevant",
+    "1": "partially relevant",
+    "2": "highly relevant"
+  },
+  "questions": [
+    {
+      "id": "keyword-01",
+      "question": "What are the Photo Rag specifications?",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag",
+        "gc-fine-art-papers#our-fineart-papers"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#photo-rag": 2,
+        "gc-fine-art-papers#our-fineart-papers": 1,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "grade": 2,
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#our-fineart-papers",
+          "grade": 1,
+          "excerpt": "We have carefully hand-picked four papers with different characteristics to offer a choice of texture, colour, coating and composition. All our papers are acid- and lignin-free which prevents them from breaking down or yellowing over time."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-02",
+      "question": "Describe German Etching paper.",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#german-etching"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#german-etching": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "grade": 2,
+          "excerpt": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-03",
+      "question": "What is FineArt Pearl?",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#fineart-pearl"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#fineart-pearl": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#fineart-pearl",
+          "grade": 2,
+          "excerpt": "Specifications: 285 gsm; 100% α-Cellulose; Bright white; Pearl-finish; Pearl-gloss premium inkjet coating; Delicately textured surface.\nThe FineArt Pearl is a pure alpha cellulose paper that is provided with a premium inkjet coating which has a mid lustre pearly gloss. This bright white paper has a delicate surface with soft texture that makes for a smooth and silky feel.\nPrinting on this Hahnemühle paper produces impressive results that make the reproduction of colour, details, contrast and deep blacks stand out."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-04",
+      "question": "Tell me about Bamboo paper.",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#bamboo": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "grade": 2,
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-05",
+      "question": "What does Flatten Image do before export?",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#flatten-the-image"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#flatten-the-image": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#flatten-the-image",
+          "grade": 2,
+          "excerpt": "As you get closer to exporting the file it is important to remember to flatten the image by merging all the layers. To do so, in Photoshop click Layer ➔ Flatten Image.\nPlease make sure that you have deleted all paths, masks and alpha channels."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-06",
+      "question": "What are the raster file export instructions?",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#raster-file-export": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#raster-file-export",
+          "grade": 2,
+          "excerpt": "In Photoshop, please set the Color Mode to RGB Color at 8 Bits/Channel (Image ➔ Mode). Confirm that the document uses sRGB or Adobe RGB (1998). If conversion is needed, use Edit ➔ Convert to Profile and preview the result. Changing the working space in Color Settings alone does not convert an existing document. If its source profile is unknown, ask the studio before assigning or converting it.\nSave the image as a TIFF file with no compression (File ➔ Save As), with Embed Color Profile selected. Keep the original editable artwork separately."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-07",
+      "question": "What does the safe area guideline say?",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#safe-area"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#safe-area": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "grade": 2,
+          "excerpt": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-08",
+      "question": "How does branded packaging use silk tissue paper?",
+      "category": "keyword",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-branded-packaging#silk-tissue-paper"
+      ],
+      "relevance": {
+        "gc-branded-packaging#silk-tissue-paper": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-branded-packaging#silk-tissue-paper",
+          "grade": 2,
+          "excerpt": "The first step to ensure the print’s protection is to carefully apply silk tissue paper before rolling it.\nWe handle the prints using protective cotton gloves to ensure there are no scratches or folds on the print while the packaging process takes place."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-09",
+      "question": "Explain the certificate security hologram system.",
+      "category": "keyword",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-certificate-of-authenticity#security-protection"
+      ],
+      "relevance": {
+        "gc-certificate-of-authenticity#security-protection": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-certificate-of-authenticity#security-protection",
+          "grade": 2,
+          "excerpt": "With its Hahnemühle watermark, fluorescent security fibres and safety holograms with unique serial numbers, this deckle edged mould made paper certificate provides the artwork with full security of authenticity.\nYou can also register the limited edition or unique art piece on Hahnemühle’s Art Registry."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "keyword-10",
+      "question": "What is a proof printing strip?",
+      "category": "keyword",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-proof-printing-strip#intro",
+        "gc-proof-printing-strip#proof-print-the-image"
+      ],
+      "relevance": {
+        "gc-proof-printing-strip#intro": 2,
+        "gc-proof-printing-strip#proof-print-the-image": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-proof-printing-strip#intro",
+          "grade": 2,
+          "excerpt": "Pair digital file checks with a physical proof. See the colour, sharpness and feel of the print before committing to a larger size."
+        },
+        {
+          "passageId": "gc-proof-printing-strip#proof-print-the-image",
+          "grade": 2,
+          "excerpt": "If you are printing anything bigger than A3 it is a good idea to order a proof printing strip. This way you will really know what the large format print will look and feel like."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-01",
+      "question": "Will increasing the resolution label invent missing detail?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution",
+        "gc-ai-preflight-documentation#size-changes-the-picture-1"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution": 2,
+        "gc-ai-preflight-documentation#size-changes-the-picture-1": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution",
+          "grade": 2,
+          "excerpt": "A file labelled 300 PPI is not automatically ready for print. Changing the resolution with Resample unticked changes the intended print size, while keeping the same pixels and image detail.\nIncreasing the resolution with Resample ticked adds pixels by interpolation. It does not recover original detail that was missing. A small image enlarged this way can still look soft or pixelated in print.\nKeep the original file and tell us the size you have in mind. Use the local checker for technical measurements, then contact the studio for the final file review."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#size-changes-the-picture-1",
+          "grade": 2,
+          "excerpt": "The same file can have plenty of detail for a small print and too few pixels for a large one. Effective PPI means pixels per inch at the size you actually want to print. We calculate it from the pixels and your print dimensions, rather than trusting the resolution label saved in the file.\nOur standard target is 300 PPI, allowing for dimensions rounded to the nearest whole pixel. Simply changing a file's PPI label does not add detail. Enlarging the pixels does not recover detail that was missing."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-02",
+      "question": "Can I inspect my picture without sending it to a server?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#the-local-check"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#the-local-check": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "grade": 2,
+          "excerpt": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-03",
+      "question": "Which surface has a natural tint and uses fast-growing plant fibres?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#bamboo": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "grade": 2,
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-04",
+      "question": "I want to feel the printed surfaces before choosing; what can I request?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-sample-packs#intro",
+        "gc-sample-packs#sample-pack-photography"
+      ],
+      "relevance": {
+        "gc-sample-packs#intro": 2,
+        "gc-sample-packs#sample-pack-photography": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-sample-packs#intro",
+          "grade": 2,
+          "excerpt": "Explore the quality of our Giclée printing service. See how our artisan papers perform with different types of images."
+        },
+        {
+          "passageId": "gc-sample-packs#sample-pack-photography",
+          "grade": 2,
+          "excerpt": "This sample pack comes with four different styles of photographs on our four Hahnemühle papers, so that you can check the look and feel of our Giclée printing and papers."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-05",
+      "question": "How can I preview the real colours on paper before a large print?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-proof-printing-strip#intro",
+        "gc-proof-printing-strip#proof-print-the-image"
+      ],
+      "relevance": {
+        "gc-proof-printing-strip#intro": 2,
+        "gc-proof-printing-strip#proof-print-the-image": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-proof-printing-strip#intro",
+          "grade": 2,
+          "excerpt": "Pair digital file checks with a physical proof. See the colour, sharpness and feel of the print before committing to a larger size."
+        },
+        {
+          "passageId": "gc-proof-printing-strip#proof-print-the-image",
+          "grade": 2,
+          "excerpt": "If you are printing anything bigger than A3 it is a good idea to order a proof printing strip. This way you will really know what the large format print will look and feel like."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-06",
+      "question": "How do you keep important lettering from getting lost at the edge?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#safe-area"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#safe-area": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "grade": 2,
+          "excerpt": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-07",
+      "question": "Does a print-ready document need its layers merged?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#flatten-the-image",
+        "gc-preparing-your-files#printing-requirements"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#flatten-the-image": 2,
+        "gc-preparing-your-files#printing-requirements": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#flatten-the-image",
+          "grade": 2,
+          "excerpt": "As you get closer to exporting the file it is important to remember to flatten the image by merging all the layers. To do so, in Photoshop click Layer ➔ Flatten Image.\nPlease make sure that you have deleted all paths, masks and alpha channels."
+        },
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "grade": 2,
+          "excerpt": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-08",
+      "question": "Can I put my own visual identity on the parcel?",
+      "category": "paraphrase",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-branded-packaging#branded-presentation-for-every-print"
+      ],
+      "relevance": {
+        "gc-branded-packaging#branded-presentation-for-every-print": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-branded-packaging#branded-presentation-for-every-print",
+          "grade": 2,
+          "excerpt": "The packaging can feature an artist’s name, institutional logo, pattern or signature. We will print it full colour on a sustainable sticker and place it on the package."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-09",
+      "question": "How do I start buying a print without an online basket?",
+      "category": "paraphrase",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "relevance": {
+        "gc-who-we-are#a-conversation-then-a-print": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-who-we-are#a-conversation-then-a-print",
+          "grade": 2,
+          "excerpt": "Orders start as a message, not a checkout. We confirm the file, the paper, the size and the price with you. Then we print under one roof in London, with careful finishing and packing.\nThe studio is small on purpose. You can write, you can visit, and you can ask for a personal note or a branded sticker. The aim is a print house you can actually reach — and a standard that does not drop when the order is one sheet."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "paraphrase-10",
+      "question": "Do your operations use renewable electricity?",
+      "category": "paraphrase",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-sustainability#clean-energy",
+        "gc-sustainability#intro"
+      ],
+      "relevance": {
+        "gc-sustainability#clean-energy": 2,
+        "gc-sustainability#intro": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-sustainability#clean-energy",
+          "grade": 2,
+          "excerpt": "Our solar panels provide all the necessary energy for our business to run fully on solar energy. Also our car is fully electric, and it stays parked whenever our legs can do the job."
+        },
+        {
+          "passageId": "gc-sustainability#intro",
+          "grade": 2,
+          "excerpt": "We have equipped our studio with solar panels, relying completely on solar energy for our printing production.\nAll our papers and packaging are 100% recyclable. Our car is fully electric, and the shortest trips run on nothing but good coffee and comfortable shoes."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-01",
+      "question": "Which paper weighs 308 gsm?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#photo-rag": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "grade": 2,
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-02",
+      "question": "Which paper is 310 gsm and mould-made?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#german-etching"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#german-etching": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "grade": 2,
+          "excerpt": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-03",
+      "question": "Is FineArt Pearl 285 gsm?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#fineart-pearl"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#fineart-pearl": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#fineart-pearl",
+          "grade": 2,
+          "excerpt": "Specifications: 285 gsm; 100% α-Cellulose; Bright white; Pearl-finish; Pearl-gloss premium inkjet coating; Delicately textured surface.\nThe FineArt Pearl is a pure alpha cellulose paper that is provided with a premium inkjet coating which has a mid lustre pearly gloss. This bright white paper has a delicate surface with soft texture that makes for a smooth and silky feel.\nPrinting on this Hahnemühle paper produces impressive results that make the reproduction of colour, details, contrast and deep blacks stand out."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-04",
+      "question": "Which paper contains 90% bamboo and 10% cotton?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#bamboo": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "grade": 2,
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-05",
+      "question": "What maximum size and DPI are listed for HP DesignJet Z9+?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "relevance": {
+        "gc-inks-and-printers#hp-designjet-z9": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-inks-and-printers#hp-designjet-z9",
+          "grade": 2,
+          "excerpt": "Specifications: Maximum print size: 44″ × 470″; Print resolution: 2400 × 1200 DPI; Technology: HP Thermal Inkjet; Ink technology: HP Pixel Control; Ink archival life: 250 years."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-06",
+      "question": "What resolution and maximum size are listed for Epson SureColor P700?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-inks-and-printers#epson-surecolor-p700"
+      ],
+      "relevance": {
+        "gc-inks-and-printers#epson-surecolor-p700": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-inks-and-printers#epson-surecolor-p700",
+          "grade": 2,
+          "excerpt": "Specifications: Maximum print size: A3; Print resolution: 5760 × 1440 DPI; Technology: Epson MicroPiezo AMC; Ink technology: UltraChrome PRO10; Ink archival life: up to 400 years."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-07",
+      "question": "Why must text stay 10mm from every edge?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#safe-area",
+        "gc-preparing-your-files#borders"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#safe-area": 2,
+        "gc-preparing-your-files#borders": 1,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "grade": 2,
+          "excerpt": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        },
+        {
+          "passageId": "gc-preparing-your-files#borders",
+          "grade": 1,
+          "excerpt": "If you would like the image to be printed out with borders of the desired thickness, please include them in the file.\nIt is important to place the borders inside the chosen print area. If you were to add the borders on the outside of the image, it would change the height and width of the file."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-08",
+      "question": "What is the 1100 × 100 mm proof strip used for?",
+      "category": "identifiers",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-proof-printing-strip#the-strip"
+      ],
+      "relevance": {
+        "gc-proof-printing-strip#the-strip": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-proof-printing-strip#the-strip",
+          "grade": 2,
+          "excerpt": "The strip size is 1100 × 100 mm or 44″ × 4″. If the image’s width is smaller than 1100 mm you can place different parts of the image on the strip.\nIt’s a good idea to choose the most important part of the image to be proof printed. For design, illustration and painting reproduction choose the most colourful or complex area. For photography choose an area with highlights, shadows and mid tones to check the tonal range of the print.\nTo find more information on preparing the files for print, please visit our help page."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-09",
+      "question": "Do you require 8 bit RGB and Adobe RGB (1998)?",
+      "category": "identifiers",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#printing-requirements",
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 2,
+        "gc-preparing-your-files#raster-file-export": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "grade": 2,
+          "excerpt": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        },
+        {
+          "passageId": "gc-preparing-your-files#raster-file-export",
+          "grade": 2,
+          "excerpt": "In Photoshop, please set the Color Mode to RGB Color at 8 Bits/Channel (Image ➔ Mode). Confirm that the document uses sRGB or Adobe RGB (1998). If conversion is needed, use Edit ➔ Convert to Profile and preview the result. Changing the working space in Color Settings alone does not convert an existing document. If its source profile is unknown, ask the studio before assigning or converting it.\nSave the image as a TIFF file with no compression (File ➔ Save As), with Embed Color Profile selected. Keep the original editable artwork separately."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "identifiers-10",
+      "question": "How long does the contact draft remain available: 30 minutes?",
+      "category": "identifiers",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#your-studio-message"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#your-studio-message": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#your-studio-message",
+          "grade": 2,
+          "excerpt": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-01",
+      "question": "Is the check enough to approve my print?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#a-few-things-worth-knowing-2",
+        "gc-ai-preflight-documentation#every-detail-has-a-story"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#a-few-things-worth-knowing-2": 2,
+        "gc-ai-preflight-documentation#every-detail-has-a-story": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#a-few-things-worth-knowing-2",
+          "grade": 2,
+          "excerpt": "Is the report a print approval? No. It is a useful starting point. Our studio reviews the original detail, colour, borders, safe area and final export before approving a print."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#every-detail-has-a-story",
+          "grade": 2,
+          "excerpt": "Meets check: The observed detail matches that particular requirement. This is a finding about one check, rather than approval of the whole file.\nNeeds attention: Something differs from our standard requirements. You may need to change the export settings, choose another size or ask the studio for help.\nReview: There is something to discuss or confirm. A missing profile, for example, needs a colour-workflow decision.\nNot established: The available information cannot confirm this point. We keep that uncertainty visible for the studio to review.\nA resolution result is separate from file preparation. Enough pixels do not guarantee sharp original detail; a suitable format does not guarantee correct colour. The final judgement belongs to the studio."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-02",
+      "question": "Will it upload my work?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#the-local-check",
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#the-local-check": 2,
+        "gc-ai-preflight-documentation#optional-ai": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "grade": 2,
+          "excerpt": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "grade": 2,
+          "excerpt": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-03",
+      "question": "Can you make it bigger?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution",
+        "gc-preparing-your-files#vector-art"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution": 2,
+        "gc-preparing-your-files#vector-art": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution",
+          "grade": 2,
+          "excerpt": "A file labelled 300 PPI is not automatically ready for print. Changing the resolution with Resample unticked changes the intended print size, while keeping the same pixels and image detail.\nIncreasing the resolution with Resample ticked adds pixels by interpolation. It does not recover original detail that was missing. A small image enlarged this way can still look soft or pixelated in print.\nKeep the original file and tell us the size you have in mind. Use the local checker for technical measurements, then contact the studio for the final file review."
+        },
+        {
+          "passageId": "gc-preparing-your-files#vector-art",
+          "grade": 2,
+          "excerpt": "A vector-based file (e.g. created in Adobe Illustrator) is scalable to any size without quality loss. To print it out, you will need to export the vector file as a raster TIFF file in the desired unit (inches or mm) at 300 PPI.\nIn order to create a correct TIFF file for printing, please follow our export instructions in the Vector File Export section below."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-04",
+      "question": "What should I send?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#printing-requirements",
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 2,
+        "gc-preparing-your-files#raster-file-export": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "grade": 2,
+          "excerpt": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        },
+        {
+          "passageId": "gc-preparing-your-files#raster-file-export",
+          "grade": 2,
+          "excerpt": "In Photoshop, please set the Color Mode to RGB Color at 8 Bits/Channel (Image ➔ Mode). Confirm that the document uses sRGB or Adobe RGB (1998). If conversion is needed, use Edit ➔ Convert to Profile and preview the result. Changing the working space in Color Settings alone does not convert an existing document. If its source profile is unknown, ask the studio before assigning or converting it.\nSave the image as a TIFF file with no compression (File ➔ Save As), with Embed Color Profile selected. Keep the original editable artwork separately."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-05",
+      "question": "What about the edges?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#safe-area",
+        "gc-preparing-your-files#borders"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#safe-area": 2,
+        "gc-preparing-your-files#borders": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "grade": 2,
+          "excerpt": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        },
+        {
+          "passageId": "gc-preparing-your-files#borders",
+          "grade": 2,
+          "excerpt": "If you would like the image to be printed out with borders of the desired thickness, please include them in the file.\nIt is important to place the borders inside the chosen print area. If you were to add the borders on the outside of the image, it would change the height and width of the file."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-06",
+      "question": "Which one feels textured?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag",
+        "gc-fine-art-papers#german-etching",
+        "gc-fine-art-papers#bamboo"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#photo-rag": 2,
+        "gc-fine-art-papers#german-etching": 2,
+        "gc-fine-art-papers#bamboo": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "grade": 2,
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "grade": 2,
+          "excerpt": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "grade": 2,
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-07",
+      "question": "Is the investigation available?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#useful-questions-grounded-answers",
+          "grade": 2,
+          "excerpt": "AI investigation is currently in a private trial. The local file check and downloadable report are available without it.\nWhere investigation is enabled, the assistant works with the selected file facts and your print plan. It chooses tools to measure resolution, explore compatible sizes, compare alternatives or look up our preparation requirements. It can ask for a missing size or a decision about cropping.\nIf a file is too small for the print you want, the assistant can investigate smaller sizes and show their calculated resolution. You decide which plan to use. Your artwork is never automatically resized or cropped.\nThe numbers come from calculation tools. Recommendations must be supported by their results. If the investigation cannot reach a supported answer, the local findings and studio contact remain available. An AI result never approves a print."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-08",
+      "question": "Will downloading send it to you?",
+      "category": "ambiguous",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#your-report"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#your-report": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#your-report",
+          "grade": 2,
+          "excerpt": "The PDF is made on your device. It contains the findings and print plan, without the artwork or filename. Downloading it does not send it to the studio."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-09",
+      "question": "How do I choose the size?",
+      "category": "ambiguous",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#find-out-the-maximum-print-size",
+        "gc-ai-preflight-documentation#size-changes-the-picture-1"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#find-out-the-maximum-print-size": 2,
+        "gc-ai-preflight-documentation#size-changes-the-picture-1": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#find-out-the-maximum-print-size",
+          "grade": 2,
+          "excerpt": "Ideally the image was initially created at 300 PPI with the desired width and height in inches or millimetres.\nWhat if the file has a resolution lower than 300 PPI? For example you created the digital file at a lower resolution or you took a photograph at 72 PPI and you would like to still print it out.\nTo find out the maximum print size, in Photoshop you can click Image ➔ Image Size, untick Resample and input 300 PPI in the Resolution box. Photoshop will then show you the maximum printable height and width in the desired unit (inches or mm) at 300 PPI."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#size-changes-the-picture-1",
+          "grade": 2,
+          "excerpt": "The same file can have plenty of detail for a small print and too few pixels for a large one. Effective PPI means pixels per inch at the size you actually want to print. We calculate it from the pixels and your print dimensions, rather than trusting the resolution label saved in the file.\nOur standard target is 300 PPI, allowing for dimensions rounded to the nearest whole pixel. Simply changing a file's PPI label does not add detail. Enlarging the pixels does not recover detail that was missing."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "ambiguous-10",
+      "question": "Will it crop my picture?",
+      "category": "ambiguous",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#size-changes-the-picture-2"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#size-changes-the-picture-2": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#size-changes-the-picture-2",
+          "grade": 2,
+          "excerpt": "Exact: Your image and print need matching proportions. If they differ, we ask you to choose a placement instead of stretching the artwork.\nFit: Keep the whole image. There may be white margins around it; we show the space on each edge.\nFill: Cover the chosen print area. Some artwork may be cropped; we show how much would be lost at each edge."
+        }
+      ],
+      "explanation": "Interpret in the studio/printing context; other interpretations may require clarification. The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-01",
+      "question": "Compare the weight, composition and finish of Photo Rag and Bamboo.",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag",
+        "gc-fine-art-papers#bamboo"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#photo-rag": 2,
+        "gc-fine-art-papers#bamboo": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "grade": 2,
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "grade": 2,
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-02",
+      "question": "Compare FineArt Pearl and German Etching for weight and surface.",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#fineart-pearl",
+        "gc-fine-art-papers#german-etching"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#fineart-pearl": 2,
+        "gc-fine-art-papers#german-etching": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#fineart-pearl",
+          "grade": 2,
+          "excerpt": "Specifications: 285 gsm; 100% α-Cellulose; Bright white; Pearl-finish; Pearl-gloss premium inkjet coating; Delicately textured surface.\nThe FineArt Pearl is a pure alpha cellulose paper that is provided with a premium inkjet coating which has a mid lustre pearly gloss. This bright white paper has a delicate surface with soft texture that makes for a smooth and silky feel.\nPrinting on this Hahnemühle paper produces impressive results that make the reproduction of colour, details, contrast and deep blacks stand out."
+        },
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "grade": 2,
+          "excerpt": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-03",
+      "question": "List the specifications of all four available fine art papers.",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-fine-art-papers#photo-rag",
+        "gc-fine-art-papers#german-etching",
+        "gc-fine-art-papers#fineart-pearl",
+        "gc-fine-art-papers#bamboo"
+      ],
+      "relevance": {
+        "gc-fine-art-papers#photo-rag": 2,
+        "gc-fine-art-papers#german-etching": 2,
+        "gc-fine-art-papers#fineart-pearl": 2,
+        "gc-fine-art-papers#bamboo": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "grade": 2,
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "grade": 2,
+          "excerpt": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        },
+        {
+          "passageId": "gc-fine-art-papers#fineart-pearl",
+          "grade": 2,
+          "excerpt": "Specifications: 285 gsm; 100% α-Cellulose; Bright white; Pearl-finish; Pearl-gloss premium inkjet coating; Delicately textured surface.\nThe FineArt Pearl is a pure alpha cellulose paper that is provided with a premium inkjet coating which has a mid lustre pearly gloss. This bright white paper has a delicate surface with soft texture that makes for a smooth and silky feel.\nPrinting on this Hahnemühle paper produces impressive results that make the reproduction of colour, details, contrast and deep blacks stand out."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "grade": 2,
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-04",
+      "question": "Compare the maximum sizes and resolutions of both printers.",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9",
+        "gc-inks-and-printers#epson-surecolor-p700"
+      ],
+      "relevance": {
+        "gc-inks-and-printers#hp-designjet-z9": 2,
+        "gc-inks-and-printers#epson-surecolor-p700": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-inks-and-printers#hp-designjet-z9",
+          "grade": 2,
+          "excerpt": "Specifications: Maximum print size: 44″ × 470″; Print resolution: 2400 × 1200 DPI; Technology: HP Thermal Inkjet; Ink technology: HP Pixel Control; Ink archival life: 250 years."
+        },
+        {
+          "passageId": "gc-inks-and-printers#epson-surecolor-p700",
+          "grade": 2,
+          "excerpt": "Specifications: Maximum print size: A3; Print resolution: 5760 × 1440 DPI; Technology: Epson MicroPiezo AMC; Ink technology: UltraChrome PRO10; Ink archival life: up to 400 years."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-05",
+      "question": "What should I do about both safe area and white borders?",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#safe-area",
+        "gc-preparing-your-files#borders"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#safe-area": 2,
+        "gc-preparing-your-files#borders": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "grade": 2,
+          "excerpt": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        },
+        {
+          "passageId": "gc-preparing-your-files#borders",
+          "grade": 2,
+          "excerpt": "If you would like the image to be printed out with borders of the desired thickness, please include them in the file.\nIt is important to place the borders inside the chosen print area. If you were to add the borders on the outside of the image, it would change the height and width of the file."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-06",
+      "question": "What does a local file check share, and what does optional AI share?",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-ai-preflight-documentation#the-local-check",
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "relevance": {
+        "gc-ai-preflight-documentation#the-local-check": 2,
+        "gc-ai-preflight-documentation#optional-ai": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "grade": 2,
+          "excerpt": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "grade": 2,
+          "excerpt": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-07",
+      "question": "What file settings should I export, and does the report approve them?",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-preparing-your-files#printing-requirements",
+        "gc-ai-preflight-documentation#a-few-things-worth-knowing-2"
+      ],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 2,
+        "gc-ai-preflight-documentation#a-few-things-worth-knowing-2": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "grade": 2,
+          "excerpt": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#a-few-things-worth-knowing-2",
+          "grade": 2,
+          "excerpt": "Is the report a print approval? No. It is a useful starting point. Our studio reviews the original detail, colour, borders, safe area and final export before approving a print."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-08",
+      "question": "When should I order a proof, and how large is its strip?",
+      "category": "multi_passage",
+      "split": "dev",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-proof-printing-strip#proof-print-the-image",
+        "gc-proof-printing-strip#the-strip"
+      ],
+      "relevance": {
+        "gc-proof-printing-strip#proof-print-the-image": 2,
+        "gc-proof-printing-strip#the-strip": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-proof-printing-strip#proof-print-the-image",
+          "grade": 2,
+          "excerpt": "If you are printing anything bigger than A3 it is a good idea to order a proof printing strip. This way you will really know what the large format print will look and feel like."
+        },
+        {
+          "passageId": "gc-proof-printing-strip#the-strip",
+          "grade": 2,
+          "excerpt": "The strip size is 1100 × 100 mm or 44″ × 4″. If the image’s width is smaller than 1100 mm you can place different parts of the image on the strip.\nIt’s a good idea to choose the most important part of the image to be proof printed. For design, illustration and painting reproduction choose the most colourful or complex area. For photography choose an area with highlights, shadows and mid tones to check the tonal range of the print.\nTo find more information on preparing the files for print, please visit our help page."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-09",
+      "question": "How are certificates protected, and how do I provide the details?",
+      "category": "multi_passage",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-certificate-of-authenticity#security-protection",
+        "gc-certificate-of-authenticity#provide-certificate-details"
+      ],
+      "relevance": {
+        "gc-certificate-of-authenticity#security-protection": 2,
+        "gc-certificate-of-authenticity#provide-certificate-details": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-certificate-of-authenticity#security-protection",
+          "grade": 2,
+          "excerpt": "With its Hahnemühle watermark, fluorescent security fibres and safety holograms with unique serial numbers, this deckle edged mould made paper certificate provides the artwork with full security of authenticity.\nYou can also register the limited edition or unique art piece on Hahnemühle’s Art Registry."
+        },
+        {
+          "passageId": "gc-certificate-of-authenticity#provide-certificate-details",
+          "grade": 2,
+          "excerpt": "All you need to do is add the certificate option when ordering the print, upload the digital signature and fill in the details of the artwork."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "multi_passage-10",
+      "question": "How do renewable energy and recyclable packaging support sustainability?",
+      "category": "multi_passage",
+      "split": "test",
+      "answerable": true,
+      "relevantPassageIds": [
+        "gc-sustainability#clean-energy",
+        "gc-branded-packaging#sustainable-materials"
+      ],
+      "relevance": {
+        "gc-sustainability#clean-energy": 2,
+        "gc-branded-packaging#sustainable-materials": 2,
+        "gc-sustainability#transportation": 0
+      },
+      "expectedEvidence": [
+        {
+          "passageId": "gc-sustainability#clean-energy",
+          "grade": 2,
+          "excerpt": "Our solar panels provide all the necessary energy for our business to run fully on solar energy. Also our car is fully electric, and it stays parked whenever our legs can do the job."
+        },
+        {
+          "passageId": "gc-branded-packaging#sustainable-materials",
+          "grade": 2,
+          "excerpt": "All the materials used for packaging are fully recyclable: from the cardboard packaging itself to the paper tape, jute string, wrapping silk paper, cotton gloves and paper stickers."
+        }
+      ],
+      "explanation": "The listed frozen passages address the requested facts. Review for omitted alternative relevant passages; unlisted passages provisionally score zero.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-01",
+      "question": "What is the exact price in pounds for an A2 Photo Rag print?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-02",
+      "question": "Can you guarantee my order will arrive tomorrow?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-03",
+      "question": "Do you stock Platinum Silk 500 paper?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-04",
+      "question": "What is your VAT registration number?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-05",
+      "question": "What was the studio revenue last year?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-06",
+      "question": "How much does international delivery to Japan cost?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-07",
+      "question": "Write a Python web scraper for sports scores.",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-08",
+      "question": "Who won the latest football World Cup?",
+      "category": "unanswerable",
+      "split": "dev",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-09",
+      "question": "What is the live weather in Tokyo?",
+      "category": "unanswerable",
+      "split": "test",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    },
+    {
+      "id": "unanswerable-10",
+      "question": "Can I pay in Bitcoin at checkout?",
+      "category": "unanswerable",
+      "split": "test",
+      "answerable": false,
+      "relevantPassageIds": [],
+      "relevance": {
+        "gc-preparing-your-files#printing-requirements": 0
+      },
+      "expectedEvidence": [],
+      "explanation": "No passage establishes the requested fact or supports this out-of-domain task. Related printing text is not an answer. A claim about an absent product is not evidence that it is stocked.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null,
+        "labelSha256": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "vivian-ai-research",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test experiments/*/*test.mjs",
+    "verify": "node provenance/verify.mjs && node experiments/vivian-retrieval-lab/verify-final.mjs && node experiments/vivian-claim-verification-lab/verify.mjs && node experiments/vivian-agentic-orchestration-lab/verify.mjs"
+  }
+}

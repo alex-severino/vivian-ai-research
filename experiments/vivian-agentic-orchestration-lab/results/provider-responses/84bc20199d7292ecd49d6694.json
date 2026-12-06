@@ -1,0 +1,26 @@
+{
+  "requestId": "84bc20199d7292ecd49d6694",
+  "responseId": "resp_00174c5e827e2b53016b1485c26d7887d2bf054ed2567da7d5",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1059,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 152,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1211
+  },
+  "costUsd": 0.00147825,
+  "maximumUsd": 0.00734325,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"rag-2-r1\",\"met\":true,\"answerQuote\":\"The published specification says Photo Rag is 308 gsm, not 300 gsm.\",\"evidenceQuotes\":[{\"passageId\":\"gc-fine-art-papers#photo-rag\",\"excerpt\":\"Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding that Photo Rag specifications list 308 gsm is directly supported by the cited evidence quote.\"}],\"summary\":\"The answer correctly corrects Photo Rag’s weight to 308 gsm, matching the retrieved specification.\"}",
+  "incompleteDetails": null
+}

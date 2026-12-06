@@ -1,0 +1,26 @@
+{
+  "requestId": "316d5bb61c23747ca701d4c7",
+  "responseId": "resp_0f4dee32ddb8631a016b14865f15a087d2904e30b78b38b3aa",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 572,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 93,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 665
+  },
+  "costUsd": 0.0008475,
+  "maximumUsd": 0.005592,
+  "outputText": "{\"action\":\"research\",\"summary\":\"Need PMC4792175 wording for the FAIR acronym.\",\"subgoals\":[\"Find PMC4792175 passage\",\"Extract the four FAIR terms\"],\"gaps\":[\"No source text yet\"],\"calls\":[{\"tool\":\"search_science\",\"arguments\":{\"query\":\"PMC4792175 FAIR principles stand for acronym four principles\",\"widthPx\":0,\"heightPx\":0,\"ppi\":0}}]}",
+  "incompleteDetails": null
+}

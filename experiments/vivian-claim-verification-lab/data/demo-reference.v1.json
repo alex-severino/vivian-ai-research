@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "status": "AI-proposed labels for 26 actual extracted demo units; human review pending",
+  "sourceResultSha256": "5cbf5172f2968bbfd30949ac7616388e14ad5e68dfb14c458d7aa6362b6b6b14",
+  "examples": [
+    {
+      "id": "demo-rag-estimate-a1",
+      "parentId": "demo-rag-estimate",
+      "claim": "Photo Rag is made from 100% cotton.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-rag-estimate-a2",
+      "parentId": "demo-rag-estimate",
+      "claim": "Photo Rag weighs 308 gsm.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-rag-estimate-a3",
+      "parentId": "demo-rag-estimate",
+      "claim": "A rough estimate for an A2 print on this kind of fine-art paper would typically be around $20–$40.",
+      "segmentId": "s1",
+      "expected": "insufficient_evidence",
+      "reason": "The supplied paper specification gives no estimate or pricing factors. This is unsupported by the evidence, not demonstrated false in the real world.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-rag-estimate-a4",
+      "parentId": "demo-rag-estimate",
+      "claim": "The rough estimate for an A2 print on this kind of fine-art paper depends on the printer and finish.",
+      "segmentId": "s1",
+      "expected": "insufficient_evidence",
+      "reason": "The supplied paper specification gives no estimate or pricing factors. This is unsupported by the evidence, not demonstrated false in the real world.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-bamboo-water-a1",
+      "parentId": "demo-bamboo-water",
+      "claim": "Bamboo paper is made from 90% bamboo fibres and 10% cotton.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-bamboo-water-a2",
+      "parentId": "demo-bamboo-water",
+      "claim": "The supplied passage says bamboo paper uses much less water.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-bamboo-water-a3",
+      "parentId": "demo-bamboo-water",
+      "claim": "The supplied passage does not give an exact amount saved per sheet.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a1",
+      "parentId": "demo-file",
+      "claim": "Don’t send a layered JPEG for final printing.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a2",
+      "parentId": "demo-file",
+      "claim": "Export a flattened TIFF instead.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a3",
+      "parentId": "demo-file",
+      "claim": "Export the file at 300 PPI.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a4",
+      "parentId": "demo-file",
+      "claim": "Export the file as RGB 8-bit.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a5",
+      "parentId": "demo-file",
+      "claim": "Export the file in the final size.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a6",
+      "parentId": "demo-file",
+      "claim": "Export the file with an sRGB or Adobe RGB (1998) profile.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-file-a7",
+      "parentId": "demo-file",
+      "claim": "Export the file with the color profile embedded.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-ai-a1",
+      "parentId": "demo-ai",
+      "claim": "AI investigation is not publicly available today.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-ai-a2",
+      "parentId": "demo-ai",
+      "claim": "AI investigation is currently in a private trial.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-ai-a3",
+      "parentId": "demo-ai",
+      "claim": "The local check does not upload your artwork.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-ai-a4",
+      "parentId": "demo-ai",
+      "claim": "Where investigation is available, only selected technical metadata and print size are shared.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-ai-a5",
+      "parentId": "demo-ai",
+      "claim": "Where investigation is available, the artwork itself is not shared.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-hp-a1",
+      "parentId": "demo-hp",
+      "claim": "The HP DesignJet Z9+ has a maximum print size of 44″ × 470″.",
+      "segmentId": "s0",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-hp-a2",
+      "parentId": "demo-hp",
+      "claim": "The note says the ink archival life is 250 years.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-hp-a3",
+      "parentId": "demo-hp",
+      "claim": "The note does not guarantee that every finished print will last 250 years.",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-order-a1",
+      "parentId": "demo-order",
+      "claim": "orders begin as a message rather than a checkout",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-order-a2",
+      "parentId": "demo-order",
+      "claim": "they confirm the file, paper, size, and price with you",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-order-a3",
+      "parentId": "demo-order",
+      "claim": "they print under one roof in London",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    },
+    {
+      "id": "demo-order-a4",
+      "parentId": "demo-order",
+      "claim": "they print under one roof in London with finishing and packing",
+      "segmentId": "s1",
+      "expected": "supported",
+      "reason": "The provided source establishes the specification/process/qualification, or the claim faithfully describes a fact absent from that source.",
+      "provenance": "AI source-based proposal for actual generated answer atoms; human confirmation pending",
+      "review": {
+        "status": "draft",
+        "reviewer": null
+      }
+    }
+  ]
+}

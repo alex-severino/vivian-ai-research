@@ -1,0 +1,41 @@
+{
+  "startedAt": "2026-12-05T21:44:32.855Z",
+  "split": "dev",
+  "datasetSha256": "9532884039c2e207da14e98e66fd0d70d854871642d01ebb3ad97edf76e2f35b",
+  "corpusSha256": "6d73632b88b0c3a106359618bb0e7c7e185824b21e787aef1a5de7626c02cc3d",
+  "strategies": [
+    "rag",
+    "workflow",
+    "agent",
+    "hybrid"
+  ],
+  "questions": [
+    "rag-2",
+    "calculation-1",
+    "project-followup-1"
+  ],
+  "repetition": 1,
+  "limits": {
+    "maxToolCalls": 6,
+    "maxIterations": 3,
+    "maxModelRequests": 5,
+    "maxElapsedMs": 30000,
+    "toolTimeoutMs": 1500,
+    "maxRetries": 1,
+    "maxTokens": 100000,
+    "maxReservedUsd": 0.08,
+    "maxEvidence": 12
+  },
+  "sourceHashes": {
+    "core.mjs": "cfb836eec282c5a12c5d33f83e43668a5b186d18dabd2d8433ee0ab335189c37",
+    "registry.mjs": "8a5d15bc23ffe94f49f58f0c981d2af52cda668e7e68bc5bfc690e05fbb4e3a5",
+    "engine.mjs": "c577bece3d080ec3e370b10db52f990e4accecb022a5ecfa1b6e2c70332318a8",
+    "schema.mjs": "40ee1104cd765699c3b3b73a509ff81c8a2f5f1b159d7406608aaf1dbd77a3f4",
+    "provider.mjs": "cf35cff0195ca3fb3a0f3b6d97416949f1aa53c6d97c9bef12358f3c0ee8a632",
+    "prompts.mjs": "f46679d3c248a995e44d85e3fbc04eb1b913e3c9b97c0afed7701bd37d7e3f5b",
+    "scoring.mjs": "0c48a2060bac6fcb02369a9be619b92c82d892936168ea2aa2fbfe7973d141ac",
+    "run.mjs": "96cc332ae4b2edf4e56f801ba95af2fba72db451b5f5f567774b5df7c18f2c3b"
+  },
+  "scoring": "Separate strategy-blind, fallible reference-rubric LLM score plus deterministic provenance/status/coverage checks",
+  "paidInference": true
+}

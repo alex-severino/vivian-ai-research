@@ -1,0 +1,26 @@
+{
+  "requestId": "a8b5197f31ff57ff185e402e",
+  "responseId": "resp_00bd0fa1532b2a09016b14864ed12487d29048bbe7144563d2",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1405,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 63,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1468
+  },
+  "costUsd": 0.00133725,
+  "maximumUsd": 0.00863325,
+  "outputText": "{\"action\":\"abstain\",\"summary\":\"Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery.\",\"subgoals\":[\"Verify payment methods at checkout\",\"Verify delivery guarantee wording\"],\"gaps\":[\"No Bitcoin payment evidence\",\"No next-day guarantee evidence\"],\"calls\":[]}",
+  "incompleteDetails": null
+}

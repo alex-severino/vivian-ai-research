@@ -1,0 +1,26 @@
+{
+  "requestId": "2045226bdb3dc6e7ec3b35bb",
+  "responseId": "resp_0698d8968e800204016b14864fbba487d2974545672d3ce23a",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1070,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 208,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1278
+  },
+  "costUsd": 0.0017385,
+  "maximumUsd": 0.0074505,
+  "outputText": "{\"status\":\"abstain\",\"summary\":\"I can’t confirm Bitcoin checkout or guaranteed free next-day delivery from the provided evidence.\",\"findings\":[{\"text\":\"Orders are described as starting as a message, not a checkout, so the evidence does not support a checkout payment method claim.\",\"citations\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout.\"}]},{\"text\":\"The delivery passage says the packaging is intended to protect the print and states a safe, risk-free delivery and unpacking, but it does not mention next-day delivery or that delivery is free.\",\"citations\":[{\"passageId\":\"gc-branded-packaging#triangular-packaging\",\"excerpt\":\"This guarantees a safe, risk-free delivery and unpacking.\"}]}],\"limitations\":[\"No evidence provided about Bitcoin or any accepted payment methods.\",\"No evidence provided about next-day delivery.\",\"No evidence provided that delivery is free.\"]}",
+  "incompleteDetails": null
+}

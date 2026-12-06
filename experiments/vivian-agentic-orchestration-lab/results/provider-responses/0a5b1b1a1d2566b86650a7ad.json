@@ -1,0 +1,26 @@
+{
+  "requestId": "0a5b1b1a1d2566b86650a7ad",
+  "responseId": "resp_06fa15c80d2fecf4016b148637883887d29c8157e25c1a3a37",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1164,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 46,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1210
+  },
+  "costUsd": 0.00108,
+  "maximumUsd": 0.00751575,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"The studio publishes 5760 × 1440 DPI for its Epson SureColor P700.\",\"subgoals\":[],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

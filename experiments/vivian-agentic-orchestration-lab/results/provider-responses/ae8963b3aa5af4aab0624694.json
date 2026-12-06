@@ -1,0 +1,26 @@
+{
+  "requestId": "ae8963b3aa5af4aab0624694",
+  "responseId": "resp_09946683031d0cb6016b1486476d3087d2ab6cfddf32200f14",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1133,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 211,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1344
+  },
+  "costUsd": 0.00179925,
+  "maximumUsd": 0.00766425,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"Placing an order with Giclée Club begins as a message or studio enquiry, not an immediate checkout. The studio confirms the file, paper, size, and price with you before printing.\",\"findings\":[{\"text\":\"Orders start as a message, not a checkout.\",\"citations\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout.\"}]},{\"text\":\"Orders begin with a studio enquiry.\",\"citations\":[{\"passageId\":\"gc-who-we-are#our-vision-1\",\"excerpt\":\"Orders begin with a studio enquiry.\"}]},{\"text\":\"We confirm the file, the paper, the size and the price with you.\",\"citations\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"We confirm the file, the paper, the size and the price with you.\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}

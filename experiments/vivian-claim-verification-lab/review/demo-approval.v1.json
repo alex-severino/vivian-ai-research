@@ -1,0 +1,8 @@
+{
+  "reviewer": "Alex Severino",
+  "approvedAt": "2026-12-05T18:24:22.060Z",
+  "answer": "Approve these demo reference labels",
+  "provenance": "Explicit user response to the six unedited generated answers and 26 extracted units; no verifier predictions in the packet",
+  "packetSha256": "1ec3b661100ad6aef7d7a108f5f4f1a67ea2377b48d33c30c7e8f949a66e8e78",
+  "scope": "Support in the full available evidence bundle for measuring end-to-end useful-unit retention/removal, not standalone verifier accuracy under narrower routed citations; not certification of atomicity/completeness or production readiness"
+}

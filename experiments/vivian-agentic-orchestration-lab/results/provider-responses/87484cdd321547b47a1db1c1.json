@@ -1,0 +1,26 @@
+{
+  "requestId": "87484cdd321547b47a1db1c1",
+  "responseId": "resp_01e3d86a55aee1f3016b148627f57087d28690ae1358ce0dcf",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1169,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 45,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1214
+  },
+  "costUsd": 0.00107925,
+  "maximumUsd": 0.00752775,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"The studio lists the Epson SureColor P700, using UltraChrome PRO10 ink technology.\",\"subgoals\":[],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

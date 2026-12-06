@@ -1,0 +1,26 @@
+{
+  "requestId": "b1f31986fd29992c4fa57252",
+  "responseId": "resp_00b1dabd9269d006016b1485d0f2c087d2a946a0a31b842680",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 653,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 49,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 702
+  },
+  "costUsd": 0.00071025,
+  "maximumUsd": 0.00588225,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"Compute print size directly from pixels and PPI.\",\"subgoals\":[\"Convert pixels to inches\",\"Convert inches to millimetres\"],\"gaps\":[],\"calls\":[]}",
+  "incompleteDetails": null
+}

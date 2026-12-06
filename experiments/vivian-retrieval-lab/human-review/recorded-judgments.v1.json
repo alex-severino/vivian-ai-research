@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "reviewer": "Alex Severino",
+  "reviewDate": "2026-12-05",
+  "recordedAt": "2026-12-05T11:21:52.430Z",
+  "source": "User-supplied record of a separate interactive human review based on source passages/extracts, not retrieval rankings",
+  "sourceFile": "human-review/alex-severino-instructions.v1.txt",
+  "sourceSha256": "b6e02e23dd307fceabca1a67cb7b02ffea485c1de3024dccb14aad3138bdfbc0",
+  "originalDatasetSha256": "a2ad63eb4c84ba0aab09b801f6438e8e33735209645b2e51c1a49288e648ff4d",
+  "corrections": [
+    {
+      "questionId": "paraphrase-04",
+      "passageId": "gc-sample-packs#intro",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "paraphrase-05",
+      "passageId": "gc-proof-printing-strip#intro",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "paraphrase-07",
+      "passageId": "gc-preparing-your-files#flatten-the-image",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-02",
+      "passageId": "gc-ai-preflight-documentation#the-local-check",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-02",
+      "passageId": "gc-ai-preflight-documentation#optional-ai",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-03",
+      "passageId": "gc-preparing-your-files#do-not-artificially-increase-the-file-s-resolution",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-04",
+      "passageId": "gc-preparing-your-files#raster-file-export",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-05",
+      "passageId": "gc-preparing-your-files#borders",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-06",
+      "passageId": "gc-fine-art-papers#photo-rag",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-06",
+      "passageId": "gc-fine-art-papers#german-etching",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-06",
+      "passageId": "gc-fine-art-papers#bamboo",
+      "originalGrade": 2,
+      "humanGrade": 1
+    },
+    {
+      "questionId": "ambiguous-07",
+      "passageId": "gc-ai-preflight-documentation#useful-questions-grounded-answers",
+      "originalGrade": 2,
+      "humanGrade": 0
+    },
+    {
+      "questionId": "ambiguous-08",
+      "passageId": "gc-ai-preflight-documentation#your-report",
+      "originalGrade": 2,
+      "humanGrade": 0
+    },
+    {
+      "questionId": "identifiers-10",
+      "passageId": "gc-ai-preflight-documentation#your-studio-message",
+      "originalGrade": 2,
+      "humanGrade": 1
+    }
+  ],
+  "acceptedOtherDisplayedPositiveGrades": true,
+  "irrelevantControlsIndividuallyReviewed": false,
+  "confirmedUnanswerable": [
+    "unanswerable-02",
+    "unanswerable-03",
+    "unanswerable-04",
+    "unanswerable-05",
+    "unanswerable-06",
+    "unanswerable-07",
+    "unanswerable-08",
+    "unanswerable-09",
+    "unanswerable-10"
+  ],
+  "unresolvedAnswerability": [
+    "ambiguous-07",
+    "ambiguous-08",
+    "unanswerable-01"
+  ]
+}

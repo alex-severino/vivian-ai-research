@@ -1,0 +1,24 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+const root=new URL('../',import.meta.url);
+const read=p=>JSON.parse(readFileSync(new URL(p,root),'utf8'));
+const audit=read('human-review/corpus-audit.v1.json');
+const rows=['# Outstanding review decisions','',
+ 'Only unresolved decisions and proposed additions appear here. Previously accepted primary evidence is recorded separately in HUMAN_REVIEW.md. No held-out retrieval has been run.','',
+ '## Three answerability decisions','',
+ '| Question | Recorded judgment | Source evidence / proposed resolution |', '|---|---|---|',
+ '| ambiguous-07: “Is the investigation available?” | Alex set `gc-ai-preflight-documentation#useful-questions-grounded-answers` to **0**. No positive remains. | That passage says “AI investigation is currently in a private trial.” Keep the grade 0 and classify the unspecified referent as **requires clarification / unanswerable as worded**, or explicitly revise the grade/approve the conditional alternative C07. Do not silently treat it as answerable. |',
+ '| ambiguous-08: “Will downloading send it to you?” | Alex set `gc-ai-preflight-documentation#your-report` to **0**. No positive remains. | That passage says “Downloading it does not send it to the studio.” Keep grade 0 and classify the unspecified referents as **requires clarification / unanswerable as worded**, or explicitly revise the grade/approve conditional alternative C08. |',
+ '| unanswerable-01: exact A2 Photo Rag price in pounds | Alex marked uncertain. | All 93 frozen passages were read. Only two discuss price: `gc-who-we-are#a-conversation-then-a-print` and `gc-ai-preflight-documentation#a-clearer-way-to-talk-print`; both say price is confirmed with the studio. Neither gives any price, and no passage supplies an A2 price in pounds. Proposed answerability: **false**. |',
+ '', '“Requires clarification” distinguishes an underspecified question from a factual answer absent from the corpus. Either is scored as non-answerable under the chosen as-worded policy, only if Alex confirms it. The question wording itself will not change.', '',
+ '## Missing evidence proposals', '',
+ 'This is an AI-assisted source-content audit, **not exhaustive human annotation**. It covers every question/passage pair (60 × 93 = 5,580) without consulting retrieval results. The grade-zero remainder is AI-assessed, and the original irrelevant controls are not represented as individually human-reviewed.', '',
+ '**Recommended confirmation batch: A01–A31 except A05: 62 proposed additions.** A05 adds six borderline shared-property judgments and can be accepted or rejected separately. C07/C08 are two conditional alternatives, excluded from the batch. See [proposed-additions.v1.csv](human-review/proposed-additions.v1.csv) for full exact passage IDs, the question text, grades, rationale and full source text. [CORPUS_REVIEW.md](CORPUS_REVIEW.md) has all source passages.', '',
+ 'Grade 2 means the passage establishes the requested fact/operation. Grade 1 means substantive partial evidence or a plausible underspecified interpretation. Topical overlap alone is grade 0. Existing human grades are never overridden by this audit.', '',
+ '| Group | Questions | Proposed grade | Passage suffixes (full IDs and text in CSV) | Reason |', '|---|---|---:|---|---|'];
+for(const g of audit.groups)rows.push(`| ${g.id}${g.borderline?' (optional)':g.conditional?' (conditional)':''} | ${g.questions.join(', ')} | ${g.grade} | ${g.passages.map(p=>'`'+p+'`').join('<br>')} | ${g.reason} |`);
+rows.push('', '## API authorization', '',
+ 'The earlier spending approval explicitly covered development questions only. After these label decisions are resolved, the proposed held-out run sends the 12 held-out questions to OpenAI for embeddings and query rewriting, uses the already-installed local cross-encoder and evaluates the same six arms, with two timing repetitions. Request: **up to US$0.10 additional estimated API charges**, staying within US$0.50 cumulative total. No artwork, credentials or private studio fixtures are sent. No API call will be made until this held-out payload and expenditure are explicitly authorized.', '',
+ '## What confirmation enables', '',
+ 'Apply only the confirmed additions/answerability decisions in a new dataset revision; keep the original draft and results untouched. Re-score existing development observations without inference. Freeze dataset/corpus/code/model/prompt hashes and both predeclared reranker thresholds (0 and the original development-fitted -3.7235450744628906), then execute held-out once as a fixed evaluation with timing repeats. No configuration is selected using held-out outcomes.');
+writeFileSync(new URL('REVIEW_ISSUES.md',root),rows.join('\n')+'\n');
+console.log('Created REVIEW_ISSUES.md; additions and answerability remain unapproved.');

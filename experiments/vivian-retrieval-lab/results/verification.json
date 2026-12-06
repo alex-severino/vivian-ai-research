@@ -1,0 +1,36 @@
+{
+  "verification": "passed",
+  "approvedMaximumUsd": 0.5,
+  "estimatedUsd": 0.011266819999999988,
+  "conservativeReservedUsd": 0.2594153599999995,
+  "usageByKind": {
+    "embedding": {
+      "calls": 576,
+      "estimatedUsd": 0.0001143199999999999
+    },
+    "rerank": {
+      "calls": 192,
+      "estimatedUsd": 0
+    },
+    "rewrite": {
+      "calls": 96,
+      "estimatedUsd": 0.011152500000000003
+    }
+  },
+  "originalHashesVerified": 20,
+  "correctedHashesVerified": 5,
+  "baselineObservations": 576,
+  "correctionObservations": 96,
+  "heldOutExecutions": 0,
+  "draftQuestions": 60,
+  "reviewedQuestions": 0,
+  "baselineWallMs": 226733.250917,
+  "correctionWallMs": 17482.450167,
+  "canonicalRankingDifferences": [],
+  "notes": [
+    "Cost is an estimate from observed API usage and recorded prices, not an invoice.",
+    "Canonical baseline abstention defect is corrected only in the separately named correction run.",
+    "Original source files and results remain preserved; scores and labels are not silently rewritten.",
+    "Local execution: HF_HUB_OFFLINE=1, OMP_NUM_THREADS=2, TOKENIZERS_PARALLELISM=false; pretrained files already downloaded."
+  ]
+}

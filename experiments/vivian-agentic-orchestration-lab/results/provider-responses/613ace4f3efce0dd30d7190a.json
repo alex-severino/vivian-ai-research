@@ -1,0 +1,26 @@
+{
+  "requestId": "613ace4f3efce0dd30d7190a",
+  "responseId": "resp_0137aa77712d2759016b1485d33d4487d2abb03d41fee820ae",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1260,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 294,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1554
+  },
+  "costUsd": 0.002268,
+  "maximumUsd": 0.0080835,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"calculation-1-r1\",\"met\":true,\"answerQuote\":\"At 300 PPI, 6000 × 4000 pixels prints at 508 × 338.67 mm.\",\"evidenceQuotes\":[{\"passageId\":\"gc-ai-preflight-documentation#size-changes-the-picture-1\",\"excerpt\":\"Our standard target is 300 PPI, allowing for dimensions rounded to the nearest whole pixel.\"},{\"passageId\":\"gc-preparing-your-files#find-out-the-maximum-print-size\",\"excerpt\":\"Photoshop will then show you the maximum printable height and width in the desired unit (inches or mm) at 300 PPI.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding that 300 PPI is the standard target is directly stated in the cited passage. The broader statement about calculating print size from pixels and chosen print dimensions is also supported by the cited documentation, though the exact arithmetic is not shown.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The cited passage states that actual pixel dimensions together with chosen print dimensions determine effective resolution.\"}],\"summary\":\"The required print dimensions are explicitly given as 508 × 338.67 mm, which reasonably matches the requested 508.0 × 338.7 mm allowing rounding. The associated findings are supported by the provided evidence.\"}",
+  "incompleteDetails": null
+}

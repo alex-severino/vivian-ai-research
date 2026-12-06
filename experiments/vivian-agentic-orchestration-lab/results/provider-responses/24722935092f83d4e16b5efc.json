@@ -1,0 +1,26 @@
+{
+  "requestId": "24722935092f83d4e16b5efc",
+  "responseId": "resp_07051f99e561b3c8016b148675d2f087d2b970a352a95dc704",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1447,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 237,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1684
+  },
+  "costUsd": 0.00215175,
+  "maximumUsd": 0.00938175,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"fair-2-r1\",\"met\":true,\"answerQuote\":\"The FAIR principles are not limited to datasets; the supplied evidence says they also apply to algorithms, tools, and workflows.\",\"evidenceQuotes\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"it is our intent that the principles apply not only to ‘data’ in the conventional sense, but also to the algorithms, tools, and workflows that led to that data\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding is directly stated by the cited passage.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The finding is directly stated by the cited passage.\"},{\"findingIndex\":2,\"label\":\"supported\",\"reason\":\"The finding is directly supported by the cited passage, which mentions software and tool-builders providing reusable workflows.\"}],\"summary\":\"The answer is supported by the cited evidence. The cited passage explicitly says the FAIR principles apply not only to data in the conventional sense, but also to algorithms, tools, and workflows.\"}",
+  "incompleteDetails": null
+}

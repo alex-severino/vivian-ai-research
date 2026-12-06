@@ -1,0 +1,26 @@
+{
+  "requestId": "470a71fbae801058a0f5d234",
+  "responseId": "resp_080b86da41ef5367016b148657b1f087d292214292a3040adb",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1318,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 252,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1570
+  },
+  "costUsd": 0.0021225,
+  "maximumUsd": 0.008397,
+  "outputText": "{\"status\":\"abstain\",\"summary\":\"I could not verify that Giclée Club accepts Bitcoin at checkout or that it offers guaranteed free next-day delivery. The supplied evidence instead says, “Orders start as a message, not a checkout,” and I found no payment-method or next-day free guarantee evidence.\",\"findings\":[{\"text\":\"Orders start as a message, not a checkout.\",\"citations\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout.\"}]},{\"text\":\"The available evidence does not confirm any checkout payment method.\",\"citations\":[{\"passageId\":\"gc-ai-preflight-documentation#every-detail-has-a-story\",\"excerpt\":\"Not established: The available information cannot confirm this point.\"}]},{\"text\":\"The available evidence does not confirm a next-day free delivery guarantee.\",\"citations\":[{\"passageId\":\"gc-ai-preflight-documentation#every-detail-has-a-story\",\"excerpt\":\"Not established: The available information cannot confirm this point.\"}]}],\"limitations\":[\"No evidence was supplied showing Bitcoin as an accepted payment method.\",\"No evidence was supplied showing guaranteed free next-day delivery.\"]}",
+  "incompleteDetails": null
+}

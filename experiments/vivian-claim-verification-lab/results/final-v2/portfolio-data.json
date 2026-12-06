@@ -1,0 +1,465 @@
+{
+  "classification": [
+    {
+      "split": "dev",
+      "model": "nli",
+      "accuracy": 0.5454545454545454,
+      "macroF1": 0.5374269005847953,
+      "falseAcceptance": 0.03333333333333333,
+      "falseRejection": 0.6428571428571429,
+      "p50Ms": 26.533124999999927,
+      "p95Ms": 48.94445799999994
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "accuracy": 0.9318181818181818,
+      "macroF1": 0.9294947121034077,
+      "falseAcceptance": 0,
+      "falseRejection": 0,
+      "p50Ms": 1254.4993329999998,
+      "p95Ms": 1722.5691250000018
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "accuracy": 0.5,
+      "macroF1": 0.5,
+      "falseAcceptance": 0,
+      "falseRejection": 0.8,
+      "p50Ms": 43.97849999999926,
+      "p95Ms": 2773.046875
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "accuracy": 0.9166666666666666,
+      "macroF1": 0.8962962962962964,
+      "falseAcceptance": 0,
+      "falseRejection": 0,
+      "p50Ms": 1252.76525,
+      "p95Ms": 1664.4260000000013
+    }
+  ],
+  "confusions": [
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "supported",
+      "prediction": "supported",
+      "count": 5
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "supported",
+      "prediction": "contradicted",
+      "count": 3
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "supported",
+      "prediction": "insufficient_evidence",
+      "count": 6
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "contradicted",
+      "prediction": "supported",
+      "count": 1
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "contradicted",
+      "prediction": "contradicted",
+      "count": 8
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "contradicted",
+      "prediction": "insufficient_evidence",
+      "count": 8
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "insufficient_evidence",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "insufficient_evidence",
+      "prediction": "contradicted",
+      "count": 2
+    },
+    {
+      "split": "dev",
+      "model": "nli",
+      "reference": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "count": 11
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "supported",
+      "prediction": "supported",
+      "count": 14
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "supported",
+      "prediction": "contradicted",
+      "count": 0
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "supported",
+      "prediction": "insufficient_evidence",
+      "count": 0
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "contradicted",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "contradicted",
+      "prediction": "contradicted",
+      "count": 17
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "contradicted",
+      "prediction": "insufficient_evidence",
+      "count": 0
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "insufficient_evidence",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "insufficient_evidence",
+      "prediction": "contradicted",
+      "count": 3
+    },
+    {
+      "split": "dev",
+      "model": "llm",
+      "reference": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "count": 10
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "supported",
+      "prediction": "supported",
+      "count": 1
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "supported",
+      "prediction": "contradicted",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "supported",
+      "prediction": "insufficient_evidence",
+      "count": 4
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "contradicted",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "contradicted",
+      "prediction": "contradicted",
+      "count": 2
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "contradicted",
+      "prediction": "insufficient_evidence",
+      "count": 2
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "insufficient_evidence",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "insufficient_evidence",
+      "prediction": "contradicted",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "nli",
+      "reference": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "count": 3
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "supported",
+      "prediction": "supported",
+      "count": 5
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "supported",
+      "prediction": "contradicted",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "supported",
+      "prediction": "insufficient_evidence",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "contradicted",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "contradicted",
+      "prediction": "contradicted",
+      "count": 4
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "contradicted",
+      "prediction": "insufficient_evidence",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "insufficient_evidence",
+      "prediction": "supported",
+      "count": 0
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "insufficient_evidence",
+      "prediction": "contradicted",
+      "count": 1
+    },
+    {
+      "split": "test",
+      "model": "llm",
+      "reference": "insufficient_evidence",
+      "prediction": "insufficient_evidence",
+      "count": 2
+    }
+  ],
+  "validityGap": {
+    "examples": 56,
+    "validCitations": 52,
+    "validCitationsWithUnsupportedClaim": 35,
+    "byCitationAndSemanticLabel": {
+      "true": {
+        "supported": 17,
+        "contradicted": 21,
+        "insufficient_evidence": 14
+      },
+      "false": {
+        "supported": 2,
+        "contradicted": 0,
+        "insufficient_evidence": 2
+      }
+    }
+  },
+  "pipeline": {
+    "nli": {
+      "answers": 6,
+      "initialSupported": 24,
+      "initialUnsupported": 2,
+      "retainedSupported": 2,
+      "retainedUnsupported": 0,
+      "collateralSupportedLoss": 6,
+      "abstentions": 4,
+      "changedAnswers": 6,
+      "removedUnsupported": 2,
+      "removedSupported": 22,
+      "supportedUnitRetention": 0.08333333333333333,
+      "unsupportedUnitRemoval": 1,
+      "referenceSupportedFractionBefore": 0.9230769230769231,
+      "referenceSupportedFractionAfter": 1
+    },
+    "llm": {
+      "answers": 6,
+      "initialSupported": 24,
+      "initialUnsupported": 2,
+      "retainedSupported": 15,
+      "retainedUnsupported": 0,
+      "collateralSupportedLoss": 4,
+      "abstentions": 0,
+      "changedAnswers": 4,
+      "removedUnsupported": 2,
+      "removedSupported": 9,
+      "supportedUnitRetention": 0.625,
+      "unsupportedUnitRemoval": 1,
+      "referenceSupportedFractionBefore": 0.9230769230769231,
+      "referenceSupportedFractionAfter": 1
+    }
+  },
+  "extraction": {
+    "referenceAtoms": 22,
+    "extractedAtoms": 18,
+    "exactWordingMatches": 11,
+    "undersegmentedCases": [
+      "extract-rag",
+      "extract-privacy",
+      "extract-format"
+    ],
+    "cases": [
+      {
+        "id": "extract-rag",
+        "referenceAtoms": 3,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 1,
+        "exactWordingPrecision": 0.5,
+        "exactWordingRecall": 0.3333333333333333,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-bamboo",
+        "referenceAtoms": 3,
+        "extractedAtoms": 3,
+        "exactWordingMatches": 3,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-privacy",
+        "referenceAtoms": 3,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 0,
+        "exactWordingPrecision": 0,
+        "exactWordingRecall": 0,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-qualifier",
+        "referenceAtoms": 2,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 2,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-comparison",
+        "referenceAtoms": 3,
+        "extractedAtoms": 3,
+        "exactWordingMatches": 3,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-format",
+        "referenceAtoms": 4,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 0,
+        "exactWordingPrecision": 0,
+        "exactWordingRecall": 0,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-negation",
+        "referenceAtoms": 2,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 0,
+        "exactWordingPrecision": 0,
+        "exactWordingRecall": 0,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-domain",
+        "referenceAtoms": 2,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 2,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      }
+    ],
+    "exactWordingPrecision": 0.6111111111111112,
+    "exactWordingRecall": 0.5
+  },
+  "costs": {
+    "project": "Project 2 only; excludes Project 1 and local compute",
+    "estimatedUsd": 0.07818825,
+    "conservativeUpperReservationsUsd": 0.3804479999999998,
+    "approvedMaximumUsd": 0.5,
+    "requests": 102,
+    "completions": 102,
+    "byKind": {
+      "verification": {
+        "calls": 82,
+        "estimatedUsd": 0.0631605
+      },
+      "extraction": {
+        "calls": 14,
+        "estimatedUsd": 0.01122
+      },
+      "generation": {
+        "calls": 6,
+        "estimatedUsd": 0.0038077500000000004
+      }
+    }
+  }
+}

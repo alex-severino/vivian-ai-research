@@ -1,0 +1,9 @@
+{
+  "reason": "The raw worker id overwrote the stable example id in benchmark logging. Raw outputs are preserved. Canonical rows recover IDs by unique family + exact claim + evidence hash, without using predictions.",
+  "path": "local-nli.mjs",
+  "before": "eb15bb9dd47c900e4370f86ffe7b6b91a8fc231fa95040dc6b7ab123bfd4c18f",
+  "after": "c35995c18b7ad7f9fcc12dfb0ee6a8574a646acec1af30893fa7c0cadab8facc",
+  "changed": "Rename returned worker transport id to workerRequestId; no model, premise, hypothesis, probabilities, class decision or timing rule changed.",
+  "sourceArchive": "results/heldout-reviewed-v2/source/",
+  "newInferenceCalls": 0
+}

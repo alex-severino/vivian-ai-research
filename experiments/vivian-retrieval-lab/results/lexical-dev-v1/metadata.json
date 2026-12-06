@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-05T09:43:34.004Z",
+  "command": [
+    "--strategies",
+    "lexical",
+    "--allow-draft",
+    "--out",
+    "lexical-dev-v1"
+  ],
+  "node": "v24.15.0",
+  "machine": {
+    "hostname": "[redacted]",
+    "platform": "darwin",
+    "os": "25.5.0",
+    "cpu": "Apple M2 Max",
+    "logicalCpus": 12
+  },
+  "gitCommit": "1548fe565e9fa252942e82bf0b03e0e254b1ab5e",
+  "branch": "experiment/vivian-retrieval-lab",
+  "workingTree": "?? experiments/",
+  "snapshot": {
+    "version": 1,
+    "scope": "studio only; Academy and gallery excluded",
+    "sourceCommit": "1548fe565e9fa252942e82bf0b03e0e254b1ab5e",
+    "corpusVersion": "ea5c20260830",
+    "corpusSha256": "99f766fec99cdc3aa7cb7491e0853e1509436d61f39cd87cfdc2e4a7e7c13d81",
+    "indexSha256": "05aba8f70354df9a233edc8700fc72c61baf3cbe340c5f937150a1f8f7613818",
+    "passages": 93,
+    "model": "text-embedding-3-small",
+    "dimensions": 256,
+    "sourceFiles": [
+      "src/features/studio/studio-corpus.json",
+      "src/features/studio/studio-vectors.json"
+    ]
+  },
+  "datasetSha256": "dd55a4fc408873c14117a4d6bf06d738ef25af43df0d8ab0714cb6e9034c4dce",
+  "datasetStatus": "draft; human review required",
+  "split": "dev",
+  "questionIds": [
+    "keyword-01",
+    "keyword-02",
+    "keyword-03",
+    "keyword-04",
+    "keyword-05",
+    "keyword-06",
+    "keyword-07",
+    "keyword-08",
+    "paraphrase-01",
+    "paraphrase-02",
+    "paraphrase-03",
+    "paraphrase-04",
+    "paraphrase-05",
+    "paraphrase-06",
+    "paraphrase-07",
+    "paraphrase-08",
+    "identifiers-01",
+    "identifiers-02",
+    "identifiers-03",
+    "identifiers-04",
+    "identifiers-05",
+    "identifiers-06",
+    "identifiers-07",
+    "identifiers-08",
+    "ambiguous-01",
+    "ambiguous-02",
+    "ambiguous-03",
+    "ambiguous-04",
+    "ambiguous-05",
+    "ambiguous-06",
+    "ambiguous-07",
+    "ambiguous-08",
+    "multi_passage-01",
+    "multi_passage-02",
+    "multi_passage-03",
+    "multi_passage-04",
+    "multi_passage-05",
+    "multi_passage-06",
+    "multi_passage-07",
+    "multi_passage-08",
+    "unanswerable-01",
+    "unanswerable-02",
+    "unanswerable-03",
+    "unanswerable-04",
+    "unanswerable-05",
+    "unanswerable-06",
+    "unanswerable-07",
+    "unanswerable-08"
+  ],
+  "repeats": 2,
+  "strategies": [
+    "lexical"
+  ],
+  "config": {
+    "semanticCutoff": 0.3,
+    "semanticPool": 20,
+    "lexicalAdmission": 3,
+    "lexicalRankPool": 20,
+    "rrfK": 60,
+    "rerankPool": 23,
+    "finalK": 8,
+    "rewriteModel": "gpt-5.4-mini-2026-03-17",
+    "cohereModel": "rerank-v3.5"
+  },
+  "providers": {
+    "reranker": "local",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rewriteModel": "gpt-5.4-mini-2026-03-17",
+    "maxUsd": 0.25,
+    "prices": {
+      "embeddingPerMillion": 0.02,
+      "rewriteInputPerMillion": 0.75,
+      "rewriteOutputPerMillion": 4.5
+    },
+    "priceDate": "2026-12-05",
+    "paid": false
+  },
+  "sourceHashes": {
+    "strategies.mjs": "f5fb991367233b89e82e400ae0a9dc44963f2658ef909a6589c43d42f2b3dfa9",
+    "providers.mjs": "ef942909ffc33177ddb3f3f45c6f2230c3970bfd9791e84a8da021ee2f48933e",
+    "metrics.mjs": "5125739a3655376c567fa622b26b25d832bc277e37b5252c37c5a46bb07ac7ca",
+    "run.mjs": "3e21e305e0bbaaa225718400173b7c4dc000d2d37c3b7635b366768c740f31e7",
+    "reranker.py": "6591fdf2689fe1899389cadcfa6263cc0e308862a249734eff460fb652b1514d",
+    "../../src/features/studio/hybrid-search.ts": "a05a5b5ab6bfb5d83d693561a2bc4e5ca760f5195e2503c6999b42e97819a528",
+    "../../src/features/academy/embedding.server.ts": "fd46056e75792d296387a531f16632f12d5481cb3f27aad014f5e079d12a0973"
+  },
+  "conditions": {
+    "applicationCache": "none; query embeddings requested separately for each strategy/repeat",
+    "batching": "one query per request; reranking up to 23 documents in batches of 16 locally",
+    "concurrency": 1,
+    "warmup": "none; first local model load included in first rerank latency",
+    "network": "live OpenAI HTTPS; no retries; network and rate limits affect timings",
+    "ordering": "question/repeat order with strategies cyclically rotated",
+    "pricing": "estimated provider charges; excludes machine time and network; rewrite cached tokens conservatively priced as uncached"
+  },
+  "abstentionPolicy": {
+    "lexical": "top BM25 >= 1",
+    "semanticAndHybrid": "maximum returned cosine >= 0.3",
+    "rerank": "top cross-encoder logit >= 0",
+    "status": "predeclared experimental thresholds; uncalibrated; no tuning on test"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "45492a5988cc588fbfbdf909",
+  "responseId": "resp_0ceb55660c6b0678016b14864be27487d2a77f962d6cb2ea61",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 959,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 213,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1172
+  },
+  "costUsd": 0.00167775,
+  "maximumUsd": 0.0070575,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"ordering-1-r1\",\"met\":true,\"answerQuote\":\"An order with Giclée Club begins as a message or studio enquiry, not an immediate checkout.\",\"evidenceQuotes\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout.\"},{\"passageId\":\"gc-who-we-are#our-vision-1\",\"excerpt\":\"Orders begin with a studio enquiry.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding that orders start as a message, not a checkout, is explicitly stated in the cited evidence.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The finding that orders begin with a studio enquiry is explicitly stated in the cited evidence.\"}],\"summary\":\"The answer is supported by the retrieved evidence: Giclée Club orders begin with a message or studio enquiry, and there is no immediate checkout.\"}",
+  "incompleteDetails": null
+}

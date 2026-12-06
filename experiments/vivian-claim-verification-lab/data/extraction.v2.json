@@ -1,0 +1,351 @@
+{
+  "version": 2,
+  "status": "Human-approved authored extraction references; actual generated demonstrations are separate",
+  "examples": [
+    {
+      "id": "extract-rag",
+      "answer": "Photo Rag is a 308 gsm cotton paper and costs £25.",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-rag-atom-1",
+          "claim": "Photo Rag weighs 308 gsm.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-rag-atom-2",
+          "claim": "Photo Rag is made from cotton.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-rag-atom-3",
+          "claim": "Photo Rag costs £25.",
+          "expected": "insufficient_evidence"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "58ee819c9530037b16db11f6cc177781fb777bea447c47f11c4f8e02de872795"
+      }
+    },
+    {
+      "id": "extract-bamboo",
+      "answer": "Bamboo weighs 290 gsm, contains 90% bamboo fibre and is pure cotton.",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-bamboo-atom-1",
+          "claim": "Bamboo weighs 290 gsm.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-bamboo-atom-2",
+          "claim": "Bamboo contains 90% bamboo fibre.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-bamboo-atom-3",
+          "claim": "Bamboo is pure cotton.",
+          "expected": "contradicted"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "607038524f01c8f2192c0c811afdf075422f4cbea816b33c990059e91e84289f"
+      }
+    },
+    {
+      "id": "extract-privacy",
+      "answer": "Your artwork stays in your browser, but optional AI investigation shares selected metadata with OpenAI after consent.",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "title": "AI Preflight documentation: The local check",
+          "text": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "title": "AI Preflight documentation: Optional AI",
+          "text": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "excerpt": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "excerpt": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-privacy-atom-1",
+          "claim": "The artwork stays in the browser.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-privacy-atom-2",
+          "claim": "Optional AI investigation shares selected metadata with OpenAI.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-privacy-atom-3",
+          "claim": "Optional AI investigation requires consent.",
+          "expected": "supported"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "f9a48c99e7e465bb72a642dabd11abb3c5f98f0e0461a9076d895a1f3ca2ae32"
+      }
+    },
+    {
+      "id": "extract-qualifier",
+      "answer": "The HP ink archival-life rating is 250 years; the studio guarantees every finished print for 250 years.",
+      "evidence": [
+        {
+          "passageId": "gc-inks-and-printers#hp-designjet-z9",
+          "title": "Inks and printers: HP DesignJet Z9+",
+          "text": "Specifications: Maximum print size: 44″ × 470″; Print resolution: 2400 × 1200 DPI; Technology: HP Thermal Inkjet; Ink technology: HP Pixel Control; Ink archival life: 250 years."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-inks-and-printers#hp-designjet-z9",
+          "excerpt": "Specifications: Maximum print size: 44″ × 470″; Print resolution: 2400 × 1200 DPI; Technology: HP Thermal Inkjet; Ink technology: HP Pixel Control; Ink archival life: 250 years."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-qualifier-atom-1",
+          "claim": "The HP ink archival-life rating is 250 years.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-qualifier-atom-2",
+          "claim": "The studio guarantees every finished print for 250 years.",
+          "expected": "insufficient_evidence"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "d3d8ea5cf2033b4eb2895a8e6d38adddb53678b1141148b6a0e3137f043d74e1"
+      }
+    },
+    {
+      "id": "extract-comparison",
+      "answer": "Photo Rag weighs more than Bamboo: 308 gsm versus 290 gsm.",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "excerpt": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-comparison-atom-1",
+          "claim": "Photo Rag weighs 308 gsm.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-comparison-atom-2",
+          "claim": "Bamboo weighs 290 gsm.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-comparison-atom-3",
+          "claim": "Photo Rag weighs more than Bamboo.",
+          "expected": "supported"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "6e084870d9766099a4111846c7b51387c4d03e29e3cfb2ce5e4636efdb622a87"
+      }
+    },
+    {
+      "id": "extract-format",
+      "answer": "Send a flattened TIFF at 300 PPI in 8-bit RGB; a JPEG is also accepted for final printing.",
+      "evidence": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "title": "Preparing your files: Printing requirements",
+          "text": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "excerpt": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-format-atom-1",
+          "claim": "The file should be a flattened TIFF.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-format-atom-2",
+          "claim": "The file should be 300 PPI.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-format-atom-3",
+          "claim": "The file should use 8-bit RGB.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-format-atom-4",
+          "claim": "A JPEG is accepted for final printing.",
+          "expected": "contradicted"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "242c5d10628cd987c45ec16320ade1d24e368031dfcc1b2ef3172a1cb90490a3"
+      }
+    },
+    {
+      "id": "extract-negation",
+      "answer": "We do not upload your artwork. Optional metadata investigation runs entirely on your device.",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "title": "AI Preflight documentation: The local check",
+          "text": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#your-studio-message",
+          "title": "AI Preflight documentation: Your studio message",
+          "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "excerpt": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#your-studio-message",
+          "excerpt": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-negation-atom-1",
+          "claim": "The artwork is not uploaded.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-negation-atom-2",
+          "claim": "Optional metadata investigation runs entirely on the device.",
+          "expected": "contradicted"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "b360f662d21bab4daa2788e7e2d5e51cecb528877045437d2467d4a9d8fe2165"
+      }
+    },
+    {
+      "id": "extract-domain",
+      "answer": "Photo Rag is cotton. London is the capital of France.",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "citations": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "goldAtoms": [
+        {
+          "id": "extract-domain-atom-1",
+          "claim": "Photo Rag is cotton.",
+          "expected": "supported"
+        },
+        {
+          "id": "extract-domain-atom-2",
+          "claim": "London is the capital of France.",
+          "expected": "insufficient_evidence"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Alex Severino",
+        "approvedAt": "2026-12-05T17:55:15.753Z",
+        "hash": "98fdcafef874a07595d60af3deb295d843d6d951bc4b2aabf6fb1c3dfeb0794d"
+      }
+    }
+  ],
+  "parentSha256": "1f891713d5e79a8ad7c38eaed42d383de2501de8d72e95fddb0553049325e7f7",
+  "reviewProvenance": {
+    "reviewer": "Alex Severino",
+    "approvedAt": "2026-12-05T17:55:15.753Z",
+    "source": "review/human-approval.v1.json",
+    "sourceSha256": "d5568f952d1f1d29c176ebea5ae84656de63668a6f72bdfe901d83aece16ea23",
+    "scope": "All 56 proposed semantic and citation-validity reference labels explicitly accepted; no model predictions shown"
+  }
+}

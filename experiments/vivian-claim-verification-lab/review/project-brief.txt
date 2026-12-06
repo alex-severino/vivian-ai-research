@@ -1,0 +1,275 @@
+# Project 2 — Vivian Claim Verification Lab
+
+## Objective
+
+Build a reproducible AI evaluation experiment that determines whether individual generated claims are supported by their cited evidence.
+
+This is an isolated extension of the completed Vivian Retrieval Lab, not a production deployment.
+
+## Existing foundation
+
+Repository: `alex-severino/gicleeclub-app`
+
+Completed retrieval experiment:
+- Branch: `experiment/vivian-retrieval-lab`
+- Commit: `64e41d29151aff1e9fecb5621a3ae1395ca9e4d0`
+- Directory: `experiments/vivian-retrieval-lab/`
+
+Read the completed FINAL_REPORT.md, HUMAN_REVIEW.md, INTERVIEW_CASE_STUDY.md and relevant implementation files.
+
+Reuse the frozen 93-passage studio corpus, existing experimental infrastructure and reviewed retrieval dataset where appropriate.
+
+## Constraints
+
+- Create a separate experimental branch based on the completed retrieval experiment.
+- Use `experiments/vivian-claim-verification-lab/`.
+- Keep production Vivian unchanged.
+- Disable automatic deployment for this experiment branch.
+- Preserve the completed retrieval experiment.
+- Do not merge into main or deploy.
+- Do not fabricate results or imply production integration.
+- Prioritise learning, evaluation quality and reproducibility over UI development.
+- Time-box this experiment to approximately 3–4 hours.
+
+## Phase 1 — Audit existing citation architecture
+
+Inspect Vivian's current answer generation, citation references and citation validation.
+
+Establish the distinctions between:
+
+1. Retrieval relevance.
+2. Citation validity.
+3. Claim-level evidence support.
+4. Citation completeness.
+5. Overall answer correctness.
+
+Document what Vivian already validates and what remains unverified.
+
+Produce an architecture document with source-code references.
+
+## Phase 2 — Implement verification strategies
+
+Implement and compare three approaches.
+
+### Strategy A — Deterministic citation validation
+
+Check whether:
+
+- A citation exists.
+- The cited passage identifier exists.
+- The cited evidence matches the referenced passage.
+- Required citation fields are present.
+
+Do not present citation validity as proof of semantic support.
+
+### Strategy B — Local Natural Language Inference
+
+Use a genuine pretrained NLI model in an isolated Python environment.
+
+Select an appropriate model and pin its revision.
+
+The model receives an evidence passage as its premise and an atomic factual claim as its hypothesis.
+
+Map the model outputs to:
+
+- Entailment — supported.
+- Contradiction — contradicted.
+- Neutral — insufficient evidence.
+
+Record raw scores, classification decisions, model revision, execution time and relevant configuration.
+
+Do not assume the existing retrieval cross-encoder is an NLI model.
+
+### Strategy C — LLM-based verification
+
+Use a pinned LLM with structured outputs to assess the same claim-evidence examples.
+
+Require:
+
+- Supported, contradicted or insufficient evidence classification.
+- Short justification.
+- Relevant supporting or contradicting evidence.
+- Explicit distinction between missing evidence and contradiction.
+
+The judge must evaluate the supplied evidence rather than answer from its pretrained knowledge.
+
+Treat the LLM judge as a fallible evaluator, not ground truth.
+
+Compare its decisions against the reference annotations.
+
+## Phase 3 — Build the evaluation dataset
+
+Create approximately 50–60 labelled claim-evidence examples.
+
+Include:
+
+- Correct factual claims.
+- Incorrect numerical values.
+- Invented prices.
+- Incorrect product identifiers.
+- Negation errors.
+- Topically relevant but insufficient evidence.
+- Missing or invalid citations.
+- Unsupported generalisations.
+- Compound statements with mixed supported and unsupported facts.
+- Claims requiring multiple pieces of evidence.
+
+Include difficult examples involving quantities, units, qualifiers and subtle changes in meaning.
+
+For every example record:
+
+- Stable example ID.
+- Claim.
+- Source passage IDs.
+- Original evidence.
+- Citation validity.
+- Expected semantic classification.
+- Explanation.
+- Error category.
+- Development or held-out assignment.
+
+Use a development/held-out split, approximately 80/20.
+
+Where possible, group related claims by source fact or question family to reduce leakage between development and held-out examples.
+
+Keep AI-generated labels provisional until reviewed.
+
+Generate an efficient human review packet with compact evidence and proposed decisions to avoid repeating the lengthy annotation process from Project 1.
+
+## Phase 4 — Atomic claim decomposition
+
+Implement a way to represent complex generated answers as individually verifiable factual claims.
+
+For example:
+
+“Photo Rag is a 308 gsm cotton paper and costs £25.”
+
+Separate into:
+
+- Photo Rag weighs 308 gsm.
+- Photo Rag is made from cotton.
+- Photo Rag costs £25.
+
+Preserve links between each atomic claim, its original answer and its cited passages.
+
+Evaluate claim extraction separately from claim verification.
+
+Avoid assuming that sentence boundaries always correspond to individual claims.
+
+## Phase 5 — Benchmark the verification approaches
+
+Evaluate the semantic verifiers using:
+
+- Three-class classification accuracy.
+- Per-class precision and recall.
+- F1 score.
+- Confusion matrix.
+- Unsupported-claim detection.
+- Contradiction detection.
+- False acceptance of unsupported claims.
+- False rejection of supported claims.
+- p50 and p95 latency.
+- Estimated inference cost.
+
+Evaluate deterministic citation validation separately using citation validity labels.
+
+Include a comparison demonstrating how valid citations can coexist with unsupported claims.
+
+Use identical semantic test examples for both semantic verifiers.
+
+Record all predictions and evidence so incorrect classifications can be inspected.
+
+Add manually calculable metric tests.
+
+## Phase 6 — Demonstrate product behaviour
+
+Build a small experimental answer-verification pipeline.
+
+Flow:
+
+1. Receive a generated answer and its evidence.
+2. Identify atomic factual claims.
+3. Validate citations.
+4. Verify the semantic support of each claim.
+5. Accept, flag, remove or regenerate unsupported claims.
+6. Stop after a bounded number of attempts.
+7. Return the supported answer or an evidence-based abstention.
+
+Compare unverified and verified outputs on a small set of actual generated answers.
+
+Measure both improvements and regressions.
+
+Do not allow the verification step to invent replacement facts.
+
+Distinguish an out-of-domain claim from a fact contradicted by the evidence.
+
+Do not describe an orchestration loop as a trained agent.
+
+## Phase 7 — Human review and held-out evaluation
+
+Create compact review materials that show actual evidence and expected labels.
+
+Request explicit human validation of the selected examples.
+
+If uncertainties remain, record them clearly rather than falsely approving the dataset.
+
+Use development data to adjust prompts or thresholds.
+
+Freeze configuration before held-out execution.
+
+Do not optimise against held-out outcomes.
+
+Request explicit approval before sending public studio benchmark content to an external inference provider or incurring API charges.
+
+Use a small estimated budget and record actual usage.
+
+## Phase 8 — Deliverables
+
+Produce:
+
+- README.md — setup and execution.
+- ARCHITECTURE.md — design and implementation details.
+- LEARNINGS.md — plain-English technical explanations.
+- HUMAN_REVIEW.md — annotation and review provenance.
+- Versioned benchmark dataset.
+- Automated tests.
+- Machine-readable JSON and CSV results.
+- FINAL_REPORT.md — actual comparative results.
+- Failure analysis with concrete examples.
+- INTERVIEW_CASE_STUDY.md — concise product leadership narrative.
+- PORTFOLIO_EVIDENCE.md — verified numerical claims, architecture and visualisation-ready data for the Digitangels case study.
+
+Explain these concepts in LEARNINGS.md:
+
+- Natural Language Inference.
+- Premise and hypothesis.
+- Entailment.
+- Contradiction.
+- Neutral or insufficient evidence.
+- Grounding.
+- Faithfulness.
+- Atomic claims.
+- Citation validity and completeness.
+- LLM-as-a-judge.
+- Confusion matrices.
+- F1 score.
+- False acceptance and false rejection.
+- Verification latency and inference cost.
+
+Explain all concepts using actual Vivian examples.
+
+## Acceptance criteria
+
+- Real local NLI inference works.
+- Real LLM-based verification works following authorisation.
+- Deterministic citation validation is independently evaluated.
+- The distinction between citation validity and semantic support is demonstrated.
+- Results are reproducible.
+- Metrics are independently testable.
+- Failures and limitations are documented.
+- No production behaviour is altered.
+- Credentials, model weights and local environments are excluded from Git.
+
+Commit and push the completed experimental branch.
+
+Begin with the audit and proceed with implementation. Ask only for decisions that genuinely require human judgment or authorisation.

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-05T17:48:12.350Z",
+  "timeBoxHours": 4,
+  "parentCommit": "64e41d29151aff1e9fecb5621a3ae1395ca9e4d0",
+  "corpusSha256": "99f766fec99cdc3aa7cb7491e0853e1509436d61f39cd87cfdc2e4a7e7c13d81",
+  "corpusFileSha256": "04f63c41b2d5c9fab27997236635b063856c7f2a3d3c80a567634e6cae35108d",
+  "parentCorpusFileSha256": "04f63c41b2d5c9fab27997236635b063856c7f2a3d3c80a567634e6cae35108d",
+  "benchmarkSha256": "52f322ced1ca8fb4ed29390f34bbb43434d1d30a0e9cdfed3e5b8780381384ef",
+  "examples": 56,
+  "dev": 44,
+  "test": 12,
+  "extractionCases": 8
+}

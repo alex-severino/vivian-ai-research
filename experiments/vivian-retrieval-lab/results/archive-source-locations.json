@@ -1,0 +1,7 @@
+{
+  "reason": "Text suffix keeps archival TypeScript out of the app compiler; contents and original checksums are unchanged.",
+  "locations": {
+    "results/full-dev-baseline-v1/source/09-hybrid-search.ts": "results/full-dev-baseline-v1/source/09-hybrid-search.ts.txt",
+    "results/full-dev-baseline-v1/source/10-embedding.server.ts": "results/full-dev-baseline-v1/source/10-embedding.server.ts.txt"
+  }
+}

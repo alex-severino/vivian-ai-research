@@ -1,0 +1,4109 @@
+{
+  "mode": "Actual model executions, not scripted fixtures; examples include successes and failures",
+  "traces": [
+    {
+      "run": "dev-reviewed-v2",
+      "questionId": "rag-1",
+      "strategy": "rag",
+      "result": {
+        "state": {
+          "question": "What is the weight and composition of Photo Rag?",
+          "strategy": "rag",
+          "consumer": "studio",
+          "plan": [],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "What is the weight and composition of Photo Rag?"
+              },
+              "status": "completed",
+              "latencyMs": 2.720957999999996,
+              "evidenceIds": [
+                "gc-fine-art-papers#photo-rag",
+                "gc-fine-art-papers#our-fineart-papers",
+                "gc-inks-and-printers#transitions-and-gradients",
+                "gc-inks-and-printers#colour-representation"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "id": "gc-fine-art-papers#photo-rag",
+              "passageId": "gc-fine-art-papers#photo-rag",
+              "documentId": "gc-fine-art-papers",
+              "collection": "studio",
+              "category": "GC-04",
+              "title": "Hahnemühle papers: Photo Rag",
+              "aliases": [
+                "Matt FineArt smooth"
+              ],
+              "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+              "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "56ce39852b62",
+              "retrievalScore": 8.867436687161476
+            },
+            {
+              "id": "gc-fine-art-papers#our-fineart-papers",
+              "passageId": "gc-fine-art-papers#our-fineart-papers",
+              "documentId": "gc-fine-art-papers",
+              "collection": "studio",
+              "category": "GC-04",
+              "title": "Hahnemühle papers: Our FineArt papers",
+              "aliases": [],
+              "text": "We have carefully hand-picked four papers with different characteristics to offer a choice of texture, colour, coating and composition. All our papers are acid- and lignin-free which prevents them from breaking down or yellowing over time.",
+              "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "683b76932998",
+              "retrievalScore": 4.687353255017855
+            },
+            {
+              "id": "gc-inks-and-printers#transitions-and-gradients",
+              "passageId": "gc-inks-and-printers#transitions-and-gradients",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+              "aliases": [
+                "Smooth fluid",
+                "Large format printing"
+              ],
+              "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "474808d7c797",
+              "retrievalScore": 3.2875657522852935
+            },
+            {
+              "id": "gc-inks-and-printers#colour-representation",
+              "passageId": "gc-inks-and-printers#colour-representation",
+              "documentId": "gc-inks-and-printers",
+              "collection": "studio",
+              "category": "GC-05",
+              "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+              "aliases": [
+                "Advanced",
+                "Large format printing"
+              ],
+              "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+              "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "c8d208a295b5",
+              "retrievalScore": 2.8957634976523705
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+              "citations": [
+                {
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+                }
+              ]
+            }
+          ],
+          "iterations": 1,
+          "modelRequests": 1,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 1166,
+          "tokensReserved": 6525,
+          "reservedUsd": 0.00733125,
+          "estimatedUsd": 0.001272,
+          "terminationReason": "answered",
+          "answer": {
+            "status": "answer",
+            "summary": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+            "findings": [
+              {
+                "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+                "citations": [
+                  {
+                    "passageId": "gc-fine-art-papers#photo-rag",
+                    "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+                  }
+                ]
+              }
+            ],
+            "limitations": []
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 2,
+            "modelRequests": 4,
+            "elapsedMs": 27259.945625,
+            "tokens": 93475,
+            "reservedUsd": 0.07266875
+          },
+          "latencyMs": 2740.058708
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.02575000000000216,
+            "question": "What is the weight and composition of Photo Rag?",
+            "strategy": "rag",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "calculate"
+            ],
+            "collections": [
+              "studio"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "tool_request",
+            "elapsedMs": 0.32020800000000094,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "What is the weight and composition of Photo Rag?"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 3,
+            "type": "tool_result",
+            "elapsedMs": 3.086500000000001,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "What is the weight and composition of Photo Rag?"
+            },
+            "status": "completed",
+            "latencyMs": 2.720957999999996,
+            "evidenceIds": [
+              "gc-fine-art-papers#photo-rag",
+              "gc-fine-art-papers#our-fineart-papers",
+              "gc-inks-and-printers#transitions-and-gradients",
+              "gc-inks-and-printers#colour-representation"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "id": "gc-fine-art-papers#photo-rag",
+                  "passageId": "gc-fine-art-papers#photo-rag",
+                  "documentId": "gc-fine-art-papers",
+                  "collection": "studio",
+                  "category": "GC-04",
+                  "title": "Hahnemühle papers: Photo Rag",
+                  "aliases": [
+                    "Matt FineArt smooth"
+                  ],
+                  "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+                  "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "56ce39852b62",
+                  "retrievalScore": 8.867436687161476
+                },
+                {
+                  "id": "gc-fine-art-papers#our-fineart-papers",
+                  "passageId": "gc-fine-art-papers#our-fineart-papers",
+                  "documentId": "gc-fine-art-papers",
+                  "collection": "studio",
+                  "category": "GC-04",
+                  "title": "Hahnemühle papers: Our FineArt papers",
+                  "aliases": [],
+                  "text": "We have carefully hand-picked four papers with different characteristics to offer a choice of texture, colour, coating and composition. All our papers are acid- and lignin-free which prevents them from breaking down or yellowing over time.",
+                  "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "683b76932998",
+                  "retrievalScore": 4.687353255017855
+                },
+                {
+                  "id": "gc-inks-and-printers#transitions-and-gradients",
+                  "passageId": "gc-inks-and-printers#transitions-and-gradients",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+                  "aliases": [
+                    "Smooth fluid",
+                    "Large format printing"
+                  ],
+                  "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "474808d7c797",
+                  "retrievalScore": 3.2875657522852935
+                },
+                {
+                  "id": "gc-inks-and-printers#colour-representation",
+                  "passageId": "gc-inks-and-printers#colour-representation",
+                  "documentId": "gc-inks-and-printers",
+                  "collection": "studio",
+                  "category": "GC-05",
+                  "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+                  "aliases": [
+                    "Advanced",
+                    "Large format printing"
+                  ],
+                  "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+                  "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "c8d208a295b5",
+                  "retrievalScore": 2.8957634976523705
+                }
+              ],
+              "totalMatches": 5
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_start",
+            "elapsedMs": 3.401291999999998,
+            "kind": "answer",
+            "request": 1,
+            "inputSha256": "69d583771c5c0f8db7d4cb799e98df88b3bee3735eaead6b6faa036255552a8e",
+            "maximumUsd": 0.00733125
+          },
+          {
+            "sequence": 5,
+            "type": "model_complete",
+            "elapsedMs": 2739.827875,
+            "kind": "answer",
+            "latencyMs": 2736.438292,
+            "requestId": "e1159eacee1e719c9657d346",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1060,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 106,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1166
+            },
+            "costUsd": 0.001272,
+            "output": {
+              "status": "answer",
+              "summary": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+              "findings": [
+                {
+                  "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+                  "citations": [
+                    {
+                      "passageId": "gc-fine-art-papers#photo-rag",
+                      "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+                    }
+                  ]
+                }
+              ],
+              "limitations": []
+            }
+          },
+          {
+            "sequence": 6,
+            "type": "citation_validation",
+            "elapsedMs": 2740.001375,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 7,
+            "type": "termination",
+            "elapsedMs": 2740.065583,
+            "reason": "answered",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 2,
+              "modelRequests": 4,
+              "elapsedMs": 27259.945625,
+              "tokens": 93475,
+              "reservedUsd": 0.07266875
+            },
+            "answer": {
+              "status": "answer",
+              "summary": "Photo Rag weighs 308 gsm and is made of 100% cotton.",
+              "findings": [
+                {
+                  "text": "Photo Rag specifications list a weight of 308 gsm and a composition of 100% cotton.",
+                  "citations": [
+                    {
+                      "passageId": "gc-fine-art-papers#photo-rag",
+                      "excerpt": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure."
+                    }
+                  ]
+                }
+              ],
+              "limitations": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "run": "diagnostic-dev-v3",
+      "questionId": "project-followup-1",
+      "strategy": "agent",
+      "result": {
+        "state": {
+          "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+          "strategy": "agent",
+          "consumer": "research",
+          "plan": [
+            "Identify hidden-state risk in the notebook paper.",
+            "Extract dependency-management guidance."
+          ],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_project",
+              "arguments": {
+                "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper notebook hidden-state risk dependency practice cedar reading pointer."
+              },
+              "status": "completed",
+              "latencyMs": 13.322791999999026,
+              "evidenceIds": [
+                "project-cedar#brief",
+                "project-maple#brief",
+                "project-cedar#policy-a",
+                "project-cedar#policy-b"
+              ]
+            },
+            {
+              "step": 2,
+              "tool": "search_all",
+              "arguments": {
+                "query": "\"notebook\" hidden-state risk dependency practice paper notebook hidden-state risk dependency practice."
+              },
+              "status": "completed",
+              "latencyMs": 13.245999999999185,
+              "evidenceIds": [
+                "project-cedar#brief",
+                "PMC6657818#p003",
+                "PMC6657818#p014",
+                "PMC6657818#p001"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "passageId": "project-cedar#brief",
+              "documentId": "project-cedar",
+              "collection": "project",
+              "title": "Synthetic Project Cedar research brief",
+              "aliases": [
+                "Cedar",
+                "notebook reproducibility",
+                "follow-up"
+              ],
+              "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+              "retrievalScore": 16.730499340823556
+            },
+            {
+              "passageId": "project-maple#brief",
+              "documentId": "project-maple",
+              "collection": "project",
+              "title": "Synthetic Project Maple evidence memo",
+              "aliases": [
+                "Maple",
+                "reproducible workflow",
+                "reading pointer"
+              ],
+              "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+              "retrievalScore": 2.0510254555693606
+            },
+            {
+              "passageId": "project-cedar#policy-a",
+              "documentId": "project-cedar-policy-a",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy A",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+              "retrievalScore": 0.6850881175205282
+            },
+            {
+              "passageId": "project-cedar#policy-b",
+              "documentId": "project-cedar-policy-b",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy B",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+              "retrievalScore": 0.647745636386544
+            },
+            {
+              "passageId": "PMC6657818#p003",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Introduction"
+              ],
+              "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Introduction",
+              "sourceLocation": "body/sec[1]/p[3]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 12.466976354007869
+            },
+            {
+              "passageId": "PMC6657818#p014",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 5: Record dependencies",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Rule 5: Record dependencies"
+              ],
+              "text": "Rerunning your analysis in the future will require accessing not only your code but also any module or library that your code relied on. As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda. These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies. These files can be used by tools such as Binder or Docker to generate a “container” that other researchers can use to reproduce your analysis using the same versions of every module and library as you did. Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Rule 5: Record dependencies",
+              "sourceLocation": "body/sec[6]/p[1]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "fb3c9de9f554296fcbc26c327942cea71575ed3c4c62b2063fc0d43bbda5e472",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 9.212381773206436
+            },
+            {
+              "passageId": "PMC6657818#p001",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Introduction"
+              ],
+              "text": "As studies grow in scale and complexity, it has become increasingly difficult to provide clear descriptions and open access to the methods and data needed to understand and reproduce computational research. Numerous papers [1–3], including several in the Ten Simple Rules collection [4,5], have highlighted the need for robust and reproducible analyses in computational research, described the difficulty of achieving these standards, and enumerated best practices. We aim to augment this existing wellspring of advice by addressing the unique challenges and opportunities that arise when using computational notebooks, especially Jupyter Notebooks, for research [6].",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Introduction",
+              "sourceLocation": "body/sec[1]/p[1]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "ebd981e1da86c8c5ef3fe9c95c5dfb741d4ecc41ea2143be4f91b18aa8fd3918",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 5.966403611979026
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "Interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]."
+                }
+              ]
+            },
+            {
+              "text": "The paper says analyses in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]."
+                }
+              ]
+            },
+            {
+              "text": "The recommended dependency practice is to manage dependencies using a package or environment manager like pip or Conda.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p014",
+                  "excerpt": "As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda."
+                }
+              ]
+            },
+            {
+              "text": "The paper says these tools can generate dependency files such as Conda’s environment.yml or pip’s requirements.txt.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p014",
+                  "excerpt": "These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies."
+                }
+              ]
+            },
+            {
+              "text": "The paper says to conduct work in an environment created only from these dependencies to avoid undocumented dependencies.",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p014",
+                  "excerpt": "Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies."
+                }
+              ]
+            }
+          ],
+          "iterations": 2,
+          "modelRequests": 3,
+          "toolCalls": 2,
+          "retries": 0,
+          "tokens": 4965,
+          "tokensReserved": 26251,
+          "reservedUsd": 0.02700075,
+          "estimatedUsd": 0.006285,
+          "terminationReason": "answered",
+          "answer": {
+            "status": "answer",
+            "summary": "The notebook paper says interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers, and it recommends managing dependencies with a package or environment manager like pip or Conda, creating dependency files such as environment.yml or requirements.txt, and working only in an environment created from those dependencies.",
+            "findings": [
+              {
+                "text": "Interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers.",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p003",
+                    "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]."
+                  }
+                ]
+              },
+              {
+                "text": "The paper says analyses in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p003",
+                    "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]."
+                  }
+                ]
+              },
+              {
+                "text": "The recommended dependency practice is to manage dependencies using a package or environment manager like pip or Conda.",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p014",
+                    "excerpt": "As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda."
+                  }
+                ]
+              },
+              {
+                "text": "The paper says these tools can generate dependency files such as Conda’s environment.yml or pip’s requirements.txt.",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p014",
+                    "excerpt": "These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies."
+                  }
+                ]
+              },
+              {
+                "text": "The paper says to conduct work in an environment created only from these dependencies to avoid undocumented dependencies.",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p014",
+                    "excerpt": "Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies."
+                  }
+                ]
+              }
+            ],
+            "limitations": []
+          },
+          "remaining": {
+            "toolCalls": 4,
+            "iterations": 1,
+            "modelRequests": 2,
+            "elapsedMs": 25215.725542,
+            "tokens": 73749,
+            "reservedUsd": 0.05299925
+          },
+          "latencyMs": 4784.276458
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.005332999997335719,
+            "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+            "strategy": "agent",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.12108299999817973,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "a3132317fac999b4cd3442a277ce0dd9eabedd82e11a6d76ada7d3ad47bb5529",
+            "maximumUsd": 0.0063465
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 1410.0298330000005,
+            "kind": "plan",
+            "latencyMs": 1409.943374999999,
+            "requestId": "e433215ce3b662595b89c281",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 760,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 160,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 920
+            },
+            "costUsd": 0.00129,
+            "output": {
+              "action": "research",
+              "summary": "Need Project Cedar pointer and the cited paper’s notebook risk/dependency details.",
+              "subgoals": [
+                "Find Cedar reading pointer.",
+                "Locate the linked paper.",
+                "Extract notebook risk and dependency practice."
+              ],
+              "gaps": [
+                "Pointer not identified.",
+                "Paper not yet found.",
+                "Supporting passage missing."
+              ],
+              "calls": [
+                {
+                  "tool": "search_project",
+                  "arguments": {
+                    "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper notebook hidden-state risk dependency practice cedar reading pointer.",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                },
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": "\"notebook\" hidden-state risk dependency practice paper notebook hidden-state risk dependency practice.",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 1410.0655420000003,
+            "action": "research",
+            "summary": "Need Project Cedar pointer and the cited paper’s notebook risk/dependency details.",
+            "subgoals": [
+              "Find Cedar reading pointer.",
+              "Locate the linked paper.",
+              "Extract notebook risk and dependency practice."
+            ],
+            "gaps": [
+              "Pointer not identified.",
+              "Paper not yet found.",
+              "Supporting passage missing."
+            ]
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 1410.2198329999992,
+            "step": 1,
+            "tool": "search_project",
+            "arguments": {
+              "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper notebook hidden-state risk dependency practice cedar reading pointer."
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_request",
+            "elapsedMs": 1410.2321249999986,
+            "step": 2,
+            "tool": "search_all",
+            "arguments": {
+              "query": "\"notebook\" hidden-state risk dependency practice paper notebook hidden-state risk dependency practice."
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 7,
+            "type": "tool_result",
+            "elapsedMs": 1423.5726670000004,
+            "step": 1,
+            "tool": "search_project",
+            "arguments": {
+              "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper notebook hidden-state risk dependency practice cedar reading pointer."
+            },
+            "status": "completed",
+            "latencyMs": 13.322791999999026,
+            "evidenceIds": [
+              "project-cedar#brief",
+              "project-maple#brief",
+              "project-cedar#policy-a",
+              "project-cedar#policy-b"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 7.35903528669338
+                },
+                {
+                  "passageId": "project-maple#brief",
+                  "documentId": "project-maple",
+                  "collection": "project",
+                  "title": "Synthetic Project Maple evidence memo",
+                  "aliases": [
+                    "Maple",
+                    "reproducible workflow",
+                    "reading pointer"
+                  ],
+                  "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+                  "retrievalScore": 2.0510254555693606
+                },
+                {
+                  "passageId": "project-cedar#policy-a",
+                  "documentId": "project-cedar-policy-a",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy A",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+                  "retrievalScore": 0.6850881175205282
+                },
+                {
+                  "passageId": "project-cedar#policy-b",
+                  "documentId": "project-cedar-policy-b",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy B",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+                  "retrievalScore": 0.647745636386544
+                }
+              ],
+              "totalMatches": 4
+            }
+          },
+          {
+            "sequence": 8,
+            "type": "tool_result",
+            "elapsedMs": 1423.5812079999996,
+            "step": 2,
+            "tool": "search_all",
+            "arguments": {
+              "query": "\"notebook\" hidden-state risk dependency practice paper notebook hidden-state risk dependency practice."
+            },
+            "status": "completed",
+            "latencyMs": 13.245999999999185,
+            "evidenceIds": [
+              "project-cedar#brief",
+              "PMC6657818#p003",
+              "PMC6657818#p014",
+              "PMC6657818#p001"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 16.730499340823556
+                },
+                {
+                  "passageId": "PMC6657818#p003",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Introduction"
+                  ],
+                  "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Introduction",
+                  "sourceLocation": "body/sec[1]/p[3]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 12.466976354007869
+                },
+                {
+                  "passageId": "PMC6657818#p014",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Rule 5: Record dependencies",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Rule 5: Record dependencies"
+                  ],
+                  "text": "Rerunning your analysis in the future will require accessing not only your code but also any module or library that your code relied on. As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda. These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies. These files can be used by tools such as Binder or Docker to generate a “container” that other researchers can use to reproduce your analysis using the same versions of every module and library as you did. Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Rule 5: Record dependencies",
+                  "sourceLocation": "body/sec[6]/p[1]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "fb3c9de9f554296fcbc26c327942cea71575ed3c4c62b2063fc0d43bbda5e472",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 9.212381773206436
+                },
+                {
+                  "passageId": "PMC6657818#p001",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Introduction"
+                  ],
+                  "text": "As studies grow in scale and complexity, it has become increasingly difficult to provide clear descriptions and open access to the methods and data needed to understand and reproduce computational research. Numerous papers [1–3], including several in the Ten Simple Rules collection [4,5], have highlighted the need for robust and reproducible analyses in computational research, described the difficulty of achieving these standards, and enumerated best practices. We aim to augment this existing wellspring of advice by addressing the unique challenges and opportunities that arise when using computational notebooks, especially Jupyter Notebooks, for research [6].",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Introduction",
+                  "sourceLocation": "body/sec[1]/p[1]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "ebd981e1da86c8c5ef3fe9c95c5dfb741d4ecc41ea2143be4f91b18aa8fd3918",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 5.966403611979026
+                }
+              ],
+              "totalMatches": 102
+            }
+          },
+          {
+            "sequence": 9,
+            "type": "model_start",
+            "elapsedMs": 1423.8939169999976,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "2cb045d16e36661b1df8f8ac3fb846e17326526387eb76a84610edaa35c5477c",
+            "maximumUsd": 0.01042725
+          },
+          {
+            "sequence": 10,
+            "type": "model_complete",
+            "elapsedMs": 2342.592249999998,
+            "kind": "plan",
+            "latencyMs": 918.7815420000006,
+            "requestId": "f26c6262176b1efcdbb4ccc5",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1803,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 64,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1867
+            },
+            "costUsd": 0.00164025,
+            "output": {
+              "action": "answer",
+              "summary": "The paper warns notebooks can accumulate hidden state, and it recommends freezing and managing dependencies with explicit environment files/managers.",
+              "subgoals": [
+                "Identify hidden-state risk in the notebook paper.",
+                "Extract dependency-management guidance."
+              ],
+              "gaps": [],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 11,
+            "type": "model_decision",
+            "elapsedMs": 2342.6214999999975,
+            "action": "answer",
+            "summary": "The paper warns notebooks can accumulate hidden state, and it recommends freezing and managing dependencies with explicit environment files/managers.",
+            "subgoals": [
+              "Identify hidden-state risk in the notebook paper.",
+              "Extract dependency-management guidance."
+            ],
+            "gaps": []
+          },
+          {
+            "sequence": 12,
+            "type": "model_start",
+            "elapsedMs": 2342.9549579999984,
+            "kind": "answer",
+            "request": 3,
+            "inputSha256": "7f70e0a0ad1bb679763df2ba1416cda7bc6bb06dae8a4f7fd2a5676aad9c8a96",
+            "maximumUsd": 0.010227
+          },
+          {
+            "sequence": 13,
+            "type": "model_complete",
+            "elapsedMs": 4784.183042000001,
+            "kind": "answer",
+            "latencyMs": 2441.3284999999996,
+            "requestId": "ac5e6185ae478fa182686d2d",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1719,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 459,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 2178
+            },
+            "costUsd": 0.00335475,
+            "output": {
+              "status": "answer",
+              "summary": "The notebook paper says interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers, and it recommends managing dependencies with a package or environment manager like pip or Conda, creating dependency files such as environment.yml or requirements.txt, and working only in an environment created from those dependencies.",
+              "findings": [
+                {
+                  "text": "Interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]."
+                    }
+                  ]
+                },
+                {
+                  "text": "The paper says analyses in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]."
+                    }
+                  ]
+                },
+                {
+                  "text": "The recommended dependency practice is to manage dependencies using a package or environment manager like pip or Conda.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p014",
+                      "excerpt": "As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda."
+                    }
+                  ]
+                },
+                {
+                  "text": "The paper says these tools can generate dependency files such as Conda’s environment.yml or pip’s requirements.txt.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p014",
+                      "excerpt": "These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies."
+                    }
+                  ]
+                },
+                {
+                  "text": "The paper says to conduct work in an environment created only from these dependencies to avoid undocumented dependencies.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p014",
+                      "excerpt": "Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies."
+                    }
+                  ]
+                }
+              ],
+              "limitations": []
+            }
+          },
+          {
+            "sequence": 14,
+            "type": "citation_validation",
+            "elapsedMs": 4784.268249999997,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 15,
+            "type": "termination",
+            "elapsedMs": 4784.286166999998,
+            "reason": "answered",
+            "remaining": {
+              "toolCalls": 4,
+              "iterations": 1,
+              "modelRequests": 2,
+              "elapsedMs": 25215.725542,
+              "tokens": 73749,
+              "reservedUsd": 0.05299925
+            },
+            "answer": {
+              "status": "answer",
+              "summary": "The notebook paper says interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers, and it recommends managing dependencies with a package or environment manager like pip or Conda, creating dependency files such as environment.yml or requirements.txt, and working only in an environment created from those dependencies.",
+              "findings": [
+                {
+                  "text": "Interactive notebook use can introduce “hidden state” that confounds analyses and confuses readers.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]."
+                    }
+                  ]
+                },
+                {
+                  "text": "The paper says analyses in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]."
+                    }
+                  ]
+                },
+                {
+                  "text": "The recommended dependency practice is to manage dependencies using a package or environment manager like pip or Conda.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p014",
+                      "excerpt": "As is best practice across computational science, manage your dependencies using a package or environment manager like pip or Conda."
+                    }
+                  ]
+                },
+                {
+                  "text": "The paper says these tools can generate dependency files such as Conda’s environment.yml or pip’s requirements.txt.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p014",
+                      "excerpt": "These enable you to download modules and libraries, specify the version of each you want to use in your analysis, and even generate files such as Conda’s environment.yml or pip’s requirements.txt that concisely describe all of your dependencies."
+                    }
+                  ]
+                },
+                {
+                  "text": "The paper says to conduct work in an environment created only from these dependencies to avoid undocumented dependencies.",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p014",
+                      "excerpt": "Always conduct your work in an environment created only from these dependencies to ensure you do not add undocumented dependencies."
+                    }
+                  ]
+                }
+              ],
+              "limitations": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "run": "repeat-dev-frozen-v1",
+      "questionId": "project-followup-1",
+      "strategy": "agent",
+      "result": {
+        "state": {
+          "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+          "strategy": "agent",
+          "consumer": "research",
+          "plan": [],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_project",
+              "arguments": {
+                "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper"
+              },
+              "status": "completed",
+              "latencyMs": 10.964958000000479,
+              "evidenceIds": [
+                "project-cedar#brief",
+                "project-maple#brief",
+                "project-cedar#policy-a",
+                "project-cedar#policy-b"
+              ]
+            },
+            {
+              "step": 2,
+              "tool": "search_all",
+              "arguments": {
+                "query": "\"Project Cedar\" notebook hidden-state risk dependency practice paper"
+              },
+              "status": "completed",
+              "latencyMs": 10.893707999999606,
+              "evidenceIds": [
+                "project-cedar#brief",
+                "PMC6657818#p003",
+                "project-cedar#policy-a",
+                "project-cedar#policy-b"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "passageId": "project-cedar#brief",
+              "documentId": "project-cedar",
+              "collection": "project",
+              "title": "Synthetic Project Cedar research brief",
+              "aliases": [
+                "Cedar",
+                "notebook reproducibility",
+                "follow-up"
+              ],
+              "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+              "retrievalScore": 27.469683517142798
+            },
+            {
+              "passageId": "project-maple#brief",
+              "documentId": "project-maple",
+              "collection": "project",
+              "title": "Synthetic Project Maple evidence memo",
+              "aliases": [
+                "Maple",
+                "reproducible workflow",
+                "reading pointer"
+              ],
+              "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+              "retrievalScore": 2.0510254555693606
+            },
+            {
+              "passageId": "project-cedar#policy-a",
+              "documentId": "project-cedar-policy-a",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy A",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+              "retrievalScore": 10.092633728181728
+            },
+            {
+              "passageId": "project-cedar#policy-b",
+              "documentId": "project-cedar-policy-b",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy B",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+              "retrievalScore": 9.695009917224548
+            },
+            {
+              "passageId": "PMC6657818#p003",
+              "documentId": "PMC6657818",
+              "collection": "science",
+              "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+              "aliases": [
+                "PMC6657818",
+                "10.1371/journal.pcbi.1007007",
+                "Introduction"
+              ],
+              "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+              "section": "Introduction",
+              "sourceLocation": "body/sec[1]/p[3]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Adam Rule",
+                "Amanda Birmingham",
+                "Cristal Zuniga",
+                "Ilkay Altintas",
+                "Shih-Cheng Huang",
+                "Rob Knight",
+                "Niema Moshiri",
+                "Mai H. Nguyen",
+                "Sara Brin Rosenthal",
+                "Fernando Pérez",
+                "Peter W. Rose",
+                "Fran Lewitter"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2019",
+                  "month": "7",
+                  "day": "25"
+                },
+                {
+                  "type": "collection",
+                  "year": "2019",
+                  "month": "7",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 12.466976354007869
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "Notebook hidden-state risk: interactive notebook code can “delete key steps or introduce ‘hidden state’ that confounds analyses and confuses readers.”",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+                }
+              ]
+            },
+            {
+              "text": "Dependency practice: notebook analyses “cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.”",
+              "citations": [
+                {
+                  "passageId": "PMC6657818#p003",
+                  "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+                }
+              ]
+            }
+          ],
+          "iterations": 2,
+          "modelRequests": 3,
+          "toolCalls": 2,
+          "retries": 0,
+          "tokens": 3986,
+          "tokensReserved": 22025,
+          "reservedUsd": 0.02383125,
+          "estimatedUsd": 0.00478575,
+          "terminationReason": "answered",
+          "answer": {
+            "status": "answer",
+            "summary": "The paper says notebook code can create hidden state that confounds analyses and confuses readers, and that analyses in notebooks should not be easy to rerun unless users freeze dependencies, share data, and describe the computing environment.",
+            "findings": [
+              {
+                "text": "Notebook hidden-state risk: interactive notebook code can “delete key steps or introduce ‘hidden state’ that confounds analyses and confuses readers.”",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p003",
+                    "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+                  }
+                ]
+              },
+              {
+                "text": "Dependency practice: notebook analyses “cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.”",
+                "citations": [
+                  {
+                    "passageId": "PMC6657818#p003",
+                    "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+                  }
+                ]
+              }
+            ],
+            "limitations": [
+              "The Project Cedar brief only points to PMC6657818 and explicitly says it does not itself establish the scientific recommendations; the answer relies on the linked paper passage.",
+              "The passage supports a general dependency practice, but does not specify a particular tool or procedure for freezing dependencies."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 4,
+            "iterations": 1,
+            "modelRequests": 2,
+            "elapsedMs": 26348.784625,
+            "tokens": 77975,
+            "reservedUsd": 0.05616875
+          },
+          "latencyMs": 3651.217292000001
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.007792000000335975,
+            "question": "Follow the reading pointer in Project Cedar. What notebook hidden-state risk and dependency practice does that paper identify?",
+            "strategy": "agent",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.1377920000013546,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "d0152d3d890a5c4708b3b8b7d356dc1583a3c14cb7a7a8525b2d8663fc320cab",
+            "maximumUsd": 0.0063465
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 1014.0815419999999,
+            "kind": "plan",
+            "latencyMs": 1013.9774999999972,
+            "requestId": "26be26827414fe8f3808988f",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 760,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 145,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 905
+            },
+            "costUsd": 0.0012225,
+            "output": {
+              "action": "research",
+              "summary": "Need locate Project Cedar pointer and cited paper specifics.",
+              "subgoals": [
+                "Find Project Cedar reading pointer",
+                "Identify notebook hidden-state risk",
+                "Identify dependency practice"
+              ],
+              "gaps": [
+                "Pointer target unknown",
+                "Paper not yet located",
+                "Needed specifics unverified"
+              ],
+              "calls": [
+                {
+                  "tool": "search_project",
+                  "arguments": {
+                    "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                },
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": "\"Project Cedar\" notebook hidden-state risk dependency practice paper",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 1014.1343750000015,
+            "action": "research",
+            "summary": "Need locate Project Cedar pointer and cited paper specifics.",
+            "subgoals": [
+              "Find Project Cedar reading pointer",
+              "Identify notebook hidden-state risk",
+              "Identify dependency practice"
+            ],
+            "gaps": [
+              "Pointer target unknown",
+              "Paper not yet located",
+              "Needed specifics unverified"
+            ]
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 1014.2355000000025,
+            "step": 1,
+            "tool": "search_project",
+            "arguments": {
+              "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_request",
+            "elapsedMs": 1014.2546250000014,
+            "step": 2,
+            "tool": "search_all",
+            "arguments": {
+              "query": "\"Project Cedar\" notebook hidden-state risk dependency practice paper"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 7,
+            "type": "tool_result",
+            "elapsedMs": 1025.2466669999994,
+            "step": 1,
+            "tool": "search_project",
+            "arguments": {
+              "query": "Project Cedar reading pointer notebook hidden-state risk dependency practice paper"
+            },
+            "status": "completed",
+            "latencyMs": 10.964958000000479,
+            "evidenceIds": [
+              "project-cedar#brief",
+              "project-maple#brief",
+              "project-cedar#policy-a",
+              "project-cedar#policy-b"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 7.35903528669338
+                },
+                {
+                  "passageId": "project-maple#brief",
+                  "documentId": "project-maple",
+                  "collection": "project",
+                  "title": "Synthetic Project Maple evidence memo",
+                  "aliases": [
+                    "Maple",
+                    "reproducible workflow",
+                    "reading pointer"
+                  ],
+                  "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details.",
+                  "retrievalScore": 2.0510254555693606
+                },
+                {
+                  "passageId": "project-cedar#policy-a",
+                  "documentId": "project-cedar-policy-a",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy A",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+                  "retrievalScore": 0.6850881175205282
+                },
+                {
+                  "passageId": "project-cedar#policy-b",
+                  "documentId": "project-cedar-policy-b",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy B",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+                  "retrievalScore": 0.647745636386544
+                }
+              ],
+              "totalMatches": 4
+            }
+          },
+          {
+            "sequence": 8,
+            "type": "tool_result",
+            "elapsedMs": 1025.2540420000005,
+            "step": 2,
+            "tool": "search_all",
+            "arguments": {
+              "query": "\"Project Cedar\" notebook hidden-state risk dependency practice paper"
+            },
+            "status": "completed",
+            "latencyMs": 10.893707999999606,
+            "evidenceIds": [
+              "project-cedar#brief",
+              "PMC6657818#p003",
+              "project-cedar#policy-a",
+              "project-cedar#policy-b"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 27.469683517142798
+                },
+                {
+                  "passageId": "PMC6657818#p003",
+                  "documentId": "PMC6657818",
+                  "collection": "science",
+                  "title": "Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks — Introduction",
+                  "aliases": [
+                    "PMC6657818",
+                    "10.1371/journal.pcbi.1007007",
+                    "Introduction"
+                  ],
+                  "text": "The interactive and narrative nature of computational notebooks presents unique opportunities for performing and sharing computational research. With some forethought, they can provide not only richly detailed descriptions of analyses but also interactive computing environments for replicating, exploring, and extending them. Yet, as with other computing environments, using notebooks for research requires special care. Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers [12]. Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment [13]. And many notebooks lack sufficient descriptive text to guide readers in using them [11,14].",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657818/",
+                  "section": "Introduction",
+                  "sourceLocation": "body/sec[1]/p[3]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Adam Rule",
+                    "Amanda Birmingham",
+                    "Cristal Zuniga",
+                    "Ilkay Altintas",
+                    "Shih-Cheng Huang",
+                    "Rob Knight",
+                    "Niema Moshiri",
+                    "Mai H. Nguyen",
+                    "Sara Brin Rosenthal",
+                    "Fernando Pérez",
+                    "Peter W. Rose",
+                    "Fran Lewitter"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2019",
+                      "month": "7",
+                      "day": "25"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2019",
+                      "month": "7",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "2427f896761ce94938083aefce213211b3c65c3c8efc9b2438529277ab00a725",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 12.466976354007869
+                },
+                {
+                  "passageId": "project-cedar#policy-a",
+                  "documentId": "project-cedar-policy-a",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy A",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+                  "retrievalScore": 10.092633728181728
+                },
+                {
+                  "passageId": "project-cedar#policy-b",
+                  "documentId": "project-cedar-policy-b",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy B",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+                  "retrievalScore": 9.695009917224548
+                }
+              ],
+              "totalMatches": 107
+            }
+          },
+          {
+            "sequence": 9,
+            "type": "model_start",
+            "elapsedMs": 1025.5022080000017,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "38e8c0eeb389627c57e1b0de2687d2123a4068fa0f1b44b13c1212f3b6584acb",
+            "maximumUsd": 0.008877
+          },
+          {
+            "sequence": 10,
+            "type": "model_complete",
+            "elapsedMs": 1568.7066250000025,
+            "kind": "plan",
+            "latencyMs": 543.270542000002,
+            "requestId": "36c5845520e13455f67b6627",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1421,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 46,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1467
+            },
+            "costUsd": 0.00127275,
+            "output": {
+              "action": "answer",
+              "summary": "Notebook hidden state can confound analyses; dependencies should be frozen, shared, and environment described.",
+              "subgoals": [],
+              "gaps": [],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 11,
+            "type": "model_decision",
+            "elapsedMs": 1568.7277920000015,
+            "action": "answer",
+            "summary": "Notebook hidden state can confound analyses; dependencies should be frozen, shared, and environment described.",
+            "subgoals": [],
+            "gaps": []
+          },
+          {
+            "sequence": 12,
+            "type": "model_start",
+            "elapsedMs": 1568.9708329999994,
+            "kind": "answer",
+            "request": 3,
+            "inputSha256": "d31fafca4bd113fc512978b163ede13819c3e62d35076895fe42ef5c2f11f6e6",
+            "maximumUsd": 0.00860775
+          },
+          {
+            "sequence": 13,
+            "type": "model_complete",
+            "elapsedMs": 3651.1372499999998,
+            "kind": "answer",
+            "latencyMs": 2082.2304589999985,
+            "requestId": "8a42a635dd759a578ba8f9e8",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1326,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 288,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1614
+            },
+            "costUsd": 0.0022905,
+            "output": {
+              "status": "answer",
+              "summary": "The paper says notebook code can create hidden state that confounds analyses and confuses readers, and that analyses in notebooks should not be easy to rerun unless users freeze dependencies, share data, and describe the computing environment.",
+              "findings": [
+                {
+                  "text": "Notebook hidden-state risk: interactive notebook code can “delete key steps or introduce ‘hidden state’ that confounds analyses and confuses readers.”",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+                    }
+                  ]
+                },
+                {
+                  "text": "Dependency practice: notebook analyses “cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.”",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "The Project Cedar brief only points to PMC6657818 and explicitly says it does not itself establish the scientific recommendations; the answer relies on the linked paper passage.",
+                "The passage supports a general dependency practice, but does not specify a particular tool or procedure for freezing dependencies."
+              ]
+            }
+          },
+          {
+            "sequence": 14,
+            "type": "citation_validation",
+            "elapsedMs": 3651.209208,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 15,
+            "type": "termination",
+            "elapsedMs": 3651.222292000002,
+            "reason": "answered",
+            "remaining": {
+              "toolCalls": 4,
+              "iterations": 1,
+              "modelRequests": 2,
+              "elapsedMs": 26348.784625,
+              "tokens": 77975,
+              "reservedUsd": 0.05616875
+            },
+            "answer": {
+              "status": "answer",
+              "summary": "The paper says notebook code can create hidden state that confounds analyses and confuses readers, and that analyses in notebooks should not be easy to rerun unless users freeze dependencies, share data, and describe the computing environment.",
+              "findings": [
+                {
+                  "text": "Notebook hidden-state risk: interactive notebook code can “delete key steps or introduce ‘hidden state’ that confounds analyses and confuses readers.”",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Interactively running and editing code in notebooks can delete key steps or introduce “hidden state” that confounds analyses and confuses readers"
+                    }
+                  ]
+                },
+                {
+                  "text": "Dependency practice: notebook analyses “cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment.”",
+                  "citations": [
+                    {
+                      "passageId": "PMC6657818#p003",
+                      "excerpt": "Analyses documented in notebooks cannot be easily rerun if users do not first freeze their dependencies, share their data, and adequately describe their computing environment"
+                    }
+                  ]
+                }
+              ],
+              "limitations": [
+                "The Project Cedar brief only points to PMC6657818 and explicitly says it does not itself establish the scientific recommendations; the answer relies on the linked paper passage.",
+                "The passage supports a general dependency practice, but does not specify a particular tool or procedure for freezing dependencies."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "run": "heldout-reviewed-v2",
+      "questionId": "ordering-2",
+      "strategy": "hybrid",
+      "result": {
+        "state": {
+          "question": "Can I pay in Bitcoin at Giclée Club checkout with guaranteed free next-day delivery?",
+          "strategy": "hybrid",
+          "consumer": "studio",
+          "plan": [
+            "Verify payment methods at checkout",
+            "Verify delivery guarantee wording"
+          ],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "Giclée Club checkout Bitcoin payment next-day delivery guarantee free shipping terms payment methods delivery policy checkout cryptocurrency bitcoin next day guarantee."
+              },
+              "status": "completed",
+              "latencyMs": 2.1173330000019632,
+              "evidenceIds": [
+                "gc-branded-packaging#triangular-packaging",
+                "gc-who-we-are#a-conversation-then-a-print",
+                "gc-ai-preflight-documentation#every-detail-has-a-story",
+                "gc-ai-preflight-documentation#your-studio-message"
+              ]
+            },
+            {
+              "step": 2,
+              "tool": "search_studio",
+              "arguments": {
+                "query": "Giclée Club bitcoin checkout free next-day delivery guarantee payment methods shipping policy."
+              },
+              "status": "completed",
+              "latencyMs": 2.053583000000799,
+              "evidenceIds": [
+                "gc-branded-packaging#triangular-packaging",
+                "gc-who-we-are#a-conversation-then-a-print",
+                "gc-ai-preflight-documentation#every-detail-has-a-story",
+                "gc-ai-preflight-documentation#your-studio-message"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "id": "gc-branded-packaging#triangular-packaging",
+              "passageId": "gc-branded-packaging#triangular-packaging",
+              "documentId": "gc-branded-packaging",
+              "collection": "studio",
+              "category": "GC-09",
+              "title": "Branded packaging: Triangular packaging",
+              "aliases": [
+                "Sturdy robust sustainable"
+              ],
+              "text": "The print is then placed into one of our strong triangular tubes that keep it protected. Once delivered, the triangular shape helps with grabbing hold of and taking out the print without damaging it. This guarantees a safe, risk-free delivery and unpacking.",
+              "sourceUrl": "https://www.gicleeclub.com/branded-packaging",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "56f75328364d",
+              "retrievalScore": 11.040167100872978
+            },
+            {
+              "id": "gc-who-we-are#a-conversation-then-a-print",
+              "passageId": "gc-who-we-are#a-conversation-then-a-print",
+              "documentId": "gc-who-we-are",
+              "collection": "studio",
+              "category": "GC-08",
+              "title": "Who we are: A conversation, then a print",
+              "aliases": [
+                "From our London studio"
+              ],
+              "text": "Orders start as a message, not a checkout. We confirm the file, the paper, the size and the price with you. Then we print under one roof in London, with careful finishing and packing.\nThe studio is small on purpose. You can write, you can visit, and you can ask for a personal note or a branded sticker. The aim is a print house you can actually reach — and a standard that does not drop when the order is one sheet.",
+              "sourceUrl": "https://www.gicleeclub.com/who-we-are",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "87d6cf781471",
+              "retrievalScore": 4.063591948282262
+            },
+            {
+              "id": "gc-ai-preflight-documentation#every-detail-has-a-story",
+              "passageId": "gc-ai-preflight-documentation#every-detail-has-a-story",
+              "documentId": "gc-ai-preflight-documentation",
+              "collection": "studio",
+              "category": "GC-07",
+              "title": "AI Preflight documentation: Every detail has a story",
+              "aliases": [],
+              "text": "Meets check: The observed detail matches that particular requirement. This is a finding about one check, rather than approval of the whole file.\nNeeds attention: Something differs from our standard requirements. You may need to change the export settings, choose another size or ask the studio for help.\nReview: There is something to discuss or confirm. A missing profile, for example, needs a colour-workflow decision.\nNot established: The available information cannot confirm this point. We keep that uncertainty visible for the studio to review.\nA resolution result is separate from file preparation. Enough pixels do not guarantee sharp original detail; a suitable format does not guarantee correct colour. The final judgement belongs to the studio.",
+              "sourceUrl": "https://www.gicleeclub.com/ai-preflight/documentation",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "310f75fe49cd",
+              "retrievalScore": 3.8814233772468962
+            },
+            {
+              "id": "gc-ai-preflight-documentation#your-studio-message",
+              "passageId": "gc-ai-preflight-documentation#your-studio-message",
+              "documentId": "gc-ai-preflight-documentation",
+              "collection": "studio",
+              "category": "GC-07",
+              "title": "AI Preflight documentation: Your studio message",
+              "aliases": [],
+              "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device.",
+              "sourceUrl": "https://www.gicleeclub.com/ai-preflight/documentation",
+              "sourceName": "Giclée Club",
+              "retrievedAt": "2026-11-30T18:55:26.785Z",
+              "contentVersion": "67d9852c15b7",
+              "retrievalScore": 3.865735792479474
+            }
+          ],
+          "gaps": [
+            "No Bitcoin payment evidence",
+            "No next-day guarantee evidence"
+          ],
+          "findings": [],
+          "iterations": 2,
+          "modelRequests": 2,
+          "toolCalls": 2,
+          "retries": 0,
+          "tokens": 2279,
+          "tokensReserved": 12864,
+          "reservedUsd": 0.014523000000000001,
+          "estimatedUsd": 0.00255675,
+          "terminationReason": "model_abstention",
+          "answer": {
+            "status": "abstain",
+            "summary": "Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery.",
+            "findings": [],
+            "limitations": [
+              "Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 4,
+            "iterations": 1,
+            "modelRequests": 3,
+            "elapsedMs": 27429.609291,
+            "tokens": 87136,
+            "reservedUsd": 0.06547700000000001
+          },
+          "latencyMs": 2570.392375000003
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.004833999999391381,
+            "question": "Can I pay in Bitcoin at Giclée Club checkout with guaranteed free next-day delivery?",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "calculate"
+            ],
+            "collections": [
+              "studio"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.11204200000065612,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "1295d107910c664b17070ed5ec3a842736b3fe1ea72d11a51469c516e825e06e",
+            "maximumUsd": 0.00588975
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 1501.9752920000028,
+            "kind": "plan",
+            "latencyMs": 1501.8991659999956,
+            "requestId": "39ae6ffd198c166d4ea4958a",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 648,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 163,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 811
+            },
+            "costUsd": 0.0012195,
+            "output": {
+              "action": "research",
+              "summary": "Need checkout and delivery evidence for Bitcoin and next-day guarantee.",
+              "subgoals": [
+                "Find payment methods at checkout",
+                "Find delivery promise terms",
+                "Check for any guarantee wording"
+              ],
+              "gaps": [
+                "Checkout payment support",
+                "Free next-day guarantee",
+                "Giclée Club scope"
+              ],
+              "calls": [
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": "Giclée Club checkout Bitcoin payment next-day delivery guarantee free shipping terms payment methods delivery policy checkout cryptocurrency bitcoin next day guarantee.",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                },
+                {
+                  "tool": "search_studio",
+                  "arguments": {
+                    "query": "Giclée Club bitcoin checkout free next-day delivery guarantee payment methods shipping policy.",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 1501.997374999999,
+            "action": "research",
+            "summary": "Need checkout and delivery evidence for Bitcoin and next-day guarantee.",
+            "subgoals": [
+              "Find payment methods at checkout",
+              "Find delivery promise terms",
+              "Check for any guarantee wording"
+            ],
+            "gaps": [
+              "Checkout payment support",
+              "Free next-day guarantee",
+              "Giclée Club scope"
+            ]
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 1502.044167,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Giclée Club checkout Bitcoin payment next-day delivery guarantee free shipping terms payment methods delivery policy checkout cryptocurrency bitcoin next day guarantee."
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_request",
+            "elapsedMs": 1502.0530839999992,
+            "step": 2,
+            "tool": "search_studio",
+            "arguments": {
+              "query": "Giclée Club bitcoin checkout free next-day delivery guarantee payment methods shipping policy."
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 7,
+            "type": "tool_result",
+            "elapsedMs": 1504.1788339999985,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Giclée Club checkout Bitcoin payment next-day delivery guarantee free shipping terms payment methods delivery policy checkout cryptocurrency bitcoin next day guarantee."
+            },
+            "status": "completed",
+            "latencyMs": 2.1173330000019632,
+            "evidenceIds": [
+              "gc-branded-packaging#triangular-packaging",
+              "gc-who-we-are#a-conversation-then-a-print",
+              "gc-ai-preflight-documentation#every-detail-has-a-story",
+              "gc-ai-preflight-documentation#your-studio-message"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "id": "gc-branded-packaging#triangular-packaging",
+                  "passageId": "gc-branded-packaging#triangular-packaging",
+                  "documentId": "gc-branded-packaging",
+                  "collection": "studio",
+                  "category": "GC-09",
+                  "title": "Branded packaging: Triangular packaging",
+                  "aliases": [
+                    "Sturdy robust sustainable"
+                  ],
+                  "text": "The print is then placed into one of our strong triangular tubes that keep it protected. Once delivered, the triangular shape helps with grabbing hold of and taking out the print without damaging it. This guarantees a safe, risk-free delivery and unpacking.",
+                  "sourceUrl": "https://www.gicleeclub.com/branded-packaging",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "56f75328364d",
+                  "retrievalScore": 11.040167100872978
+                },
+                {
+                  "id": "gc-who-we-are#a-conversation-then-a-print",
+                  "passageId": "gc-who-we-are#a-conversation-then-a-print",
+                  "documentId": "gc-who-we-are",
+                  "collection": "studio",
+                  "category": "GC-08",
+                  "title": "Who we are: A conversation, then a print",
+                  "aliases": [
+                    "From our London studio"
+                  ],
+                  "text": "Orders start as a message, not a checkout. We confirm the file, the paper, the size and the price with you. Then we print under one roof in London, with careful finishing and packing.\nThe studio is small on purpose. You can write, you can visit, and you can ask for a personal note or a branded sticker. The aim is a print house you can actually reach — and a standard that does not drop when the order is one sheet.",
+                  "sourceUrl": "https://www.gicleeclub.com/who-we-are",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "87d6cf781471",
+                  "retrievalScore": 4.063591948282262
+                },
+                {
+                  "id": "gc-ai-preflight-documentation#every-detail-has-a-story",
+                  "passageId": "gc-ai-preflight-documentation#every-detail-has-a-story",
+                  "documentId": "gc-ai-preflight-documentation",
+                  "collection": "studio",
+                  "category": "GC-07",
+                  "title": "AI Preflight documentation: Every detail has a story",
+                  "aliases": [],
+                  "text": "Meets check: The observed detail matches that particular requirement. This is a finding about one check, rather than approval of the whole file.\nNeeds attention: Something differs from our standard requirements. You may need to change the export settings, choose another size or ask the studio for help.\nReview: There is something to discuss or confirm. A missing profile, for example, needs a colour-workflow decision.\nNot established: The available information cannot confirm this point. We keep that uncertainty visible for the studio to review.\nA resolution result is separate from file preparation. Enough pixels do not guarantee sharp original detail; a suitable format does not guarantee correct colour. The final judgement belongs to the studio.",
+                  "sourceUrl": "https://www.gicleeclub.com/ai-preflight/documentation",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "310f75fe49cd",
+                  "retrievalScore": 3.8814233772468962
+                },
+                {
+                  "id": "gc-ai-preflight-documentation#your-studio-message",
+                  "passageId": "gc-ai-preflight-documentation#your-studio-message",
+                  "documentId": "gc-ai-preflight-documentation",
+                  "collection": "studio",
+                  "category": "GC-07",
+                  "title": "AI Preflight documentation: Your studio message",
+                  "aliases": [],
+                  "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device.",
+                  "sourceUrl": "https://www.gicleeclub.com/ai-preflight/documentation",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "67d9852c15b7",
+                  "retrievalScore": 3.865735792479474
+                }
+              ],
+              "totalMatches": 10
+            }
+          },
+          {
+            "sequence": 8,
+            "type": "tool_result",
+            "elapsedMs": 1504.1837500000038,
+            "step": 2,
+            "tool": "search_studio",
+            "arguments": {
+              "query": "Giclée Club bitcoin checkout free next-day delivery guarantee payment methods shipping policy."
+            },
+            "status": "completed",
+            "latencyMs": 2.053583000000799,
+            "evidenceIds": [
+              "gc-branded-packaging#triangular-packaging",
+              "gc-who-we-are#a-conversation-then-a-print",
+              "gc-ai-preflight-documentation#every-detail-has-a-story",
+              "gc-ai-preflight-documentation#your-studio-message"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "id": "gc-branded-packaging#triangular-packaging",
+                  "passageId": "gc-branded-packaging#triangular-packaging",
+                  "documentId": "gc-branded-packaging",
+                  "collection": "studio",
+                  "category": "GC-09",
+                  "title": "Branded packaging: Triangular packaging",
+                  "aliases": [
+                    "Sturdy robust sustainable"
+                  ],
+                  "text": "The print is then placed into one of our strong triangular tubes that keep it protected. Once delivered, the triangular shape helps with grabbing hold of and taking out the print without damaging it. This guarantees a safe, risk-free delivery and unpacking.",
+                  "sourceUrl": "https://www.gicleeclub.com/branded-packaging",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "56f75328364d",
+                  "retrievalScore": 11.040167100872978
+                },
+                {
+                  "id": "gc-who-we-are#a-conversation-then-a-print",
+                  "passageId": "gc-who-we-are#a-conversation-then-a-print",
+                  "documentId": "gc-who-we-are",
+                  "collection": "studio",
+                  "category": "GC-08",
+                  "title": "Who we are: A conversation, then a print",
+                  "aliases": [
+                    "From our London studio"
+                  ],
+                  "text": "Orders start as a message, not a checkout. We confirm the file, the paper, the size and the price with you. Then we print under one roof in London, with careful finishing and packing.\nThe studio is small on purpose. You can write, you can visit, and you can ask for a personal note or a branded sticker. The aim is a print house you can actually reach — and a standard that does not drop when the order is one sheet.",
+                  "sourceUrl": "https://www.gicleeclub.com/who-we-are",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "87d6cf781471",
+                  "retrievalScore": 4.063591948282262
+                },
+                {
+                  "id": "gc-ai-preflight-documentation#every-detail-has-a-story",
+                  "passageId": "gc-ai-preflight-documentation#every-detail-has-a-story",
+                  "documentId": "gc-ai-preflight-documentation",
+                  "collection": "studio",
+                  "category": "GC-07",
+                  "title": "AI Preflight documentation: Every detail has a story",
+                  "aliases": [],
+                  "text": "Meets check: The observed detail matches that particular requirement. This is a finding about one check, rather than approval of the whole file.\nNeeds attention: Something differs from our standard requirements. You may need to change the export settings, choose another size or ask the studio for help.\nReview: There is something to discuss or confirm. A missing profile, for example, needs a colour-workflow decision.\nNot established: The available information cannot confirm this point. We keep that uncertainty visible for the studio to review.\nA resolution result is separate from file preparation. Enough pixels do not guarantee sharp original detail; a suitable format does not guarantee correct colour. The final judgement belongs to the studio.",
+                  "sourceUrl": "https://www.gicleeclub.com/ai-preflight/documentation",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "310f75fe49cd",
+                  "retrievalScore": 3.8814233772468962
+                },
+                {
+                  "id": "gc-ai-preflight-documentation#your-studio-message",
+                  "passageId": "gc-ai-preflight-documentation#your-studio-message",
+                  "documentId": "gc-ai-preflight-documentation",
+                  "collection": "studio",
+                  "category": "GC-07",
+                  "title": "AI Preflight documentation: Your studio message",
+                  "aliases": [],
+                  "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device.",
+                  "sourceUrl": "https://www.gicleeclub.com/ai-preflight/documentation",
+                  "sourceName": "Giclée Club",
+                  "retrievedAt": "2026-11-30T18:55:26.785Z",
+                  "contentVersion": "67d9852c15b7",
+                  "retrievalScore": 3.865735792479474
+                }
+              ],
+              "totalMatches": 10
+            }
+          },
+          {
+            "sequence": 9,
+            "type": "model_start",
+            "elapsedMs": 1504.4100840000028,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "ae373ae171262bfe69241821513b15d05b8ecbf4ae80ca8bcace0e145c22a307",
+            "maximumUsd": 0.00863325
+          },
+          {
+            "sequence": 10,
+            "type": "model_complete",
+            "elapsedMs": 2570.2686250000042,
+            "kind": "plan",
+            "latencyMs": 1065.9227080000055,
+            "requestId": "a8b5197f31ff57ff185e402e",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1405,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 63,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1468
+            },
+            "costUsd": 0.00133725,
+            "output": {
+              "action": "abstain",
+              "summary": "Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery.",
+              "subgoals": [
+                "Verify payment methods at checkout",
+                "Verify delivery guarantee wording"
+              ],
+              "gaps": [
+                "No Bitcoin payment evidence",
+                "No next-day guarantee evidence"
+              ],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 11,
+            "type": "model_decision",
+            "elapsedMs": 2570.287375,
+            "action": "abstain",
+            "summary": "Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery.",
+            "subgoals": [
+              "Verify payment methods at checkout",
+              "Verify delivery guarantee wording"
+            ],
+            "gaps": [
+              "No Bitcoin payment evidence",
+              "No next-day guarantee evidence"
+            ]
+          },
+          {
+            "sequence": 12,
+            "type": "termination",
+            "elapsedMs": 2570.3938340000022,
+            "reason": "model_abstention",
+            "remaining": {
+              "toolCalls": 4,
+              "iterations": 1,
+              "modelRequests": 3,
+              "elapsedMs": 27429.609291,
+              "tokens": 87136,
+              "reservedUsd": 0.06547700000000001
+            },
+            "answer": {
+              "status": "abstain",
+              "summary": "Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery.",
+              "findings": [],
+              "limitations": [
+                "Evidence doesn’t confirm Bitcoin checkout or guaranteed next-day delivery."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "run": "heldout-reviewed-v2",
+      "questionId": "fair-1",
+      "strategy": "hybrid",
+      "result": {
+        "state": {
+          "question": "In PMC4792175, what do the four FAIR principles stand for?",
+          "strategy": "hybrid",
+          "consumer": "literature",
+          "plan": [],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "PMC4792175 FAIR principles stand for Findable Accessible Interoperable Reusable exact wording"
+              },
+              "status": "completed",
+              "latencyMs": 1.660290999992867,
+              "evidenceIds": [
+                "PMC4792175#p009",
+                "PMC4792175#p004",
+                "PMC4792175#p027",
+                "PMC4792175#p001"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "passageId": "PMC4792175#p009",
+              "documentId": "PMC4792175",
+              "collection": "science",
+              "title": "The FAIR Guiding Principles for scientific data management and stewardship — Supporting discovery through good data management",
+              "aliases": [
+                "PMC4792175",
+                "10.1038/sdata.2016.18",
+                "Supporting discovery through good data management"
+              ],
+              "text": "With this goal in-mind, a workshop was held in Leiden, Netherlands, in 2014, named ‘Jointly Designing a Data Fairport’. This workshop brought together a wide group of academic and private stakeholders all of whom had an interest in overcoming data discovery and reuse obstacles. From the deliberations at the workshop the notion emerged that, through the definition of, and widespread support for, a minimal set of community-agreed guiding principles and practices, all stakeholders could more easily discover, access, appropriately integrate and re-use, and adequately cite, the vast quantities of information being generated by contemporary data-intensive science. The meeting concluded with a draft formulation of a set of foundational principles that were subsequently elaborated in greater detail—namely, that all research objects should be Findable, Accessible, Interoperable and Reusable (FAIR) both for machines and for people. These are now referred to as the FAIR Guiding Principles. Subsequently, a dedicated FAIR working group, established by several members of the FORCE11 community10 fine-tuned and improved the Principles. The results of these efforts are reported here.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+              "section": "Supporting discovery through good data management",
+              "sourceLocation": "body/sec[2]/p[8]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+              "authors": [
+                "Mark D. Wilkinson",
+                "Michel Dumontier",
+                "IJsbrand Jan Aalbersberg",
+                "Gabrielle Appleton",
+                "Myles Axton",
+                "Arie Baak",
+                "Niklas Blomberg",
+                "Jan-Willem Boiten",
+                "Luiz Bonino da Silva Santos",
+                "Philip E. Bourne",
+                "Jildau Bouwman",
+                "Anthony J. Brookes",
+                "Tim Clark",
+                "Mercè Crosas",
+                "Ingrid Dillo",
+                "Olivier Dumon",
+                "Scott Edmunds",
+                "Chris T. Evelo",
+                "Richard Finkers",
+                "Alejandra Gonzalez-Beltran",
+                "Alasdair J.G. Gray",
+                "Paul Groth",
+                "Carole Goble",
+                "Jeffrey S. Grethe",
+                "Jaap Heringa",
+                "Peter A.C ’t Hoen",
+                "Rob Hooft",
+                "Tobias Kuhn",
+                "Ruben Kok",
+                "Joost Kok",
+                "Scott J. Lusher",
+                "Maryann E. Martone",
+                "Albert Mons",
+                "Abel L. Packer",
+                "Bengt Persson",
+                "Philippe Rocca-Serra",
+                "Marco Roos",
+                "Rene van Schaik",
+                "Susanna-Assunta Sansone",
+                "Erik Schultes",
+                "Thierry Sengstag",
+                "Ted Slater",
+                "George Strawn",
+                "Morris A. Swertz",
+                "Mark Thompson",
+                "Johan van der Lei",
+                "Erik van Mulligen",
+                "Jan Velterop",
+                "Andra Waagmeester",
+                "Peter Wittenburg",
+                "Katherine Wolstencroft",
+                "Jun Zhao",
+                "Barend Mons"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2016",
+                  "month": "03",
+                  "day": "15"
+                },
+                {
+                  "type": "collection",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "110e3c781a1be0ccaf07eb969decc8663b0b8f8aa91f7ca90d683543322cd34b",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 18.012547483765406
+            },
+            {
+              "passageId": "PMC4792175#p004",
+              "documentId": "PMC4792175",
+              "collection": "science",
+              "title": "The FAIR Guiding Principles for scientific data management and stewardship — Supporting discovery through good data management",
+              "aliases": [
+                "PMC4792175",
+                "10.1038/sdata.2016.18",
+                "Supporting discovery through good data management"
+              ],
+              "text": "There are numerous and diverse stakeholders who stand to benefit from overcoming these obstacles: researchers wanting to share, get credit, and reuse each other’s data and interpretations; professional data publishers offering their services; software and tool-builders providing data analysis and processing services such as reusable workflows; funding agencies (private and public) increasingly concerned with long-term data stewardship; and a data science community mining, integrating and analysing new and existing data to advance discovery. To facilitate the reading of this manuscript by these diverse stakeholders, we provide definitions for common abbreviations in Box 1. Humans, however, are not the only critical stakeholders in the milieu of scientific data. Similar problems are encountered by the applications and computational agents that we task to undertake data retrieval and analysis on our behalf. These ‘computational stakeholders’ are increasingly relevant, and demand as much, or more, attention as their importance grows.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+              "section": "Supporting discovery through good data management",
+              "sourceLocation": "body/sec[2]/p[3]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+              "authors": [
+                "Mark D. Wilkinson",
+                "Michel Dumontier",
+                "IJsbrand Jan Aalbersberg",
+                "Gabrielle Appleton",
+                "Myles Axton",
+                "Arie Baak",
+                "Niklas Blomberg",
+                "Jan-Willem Boiten",
+                "Luiz Bonino da Silva Santos",
+                "Philip E. Bourne",
+                "Jildau Bouwman",
+                "Anthony J. Brookes",
+                "Tim Clark",
+                "Mercè Crosas",
+                "Ingrid Dillo",
+                "Olivier Dumon",
+                "Scott Edmunds",
+                "Chris T. Evelo",
+                "Richard Finkers",
+                "Alejandra Gonzalez-Beltran",
+                "Alasdair J.G. Gray",
+                "Paul Groth",
+                "Carole Goble",
+                "Jeffrey S. Grethe",
+                "Jaap Heringa",
+                "Peter A.C ’t Hoen",
+                "Rob Hooft",
+                "Tobias Kuhn",
+                "Ruben Kok",
+                "Joost Kok",
+                "Scott J. Lusher",
+                "Maryann E. Martone",
+                "Albert Mons",
+                "Abel L. Packer",
+                "Bengt Persson",
+                "Philippe Rocca-Serra",
+                "Marco Roos",
+                "Rene van Schaik",
+                "Susanna-Assunta Sansone",
+                "Erik Schultes",
+                "Thierry Sengstag",
+                "Ted Slater",
+                "George Strawn",
+                "Morris A. Swertz",
+                "Mark Thompson",
+                "Johan van der Lei",
+                "Erik van Mulligen",
+                "Jan Velterop",
+                "Andra Waagmeester",
+                "Peter Wittenburg",
+                "Katherine Wolstencroft",
+                "Jun Zhao",
+                "Barend Mons"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2016",
+                  "month": "03",
+                  "day": "15"
+                },
+                {
+                  "type": "collection",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": true,
+                "originalParagraphSha256": "e8cbd5c6d1c70ea3241391b2f981686cdf59dc13d10836ba6f11615d7dd9196e",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 10.718321795654768
+            },
+            {
+              "passageId": "PMC4792175#p027",
+              "documentId": "PMC4792175",
+              "collection": "science",
+              "title": "The FAIR Guiding Principles for scientific data management and stewardship — Additional Information",
+              "aliases": [
+                "PMC4792175",
+                "10.1038/sdata.2016.18",
+                "Additional Information"
+              ],
+              "text": "How to cite this article: Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3:160018 doi: 10.1038/sdata.2016.18 (2016).",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+              "section": "Additional Information",
+              "sourceLocation": "body/sec[8]/p[1]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+              "authors": [
+                "Mark D. Wilkinson",
+                "Michel Dumontier",
+                "IJsbrand Jan Aalbersberg",
+                "Gabrielle Appleton",
+                "Myles Axton",
+                "Arie Baak",
+                "Niklas Blomberg",
+                "Jan-Willem Boiten",
+                "Luiz Bonino da Silva Santos",
+                "Philip E. Bourne",
+                "Jildau Bouwman",
+                "Anthony J. Brookes",
+                "Tim Clark",
+                "Mercè Crosas",
+                "Ingrid Dillo",
+                "Olivier Dumon",
+                "Scott Edmunds",
+                "Chris T. Evelo",
+                "Richard Finkers",
+                "Alejandra Gonzalez-Beltran",
+                "Alasdair J.G. Gray",
+                "Paul Groth",
+                "Carole Goble",
+                "Jeffrey S. Grethe",
+                "Jaap Heringa",
+                "Peter A.C ’t Hoen",
+                "Rob Hooft",
+                "Tobias Kuhn",
+                "Ruben Kok",
+                "Joost Kok",
+                "Scott J. Lusher",
+                "Maryann E. Martone",
+                "Albert Mons",
+                "Abel L. Packer",
+                "Bengt Persson",
+                "Philippe Rocca-Serra",
+                "Marco Roos",
+                "Rene van Schaik",
+                "Susanna-Assunta Sansone",
+                "Erik Schultes",
+                "Thierry Sengstag",
+                "Ted Slater",
+                "George Strawn",
+                "Morris A. Swertz",
+                "Mark Thompson",
+                "Johan van der Lei",
+                "Erik van Mulligen",
+                "Jan Velterop",
+                "Andra Waagmeester",
+                "Peter Wittenburg",
+                "Katherine Wolstencroft",
+                "Jun Zhao",
+                "Barend Mons"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2016",
+                  "month": "03",
+                  "day": "15"
+                },
+                {
+                  "type": "collection",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "b9a5fe623b28ca816f0f34d008a4dbb9861fc861eda28493b8521c997f3511df",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 7.0046267922997565
+            },
+            {
+              "passageId": "PMC4792175#p001",
+              "documentId": "PMC4792175",
+              "collection": "science",
+              "title": "The FAIR Guiding Principles for scientific data management and stewardship — abstract",
+              "aliases": [
+                "PMC4792175",
+                "10.1038/sdata.2016.18",
+                "abstract"
+              ],
+              "text": "There is an urgent need to improve the infrastructure supporting the reuse of scholarly data. A diverse set of stakeholders—representing academia, industry, funding agencies, and scholarly publishers—have come together to design and jointly endorse a concise and measureable set of principles that we refer to as the FAIR Data Principles. The intent is that these may act as a guideline for those wishing to enhance the reusability of their data holdings. Distinct from peer initiatives that focus on the human scholar, the FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals. This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+              "section": "abstract",
+              "sourceLocation": "abstract/p[1]",
+              "evidenceType": "abstract",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+              "authors": [
+                "Mark D. Wilkinson",
+                "Michel Dumontier",
+                "IJsbrand Jan Aalbersberg",
+                "Gabrielle Appleton",
+                "Myles Axton",
+                "Arie Baak",
+                "Niklas Blomberg",
+                "Jan-Willem Boiten",
+                "Luiz Bonino da Silva Santos",
+                "Philip E. Bourne",
+                "Jildau Bouwman",
+                "Anthony J. Brookes",
+                "Tim Clark",
+                "Mercè Crosas",
+                "Ingrid Dillo",
+                "Olivier Dumon",
+                "Scott Edmunds",
+                "Chris T. Evelo",
+                "Richard Finkers",
+                "Alejandra Gonzalez-Beltran",
+                "Alasdair J.G. Gray",
+                "Paul Groth",
+                "Carole Goble",
+                "Jeffrey S. Grethe",
+                "Jaap Heringa",
+                "Peter A.C ’t Hoen",
+                "Rob Hooft",
+                "Tobias Kuhn",
+                "Ruben Kok",
+                "Joost Kok",
+                "Scott J. Lusher",
+                "Maryann E. Martone",
+                "Albert Mons",
+                "Abel L. Packer",
+                "Bengt Persson",
+                "Philippe Rocca-Serra",
+                "Marco Roos",
+                "Rene van Schaik",
+                "Susanna-Assunta Sansone",
+                "Erik Schultes",
+                "Thierry Sengstag",
+                "Ted Slater",
+                "George Strawn",
+                "Morris A. Swertz",
+                "Mark Thompson",
+                "Johan van der Lei",
+                "Erik van Mulligen",
+                "Jan Velterop",
+                "Andra Waagmeester",
+                "Peter Wittenburg",
+                "Katherine Wolstencroft",
+                "Jun Zhao",
+                "Barend Mons"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2016",
+                  "month": "03",
+                  "day": "15"
+                },
+                {
+                  "type": "collection",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "d51a292a4e6a1e2cb5b491826402e0cc99ca054ea668928c9dc333aec621d9fc",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 6.908439097821047
+            }
+          ],
+          "gaps": [],
+          "findings": [],
+          "iterations": 2,
+          "modelRequests": 2,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 2135,
+          "tokensReserved": 12780,
+          "reservedUsd": 0.01446,
+          "estimatedUsd": 0.00215625,
+          "terminationReason": "evidence_gap",
+          "answer": {
+            "status": "abstain",
+            "summary": "The requested facts are not fully established by the available evidence.",
+            "findings": [],
+            "limitations": [
+              "The requested facts are not fully established by the available evidence."
+            ]
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 1,
+            "modelRequests": 3,
+            "elapsedMs": 28313.260916,
+            "tokens": 87220,
+            "reservedUsd": 0.06554
+          },
+          "latencyMs": 1686.7403750000085
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.005084000003989786,
+            "question": "In PMC4792175, what do the four FAIR principles stand for?",
+            "strategy": "hybrid",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_science"
+            ],
+            "collections": [
+              "science"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "model_start",
+            "elapsedMs": 0.10287499999685679,
+            "kind": "plan",
+            "request": 1,
+            "inputSha256": "7fccc2b89283c2d3a56ec6e0a307992bb6dd2df8646809c95a02364bbe847829",
+            "maximumUsd": 0.0055875
+          },
+          {
+            "sequence": 3,
+            "type": "model_complete",
+            "elapsedMs": 1088.3060419999965,
+            "kind": "plan",
+            "latencyMs": 1088.2335829999938,
+            "requestId": "633bc8f4d7f1bfa4dcd01e63",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 570,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 105,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 675
+            },
+            "costUsd": 0.0009,
+            "output": {
+              "action": "research",
+              "summary": "Need source passage identifying the four FAIR principles in PMC4792175.",
+              "subgoals": [
+                "Find PMC4792175 text",
+                "Locate FAIR acronym definition",
+                "Verify exact wording"
+              ],
+              "gaps": [
+                "No source excerpt yet"
+              ],
+              "calls": [
+                {
+                  "tool": "search_all",
+                  "arguments": {
+                    "query": "PMC4792175 FAIR principles stand for Findable Accessible Interoperable Reusable exact wording",
+                    "widthPx": 0,
+                    "heightPx": 0,
+                    "ppi": 0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_decision",
+            "elapsedMs": 1088.3260420000006,
+            "action": "research",
+            "summary": "Need source passage identifying the four FAIR principles in PMC4792175.",
+            "subgoals": [
+              "Find PMC4792175 text",
+              "Locate FAIR acronym definition",
+              "Verify exact wording"
+            ],
+            "gaps": [
+              "No source excerpt yet"
+            ]
+          },
+          {
+            "sequence": 5,
+            "type": "tool_request",
+            "elapsedMs": 1088.369709000006,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "PMC4792175 FAIR principles stand for Findable Accessible Interoperable Reusable exact wording"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 6,
+            "type": "tool_result",
+            "elapsedMs": 1090.038750000007,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "PMC4792175 FAIR principles stand for Findable Accessible Interoperable Reusable exact wording"
+            },
+            "status": "completed",
+            "latencyMs": 1.660290999992867,
+            "evidenceIds": [
+              "PMC4792175#p009",
+              "PMC4792175#p004",
+              "PMC4792175#p027",
+              "PMC4792175#p001"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "PMC4792175#p009",
+                  "documentId": "PMC4792175",
+                  "collection": "science",
+                  "title": "The FAIR Guiding Principles for scientific data management and stewardship — Supporting discovery through good data management",
+                  "aliases": [
+                    "PMC4792175",
+                    "10.1038/sdata.2016.18",
+                    "Supporting discovery through good data management"
+                  ],
+                  "text": "With this goal in-mind, a workshop was held in Leiden, Netherlands, in 2014, named ‘Jointly Designing a Data Fairport’. This workshop brought together a wide group of academic and private stakeholders all of whom had an interest in overcoming data discovery and reuse obstacles. From the deliberations at the workshop the notion emerged that, through the definition of, and widespread support for, a minimal set of community-agreed guiding principles and practices, all stakeholders could more easily discover, access, appropriately integrate and re-use, and adequately cite, the vast quantities of information being generated by contemporary data-intensive science. The meeting concluded with a draft formulation of a set of foundational principles that were subsequently elaborated in greater detail—namely, that all research objects should be Findable, Accessible, Interoperable and Reusable (FAIR) both for machines and for people. These are now referred to as the FAIR Guiding Principles. Subsequently, a dedicated FAIR working group, established by several members of the FORCE11 community10 fine-tuned and improved the Principles. The results of these efforts are reported here.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+                  "section": "Supporting discovery through good data management",
+                  "sourceLocation": "body/sec[2]/p[8]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+                  "authors": [
+                    "Mark D. Wilkinson",
+                    "Michel Dumontier",
+                    "IJsbrand Jan Aalbersberg",
+                    "Gabrielle Appleton",
+                    "Myles Axton",
+                    "Arie Baak",
+                    "Niklas Blomberg",
+                    "Jan-Willem Boiten",
+                    "Luiz Bonino da Silva Santos",
+                    "Philip E. Bourne",
+                    "Jildau Bouwman",
+                    "Anthony J. Brookes",
+                    "Tim Clark",
+                    "Mercè Crosas",
+                    "Ingrid Dillo",
+                    "Olivier Dumon",
+                    "Scott Edmunds",
+                    "Chris T. Evelo",
+                    "Richard Finkers",
+                    "Alejandra Gonzalez-Beltran",
+                    "Alasdair J.G. Gray",
+                    "Paul Groth",
+                    "Carole Goble",
+                    "Jeffrey S. Grethe",
+                    "Jaap Heringa",
+                    "Peter A.C ’t Hoen",
+                    "Rob Hooft",
+                    "Tobias Kuhn",
+                    "Ruben Kok",
+                    "Joost Kok",
+                    "Scott J. Lusher",
+                    "Maryann E. Martone",
+                    "Albert Mons",
+                    "Abel L. Packer",
+                    "Bengt Persson",
+                    "Philippe Rocca-Serra",
+                    "Marco Roos",
+                    "Rene van Schaik",
+                    "Susanna-Assunta Sansone",
+                    "Erik Schultes",
+                    "Thierry Sengstag",
+                    "Ted Slater",
+                    "George Strawn",
+                    "Morris A. Swertz",
+                    "Mark Thompson",
+                    "Johan van der Lei",
+                    "Erik van Mulligen",
+                    "Jan Velterop",
+                    "Andra Waagmeester",
+                    "Peter Wittenburg",
+                    "Katherine Wolstencroft",
+                    "Jun Zhao",
+                    "Barend Mons"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2016",
+                      "month": "03",
+                      "day": "15"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2016",
+                      "month": "",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "110e3c781a1be0ccaf07eb969decc8663b0b8f8aa91f7ca90d683543322cd34b",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 18.012547483765406
+                },
+                {
+                  "passageId": "PMC4792175#p004",
+                  "documentId": "PMC4792175",
+                  "collection": "science",
+                  "title": "The FAIR Guiding Principles for scientific data management and stewardship — Supporting discovery through good data management",
+                  "aliases": [
+                    "PMC4792175",
+                    "10.1038/sdata.2016.18",
+                    "Supporting discovery through good data management"
+                  ],
+                  "text": "There are numerous and diverse stakeholders who stand to benefit from overcoming these obstacles: researchers wanting to share, get credit, and reuse each other’s data and interpretations; professional data publishers offering their services; software and tool-builders providing data analysis and processing services such as reusable workflows; funding agencies (private and public) increasingly concerned with long-term data stewardship; and a data science community mining, integrating and analysing new and existing data to advance discovery. To facilitate the reading of this manuscript by these diverse stakeholders, we provide definitions for common abbreviations in Box 1. Humans, however, are not the only critical stakeholders in the milieu of scientific data. Similar problems are encountered by the applications and computational agents that we task to undertake data retrieval and analysis on our behalf. These ‘computational stakeholders’ are increasingly relevant, and demand as much, or more, attention as their importance grows.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+                  "section": "Supporting discovery through good data management",
+                  "sourceLocation": "body/sec[2]/p[3]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+                  "authors": [
+                    "Mark D. Wilkinson",
+                    "Michel Dumontier",
+                    "IJsbrand Jan Aalbersberg",
+                    "Gabrielle Appleton",
+                    "Myles Axton",
+                    "Arie Baak",
+                    "Niklas Blomberg",
+                    "Jan-Willem Boiten",
+                    "Luiz Bonino da Silva Santos",
+                    "Philip E. Bourne",
+                    "Jildau Bouwman",
+                    "Anthony J. Brookes",
+                    "Tim Clark",
+                    "Mercè Crosas",
+                    "Ingrid Dillo",
+                    "Olivier Dumon",
+                    "Scott Edmunds",
+                    "Chris T. Evelo",
+                    "Richard Finkers",
+                    "Alejandra Gonzalez-Beltran",
+                    "Alasdair J.G. Gray",
+                    "Paul Groth",
+                    "Carole Goble",
+                    "Jeffrey S. Grethe",
+                    "Jaap Heringa",
+                    "Peter A.C ’t Hoen",
+                    "Rob Hooft",
+                    "Tobias Kuhn",
+                    "Ruben Kok",
+                    "Joost Kok",
+                    "Scott J. Lusher",
+                    "Maryann E. Martone",
+                    "Albert Mons",
+                    "Abel L. Packer",
+                    "Bengt Persson",
+                    "Philippe Rocca-Serra",
+                    "Marco Roos",
+                    "Rene van Schaik",
+                    "Susanna-Assunta Sansone",
+                    "Erik Schultes",
+                    "Thierry Sengstag",
+                    "Ted Slater",
+                    "George Strawn",
+                    "Morris A. Swertz",
+                    "Mark Thompson",
+                    "Johan van der Lei",
+                    "Erik van Mulligen",
+                    "Jan Velterop",
+                    "Andra Waagmeester",
+                    "Peter Wittenburg",
+                    "Katherine Wolstencroft",
+                    "Jun Zhao",
+                    "Barend Mons"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2016",
+                      "month": "03",
+                      "day": "15"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2016",
+                      "month": "",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": true,
+                    "originalParagraphSha256": "e8cbd5c6d1c70ea3241391b2f981686cdf59dc13d10836ba6f11615d7dd9196e",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 10.718321795654768
+                },
+                {
+                  "passageId": "PMC4792175#p027",
+                  "documentId": "PMC4792175",
+                  "collection": "science",
+                  "title": "The FAIR Guiding Principles for scientific data management and stewardship — Additional Information",
+                  "aliases": [
+                    "PMC4792175",
+                    "10.1038/sdata.2016.18",
+                    "Additional Information"
+                  ],
+                  "text": "How to cite this article: Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3:160018 doi: 10.1038/sdata.2016.18 (2016).",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+                  "section": "Additional Information",
+                  "sourceLocation": "body/sec[8]/p[1]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+                  "authors": [
+                    "Mark D. Wilkinson",
+                    "Michel Dumontier",
+                    "IJsbrand Jan Aalbersberg",
+                    "Gabrielle Appleton",
+                    "Myles Axton",
+                    "Arie Baak",
+                    "Niklas Blomberg",
+                    "Jan-Willem Boiten",
+                    "Luiz Bonino da Silva Santos",
+                    "Philip E. Bourne",
+                    "Jildau Bouwman",
+                    "Anthony J. Brookes",
+                    "Tim Clark",
+                    "Mercè Crosas",
+                    "Ingrid Dillo",
+                    "Olivier Dumon",
+                    "Scott Edmunds",
+                    "Chris T. Evelo",
+                    "Richard Finkers",
+                    "Alejandra Gonzalez-Beltran",
+                    "Alasdair J.G. Gray",
+                    "Paul Groth",
+                    "Carole Goble",
+                    "Jeffrey S. Grethe",
+                    "Jaap Heringa",
+                    "Peter A.C ’t Hoen",
+                    "Rob Hooft",
+                    "Tobias Kuhn",
+                    "Ruben Kok",
+                    "Joost Kok",
+                    "Scott J. Lusher",
+                    "Maryann E. Martone",
+                    "Albert Mons",
+                    "Abel L. Packer",
+                    "Bengt Persson",
+                    "Philippe Rocca-Serra",
+                    "Marco Roos",
+                    "Rene van Schaik",
+                    "Susanna-Assunta Sansone",
+                    "Erik Schultes",
+                    "Thierry Sengstag",
+                    "Ted Slater",
+                    "George Strawn",
+                    "Morris A. Swertz",
+                    "Mark Thompson",
+                    "Johan van der Lei",
+                    "Erik van Mulligen",
+                    "Jan Velterop",
+                    "Andra Waagmeester",
+                    "Peter Wittenburg",
+                    "Katherine Wolstencroft",
+                    "Jun Zhao",
+                    "Barend Mons"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2016",
+                      "month": "03",
+                      "day": "15"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2016",
+                      "month": "",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "b9a5fe623b28ca816f0f34d008a4dbb9861fc861eda28493b8521c997f3511df",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 7.0046267922997565
+                },
+                {
+                  "passageId": "PMC4792175#p001",
+                  "documentId": "PMC4792175",
+                  "collection": "science",
+                  "title": "The FAIR Guiding Principles for scientific data management and stewardship — abstract",
+                  "aliases": [
+                    "PMC4792175",
+                    "10.1038/sdata.2016.18",
+                    "abstract"
+                  ],
+                  "text": "There is an urgent need to improve the infrastructure supporting the reuse of scholarly data. A diverse set of stakeholders—representing academia, industry, funding agencies, and scholarly publishers—have come together to design and jointly endorse a concise and measureable set of principles that we refer to as the FAIR Data Principles. The intent is that these may act as a guideline for those wishing to enhance the reusability of their data holdings. Distinct from peer initiatives that focus on the human scholar, the FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals. This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4792175/",
+                  "section": "abstract",
+                  "sourceLocation": "abstract/p[1]",
+                  "evidenceType": "abstract",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0",
+                  "authors": [
+                    "Mark D. Wilkinson",
+                    "Michel Dumontier",
+                    "IJsbrand Jan Aalbersberg",
+                    "Gabrielle Appleton",
+                    "Myles Axton",
+                    "Arie Baak",
+                    "Niklas Blomberg",
+                    "Jan-Willem Boiten",
+                    "Luiz Bonino da Silva Santos",
+                    "Philip E. Bourne",
+                    "Jildau Bouwman",
+                    "Anthony J. Brookes",
+                    "Tim Clark",
+                    "Mercè Crosas",
+                    "Ingrid Dillo",
+                    "Olivier Dumon",
+                    "Scott Edmunds",
+                    "Chris T. Evelo",
+                    "Richard Finkers",
+                    "Alejandra Gonzalez-Beltran",
+                    "Alasdair J.G. Gray",
+                    "Paul Groth",
+                    "Carole Goble",
+                    "Jeffrey S. Grethe",
+                    "Jaap Heringa",
+                    "Peter A.C ’t Hoen",
+                    "Rob Hooft",
+                    "Tobias Kuhn",
+                    "Ruben Kok",
+                    "Joost Kok",
+                    "Scott J. Lusher",
+                    "Maryann E. Martone",
+                    "Albert Mons",
+                    "Abel L. Packer",
+                    "Bengt Persson",
+                    "Philippe Rocca-Serra",
+                    "Marco Roos",
+                    "Rene van Schaik",
+                    "Susanna-Assunta Sansone",
+                    "Erik Schultes",
+                    "Thierry Sengstag",
+                    "Ted Slater",
+                    "George Strawn",
+                    "Morris A. Swertz",
+                    "Mark Thompson",
+                    "Johan van der Lei",
+                    "Erik van Mulligen",
+                    "Jan Velterop",
+                    "Andra Waagmeester",
+                    "Peter Wittenburg",
+                    "Katherine Wolstencroft",
+                    "Jun Zhao",
+                    "Barend Mons"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2016",
+                      "month": "03",
+                      "day": "15"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2016",
+                      "month": "",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "d51a292a4e6a1e2cb5b491826402e0cc99ca054ea668928c9dc333aec621d9fc",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 6.908439097821047
+                }
+              ],
+              "totalMatches": 29
+            }
+          },
+          {
+            "sequence": 7,
+            "type": "model_start",
+            "elapsedMs": 1090.2963339999988,
+            "kind": "plan",
+            "request": 2,
+            "inputSha256": "8a8f50242d5b00863f87105c944333bccffbe8ebfa83a24fd9c773c07d96eec6",
+            "maximumUsd": 0.0088725
+          },
+          {
+            "sequence": 8,
+            "type": "model_complete",
+            "elapsedMs": 1686.6459590000013,
+            "kind": "plan",
+            "latencyMs": 596.4175000000105,
+            "requestId": "9e19f50503128ccf7ac81ffd",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1417,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 43,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1460
+            },
+            "costUsd": 0.00125625,
+            "output": {
+              "action": "answer",
+              "summary": "FAIR stands for Findable, Accessible, Interoperable, Reusable.",
+              "subgoals": [],
+              "gaps": [],
+              "calls": []
+            }
+          },
+          {
+            "sequence": 9,
+            "type": "model_decision",
+            "elapsedMs": 1686.660167000009,
+            "action": "answer",
+            "summary": "FAIR stands for Findable, Accessible, Interoperable, Reusable.",
+            "subgoals": [],
+            "gaps": []
+          },
+          {
+            "sequence": 10,
+            "type": "sufficiency_check",
+            "elapsedMs": 1686.724125000008,
+            "passed": false,
+            "heuristicGaps": [
+              "Missing evidence mentioning PMC4792175"
+            ],
+            "modelGaps": [],
+            "semanticProof": false
+          },
+          {
+            "sequence": 11,
+            "type": "termination",
+            "elapsedMs": 1686.741584000003,
+            "reason": "evidence_gap",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 1,
+              "modelRequests": 3,
+              "elapsedMs": 28313.260916,
+              "tokens": 87220,
+              "reservedUsd": 0.06554
+            },
+            "answer": {
+              "status": "abstain",
+              "summary": "The requested facts are not fully established by the available evidence.",
+              "findings": [],
+              "limitations": [
+                "The requested facts are not fully established by the available evidence."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "run": "dev-reviewed-v2",
+      "questionId": "project-conflict-2",
+      "strategy": "rag",
+      "result": {
+        "state": {
+          "question": "Do the two Cedar R1 policies agree on the accountable owner and the shadow duration?",
+          "strategy": "rag",
+          "consumer": "research",
+          "plan": [],
+          "toolsCalled": [
+            {
+              "step": 1,
+              "tool": "search_all",
+              "arguments": {
+                "query": "Do the two Cedar R1 policies agree on the accountable owner and the shadow duration?"
+              },
+              "status": "completed",
+              "latencyMs": 3.6853750000009313,
+              "evidenceIds": [
+                "project-cedar#policy-b",
+                "project-cedar#policy-a",
+                "project-cedar#brief",
+                "PMC5480810#p038"
+              ]
+            }
+          ],
+          "evidence": [
+            {
+              "passageId": "project-cedar#policy-b",
+              "documentId": "project-cedar-policy-b",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy B",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+              "retrievalScore": 34.718326786386704
+            },
+            {
+              "passageId": "project-cedar#policy-a",
+              "documentId": "project-cedar-policy-a",
+              "collection": "project",
+              "title": "Synthetic Cedar release policy A",
+              "aliases": [
+                "Cedar",
+                "shadow evaluation",
+                "soak"
+              ],
+              "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+              "retrievalScore": 34.38572804837965
+            },
+            {
+              "passageId": "project-cedar#brief",
+              "documentId": "project-cedar",
+              "collection": "project",
+              "title": "Synthetic Project Cedar research brief",
+              "aliases": [
+                "Cedar",
+                "notebook reproducibility",
+                "follow-up"
+              ],
+              "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+              "retrievalScore": 6.917163481965984
+            },
+            {
+              "passageId": "PMC5480810#p038",
+              "documentId": "PMC5480810",
+              "collection": "science",
+              "title": "Good enough practices in scientific computing — The first rule is…",
+              "aliases": [
+                "PMC5480810",
+                "10.1371/journal.pcbi.1005510",
+                "The first rule is…"
+              ],
+              "text": "The workflow you choose is less important than having all authors agree on the workflow before writing starts. Make sure to also agree on a single method to provide feedback, be it an email thread or mailing list, an issue tracker (like the ones provided by GitHub and Bitbucket), or some sort of shared online to-do list.",
+              "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480810/",
+              "section": "The first rule is…",
+              "sourceLocation": "body/sec[22]/p[1]",
+              "evidenceType": "full_text",
+              "license": "CC-BY (version as linked; unspecified when absent)",
+              "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+              "authors": [
+                "Greg Wilson",
+                "Jennifer Bryan",
+                "Karen Cranston",
+                "Justin Kitzes",
+                "Lex Nederbragt",
+                "Tracy K. Teal",
+                "Francis Ouellette"
+              ],
+              "publicationDates": [
+                {
+                  "type": "epub",
+                  "year": "2017",
+                  "month": "6",
+                  "day": "22"
+                },
+                {
+                  "type": "collection",
+                  "year": "2017",
+                  "month": "6",
+                  "day": ""
+                }
+              ],
+              "extraction": {
+                "whitespaceNormalized": true,
+                "excerpted": false,
+                "originalParagraphSha256": "52bd6614e3a317dbd1d2d094936eeb058ad5f2d75882af8918c263c98ffb8e8e",
+                "figuresAndTablesExcluded": true
+              },
+              "retrievalScore": 6.273365426458495
+            }
+          ],
+          "gaps": [],
+          "findings": [
+            {
+              "text": "Policy B names the accountable owner as the engine lead and sets shadow evaluation to 72 hours before canary.",
+              "citations": [
+                {
+                  "passageId": "project-cedar#policy-b",
+                  "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead."
+                }
+              ]
+            },
+            {
+              "text": "Policy A names the accountable owner as the engine lead and sets shadow evaluation to 48 hours before canary.",
+              "citations": [
+                {
+                  "passageId": "project-cedar#policy-a",
+                  "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead."
+                }
+              ]
+            }
+          ],
+          "iterations": 1,
+          "modelRequests": 1,
+          "toolCalls": 1,
+          "retries": 0,
+          "tokens": 1346,
+          "tokensReserved": 6880,
+          "reservedUsd": 0.0075975,
+          "estimatedUsd": 0.001947,
+          "terminationReason": "conflicting_evidence",
+          "answer": {
+            "status": "conflict",
+            "summary": "The two Cedar R1 policies agree on the accountable owner, but they disagree on the shadow duration. One policy says the accountable owner is the engine lead and the shadow evaluation runs for 72 hours; the other says the accountable owner is the engine lead and the shadow evaluation runs for 48 hours.",
+            "findings": [
+              {
+                "text": "Policy B names the accountable owner as the engine lead and sets shadow evaluation to 72 hours before canary.",
+                "citations": [
+                  {
+                    "passageId": "project-cedar#policy-b",
+                    "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead."
+                  }
+                ]
+              },
+              {
+                "text": "Policy A names the accountable owner as the engine lead and sets shadow evaluation to 48 hours before canary.",
+                "citations": [
+                  {
+                    "passageId": "project-cedar#policy-a",
+                    "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead."
+                  }
+                ]
+              }
+            ],
+            "limitations": []
+          },
+          "remaining": {
+            "toolCalls": 5,
+            "iterations": 2,
+            "modelRequests": 4,
+            "elapsedMs": 28292.593957999954,
+            "tokens": 93120,
+            "reservedUsd": 0.07240250000000001
+          },
+          "latencyMs": 1707.4078750000335
+        },
+        "trace": [
+          {
+            "sequence": 1,
+            "type": "start",
+            "elapsedMs": 0.00504200003342703,
+            "question": "Do the two Cedar R1 policies agree on the accountable owner and the shadow duration?",
+            "strategy": "rag",
+            "limits": {
+              "maxToolCalls": 6,
+              "maxIterations": 3,
+              "maxModelRequests": 5,
+              "maxElapsedMs": 30000,
+              "toolTimeoutMs": 1500,
+              "maxRetries": 1,
+              "maxTokens": 100000,
+              "maxReservedUsd": 0.08,
+              "maxEvidence": 12
+            },
+            "permissions": [
+              "search_all",
+              "search_studio",
+              "search_science",
+              "search_project",
+              "calculate"
+            ],
+            "collections": [
+              "studio",
+              "science",
+              "project"
+            ],
+            "verification": "off"
+          },
+          {
+            "sequence": 2,
+            "type": "tool_request",
+            "elapsedMs": 0.04779199999757111,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Do the two Cedar R1 policies agree on the accountable owner and the shadow duration?"
+            },
+            "status": "started"
+          },
+          {
+            "sequence": 3,
+            "type": "tool_result",
+            "elapsedMs": 3.747458000027109,
+            "step": 1,
+            "tool": "search_all",
+            "arguments": {
+              "query": "Do the two Cedar R1 policies agree on the accountable owner and the shadow duration?"
+            },
+            "status": "completed",
+            "latencyMs": 3.6853750000009313,
+            "evidenceIds": [
+              "project-cedar#policy-b",
+              "project-cedar#policy-a",
+              "project-cedar#brief",
+              "PMC5480810#p038"
+            ],
+            "output": {
+              "passages": [
+                {
+                  "passageId": "project-cedar#policy-b",
+                  "documentId": "project-cedar-policy-b",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy B",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A.",
+                  "retrievalScore": 34.718326786386704
+                },
+                {
+                  "passageId": "project-cedar#policy-a",
+                  "documentId": "project-cedar-policy-a",
+                  "collection": "project",
+                  "title": "Synthetic Cedar release policy A",
+                  "aliases": [
+                    "Cedar",
+                    "shadow evaluation",
+                    "soak"
+                  ],
+                  "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead.",
+                  "retrievalScore": 34.38572804837965
+                },
+                {
+                  "passageId": "project-cedar#brief",
+                  "documentId": "project-cedar",
+                  "collection": "project",
+                  "title": "Synthetic Project Cedar research brief",
+                  "aliases": [
+                    "Cedar",
+                    "notebook reproducibility",
+                    "follow-up"
+                  ],
+                  "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations.",
+                  "retrievalScore": 6.917163481965984
+                },
+                {
+                  "passageId": "PMC5480810#p038",
+                  "documentId": "PMC5480810",
+                  "collection": "science",
+                  "title": "Good enough practices in scientific computing — The first rule is…",
+                  "aliases": [
+                    "PMC5480810",
+                    "10.1371/journal.pcbi.1005510",
+                    "The first rule is…"
+                  ],
+                  "text": "The workflow you choose is less important than having all authors agree on the workflow before writing starts. Make sure to also agree on a single method to provide feedback, be it an email thread or mailing list, an issue tracker (like the ones provided by GitHub and Bitbucket), or some sort of shared online to-do list.",
+                  "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480810/",
+                  "section": "The first rule is…",
+                  "sourceLocation": "body/sec[22]/p[1]",
+                  "evidenceType": "full_text",
+                  "license": "CC-BY (version as linked; unspecified when absent)",
+                  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+                  "authors": [
+                    "Greg Wilson",
+                    "Jennifer Bryan",
+                    "Karen Cranston",
+                    "Justin Kitzes",
+                    "Lex Nederbragt",
+                    "Tracy K. Teal",
+                    "Francis Ouellette"
+                  ],
+                  "publicationDates": [
+                    {
+                      "type": "epub",
+                      "year": "2017",
+                      "month": "6",
+                      "day": "22"
+                    },
+                    {
+                      "type": "collection",
+                      "year": "2017",
+                      "month": "6",
+                      "day": ""
+                    }
+                  ],
+                  "extraction": {
+                    "whitespaceNormalized": true,
+                    "excerpted": false,
+                    "originalParagraphSha256": "52bd6614e3a317dbd1d2d094936eeb058ad5f2d75882af8918c263c98ffb8e8e",
+                    "figuresAndTablesExcluded": true
+                  },
+                  "retrievalScore": 6.273365426458495
+                }
+              ],
+              "totalMatches": 13
+            }
+          },
+          {
+            "sequence": 4,
+            "type": "model_start",
+            "elapsedMs": 4.018458000035025,
+            "kind": "answer",
+            "request": 1,
+            "inputSha256": "562356775ebaafa744119497393fbbf1dbfd22d5ac857773f84c87f3e21311d7",
+            "maximumUsd": 0.0075975
+          },
+          {
+            "sequence": 5,
+            "type": "model_complete",
+            "elapsedMs": 1707.354708000028,
+            "kind": "answer",
+            "latencyMs": 1703.4167499999749,
+            "requestId": "f703bdbd599833a29d546947",
+            "model": "gpt-5.4-mini-2026-03-17",
+            "usage": {
+              "input_tokens": 1096,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 250,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 1346
+            },
+            "costUsd": 0.001947,
+            "output": {
+              "status": "conflict",
+              "summary": "The two Cedar R1 policies agree on the accountable owner, but they disagree on the shadow duration. One policy says the accountable owner is the engine lead and the shadow evaluation runs for 72 hours; the other says the accountable owner is the engine lead and the shadow evaluation runs for 48 hours.",
+              "findings": [
+                {
+                  "text": "Policy B names the accountable owner as the engine lead and sets shadow evaluation to 72 hours before canary.",
+                  "citations": [
+                    {
+                      "passageId": "project-cedar#policy-b",
+                      "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead."
+                    }
+                  ]
+                },
+                {
+                  "text": "Policy A names the accountable owner as the engine lead and sets shadow evaluation to 48 hours before canary.",
+                  "citations": [
+                    {
+                      "passageId": "project-cedar#policy-a",
+                      "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead."
+                    }
+                  ]
+                }
+              ],
+              "limitations": []
+            }
+          },
+          {
+            "sequence": 6,
+            "type": "citation_validation",
+            "elapsedMs": 1707.4018330000108,
+            "valid": true,
+            "errors": [],
+            "semanticSupport": "not_assessed"
+          },
+          {
+            "sequence": 7,
+            "type": "termination",
+            "elapsedMs": 1707.409083000035,
+            "reason": "conflicting_evidence",
+            "remaining": {
+              "toolCalls": 5,
+              "iterations": 2,
+              "modelRequests": 4,
+              "elapsedMs": 28292.593957999954,
+              "tokens": 93120,
+              "reservedUsd": 0.07240250000000001
+            },
+            "answer": {
+              "status": "conflict",
+              "summary": "The two Cedar R1 policies agree on the accountable owner, but they disagree on the shadow duration. One policy says the accountable owner is the engine lead and the shadow evaluation runs for 72 hours; the other says the accountable owner is the engine lead and the shadow evaluation runs for 48 hours.",
+              "findings": [
+                {
+                  "text": "Policy B names the accountable owner as the engine lead and sets shadow evaluation to 72 hours before canary.",
+                  "citations": [
+                    {
+                      "passageId": "project-cedar#policy-b",
+                      "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead."
+                    }
+                  ]
+                },
+                {
+                  "text": "Policy A names the accountable owner as the engine lead and sets shadow evaluation to 48 hours before canary.",
+                  "citations": [
+                    {
+                      "passageId": "project-cedar#policy-a",
+                      "excerpt": "For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead."
+                    }
+                  ]
+                }
+              ],
+              "limitations": []
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

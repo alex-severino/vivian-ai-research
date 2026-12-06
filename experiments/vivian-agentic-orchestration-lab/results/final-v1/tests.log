@@ -1,0 +1,164 @@
+(node:22286) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/studio/hybrid-search.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ all four strategies run through the common engine and retain valid provenance (11.8425ms)
+✔ empty retrieval has an explicit bounded abstention (8.200416ms)
+✔ malformed model output never reaches a tool (3.047292ms)
+✔ duplicates are normalized and prevented inside a concurrent batch and across rounds (1.912542ms)
+✔ invalid arguments, disallowed access and unknown tools are rejected without execution (0.628ms)
+✔ calculator refuses model-invented dimensions and accepts explicit dimensions only (0.664833ms)
+✔ independent tools start concurrently and results merge in request order (16.814416ms)
+✔ one timed-out tool does not discard successful independent results (7.10375ms)
+✔ global deadline stops a stalled model and preserves the trace (6.725291ms)
+✔ tool, iteration and model ceilings are checked before execution (0.3645ms)
+✔ monetary and token reservations prevent an over-budget model request (0.170708ms)
+✔ one transient retry remains inside the model request ceiling (0.358416ms)
+✔ invalid citation falls back without generating replacement facts (0.163042ms)
+✔ conflicting evidence can be retained with both references (0.182125ms)
+✔ flagging preserves the original answer; abstention is explicit; neither removes sentences (0.366708ms)
+✔ hybrid distinguishes unspecified referents and application evidence-gap checks (0.144459ms)
+✔ metric denominators and literal judge checks are independently calculable (0.383708ms)
+✔ held-out gate blocks provisional references and family leakage (0.235292ms)
+✔ a stop decision with requested calls executes those calls before answering (0.184667ms)
+✔ failed model completions retain their observed usage and consumed reservation (0.126542ms)
+✔ a tool cannot return another consumers forbidden source collection (0.095625ms)
+✔ valid citation syntax can coexist with an unsupported price; configurable audit flags it (0.152125ms)
+✔ three-class metrics have hand-calculable precision, recall, F1 and confusion (0.769334ms)
+✔ empty metrics and errors never count as semantic support (0.235ms)
+✔ citation checks validate provenance and fields, not semantic truth (3.845ms)
+✔ source-fact families and held-out gates are enforced (7.046166ms)
+✔ atomic alignment and conservative removal prevent replacement-fact invention (16.959583ms)
+✔ NLI transport IDs cannot overwrite stable identities; original rows are preserved (4.208125ms)
+(node:22288) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/embedding.server.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ threshold replay exposes false acceptance versus false refusal trade-off (0.559708ms)
+✔ replay uses the original score type and handles no retrieved evidence (0.174583ms)
+(node:22289) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/embedding.server.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pending human grades cannot pass approval or held-out validation (26.058292ms)
+✔ resolved revision preserves human corrections, subsequent restorations and exact approved-addition scope (9.254834ms)
+✔ frozen evaluation rejects changed labels, source, thresholds, strategy selection and unauthorised budgets (21.737833ms)
+(node:22290) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/embedding.server.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ manually calculable graded ranking at k=3 (0.534334ms)
+✔ perfect, missed, short, empty rankings and duplicate protection (0.478291ms)
+✔ no relevant passages means undefined recall/MRR/nDCG, not a successful query (0.274125ms)
+✔ nearest rank p50/p95 and empty distributions (0.079125ms)
+✔ snapshot integrity and dataset partition/review gates (15.786208ms)
+✔ canonical fusion admits lexical-only passages (0.172625ms)
+✔ lab production hybrid is identical to the actual production function (14.428417ms)
+✔ rewrites preserve numbers and identifiers or fall back; paid calls opt in (2.277083ms)
+✔ canonical lexical-only candidates retain cosine separately from BM25 (8.387083ms)
+(node:22291) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/embedding.server.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ the vector snapshot covers every unique Academy passage and attributable source (38.956875ms)
+✔ the search fails closed if a source passage changes without regenerating the index (0.3685ms)
+(node:22292) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/search.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ every Getty result has a unique concept, passage, and citable source (1.577208ms)
+✔ ranks the verified concept first for: What is Impressionism? (13.798375ms)
+✔ ranks the verified concept first for: What is Cubism? (0.250209ms)
+✔ ranks the verified concept first for: What is chiaroscuro? (0.145375ms)
+✔ ranks the verified concept first for: chiaroscuro drawings (0.377542ms)
+✔ ranks the verified concept first for: Which painting technique uses thick opaque paint? (0.280959ms)
+✔ ranks the verified concept first for: painting with tiny dots of unmixed pigment (0.274708ms)
+✔ ranks the verified concept first for: still life (0.533ms)
+✔ ranks the verified concept first for: wood engraving (0.154291ms)
+✔ empty or unrelated queries return no evidence (0.5345ms)
+✔ finds separately sourced movements and museum examples with stable ordering (6.341167ms)
+(node:22293) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/museum.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ every Getty term is filed under a kind, and museum summaries under The Met (1.483166ms)
+✔ titles read as readers search for them (0.653416ms)
+✔ topics show gallery works that belong to them (0.638792ms)
+✔ shelves lead with pictures and the index is alphabetical (0.185875ms)
+(node:22294) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/club/favorites.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ saved works are stored newest first and removed by starring again (0.713042ms)
+✔ subscribing survives the React Native window, which has no DOM events (0.092292ms)
+✔ stored favorites ignore anything that is not a list of ids (0.104417ms)
+(node:22295) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/club/discoveries.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ the gallery is a static public-domain set from both museums (2.386917ms)
+✔ persona discovery is still three picks and a Joker (0.500125ms)
+✔ unverified bundled catalogue images are gone (0.587333ms)
+✔ gallery search ranks title, artist, date, style and description (11.445167ms)
+(node:22296) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/club/journey.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ the journey asks four multiple-choice questions with real gallery works (1.260084ms)
+✔ consistent answers lead to each persona (0.225083ms)
+✔ a tie goes to the reason the visitor gave first (0.104ms)
+✔ the journey is complete only when every question has a valid answer (0.083041ms)
+(node:22297) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/club/mark-colour.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ the save mark is violet on light grounds and pink on dark ones (0.540125ms)
+✔ every gallery work gets a brand colour that stands clear of its ground (1.068834ms)
+✔ the halo is white behind violet and ink behind pink (0.095625ms)
+(node:22298) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/vivian/print-size.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ maximum print size at the 300 PPI target (11.744167ms)
+✔ effective PPI and nearest-pixel rounding for a print plan (0.226042ms)
+✔ a print size given in the other orientation is turned to match the image (0.091375ms)
+✔ rejects fractional pixels, out-of-range targets and half-specified print sizes (0.20725ms)
+(node:22299) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/academy/embedding.server.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ studio passages carry stable IDs, provenance, category and version (1.087083ms)
+✔ ingestion removed calls to action, credits and interactive widget text (0.350125ms)
+✔ every category the evaluation relies on has at least one passage (0.374333ms)
+✔ hybrid ranking drops the brand from semantic queries and lifts exact-term matches (3.19975ms)
+✔ strong exact-term matches are admitted below the semantic cutoff, and nothing else is (1.76725ms)
+✔ the studio vector snapshot covers every passage and fails closed when stale (30.453417ms)
+(node:22300) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<original-app-checkout>/src/features/club/gallery-search.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to <original-app-checkout>/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ Vivian selects the Academy tool, receives passages and returns verified citations (13.595167ms)
+✔ Vivian can skip tools for general art and off-topic questions (0.581416ms)
+✔ Vivian rejects unknown refs, invalid sentence numbers and mislabelled support after one repair (3.659208ms)
+✔ a reply that fails validation is repaired once with the error and no tools (0.62225ms)
+✔ Vivian orchestrates parallel and follow-up searches across both collections (6.246792ms)
+✔ Vivian blocks duplicate calls, unknown tools and invalid arguments without running them (0.62275ms)
+✔ Vivian stops calling tools when the tool budget is spent and answers from the evidence (0.464166ms)
+✔ Vivian bounds model calls even when every round asks for a new search (0.3555ms)
+✔ Vivian delegates print arithmetic to the calculator and can cite its result (3.422042ms)
+✔ Vivian offers no calculator unless one is injected (0.264792ms)
+✔ Vivian turns a deadline into a timeout and records the termination (31.311542ms)
+✔ Vivian sums token usage and estimates cost for priced models only (0.66175ms)
+✔ evaluation arms send identical requests except for tool choice (0.359833ms)
+✔ Vivian cites a gallery work through a short handle (0.666667ms)
+✔ instructions hide internal sources and keep studio questions in scope (0.041458ms)
+✔ production instructions keep the grounding, status and approval rules (0.036417ms)
+✔ rejects malformed or oversized conversation history (0.069625ms)
+ℹ tests 100
+ℹ suites 0
+ℹ pass 100
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 297.682208

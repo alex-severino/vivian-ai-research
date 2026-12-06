@@ -1,0 +1,26 @@
+{
+  "requestId": "200bf6ebd59df8e35f3fa695",
+  "responseId": "resp_0e101a99bcd832d8016b14865bb52887d2b58bfbe2421c3718",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1138,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 160,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1298
+  },
+  "costUsd": 0.0015735,
+  "maximumUsd": 0.0080685,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"fair-1-r1\",\"met\":true,\"answerQuote\":\"The four FAIR principles stand for Findability, Accessibility, Interoperability, and Reusability.\",\"evidenceQuotes\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"This article describes four foundational principles—Findability, Accessibility, Interoperability, and Reusability—\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding exactly matches the retrieved passage naming the four principles.\"}],\"summary\":\"The answer is fully supported by PMC4792175#p003, which explicitly states the four foundational principles are Findability, Accessibility, Interoperability, and Reusability.\"}",
+  "incompleteDetails": null
+}

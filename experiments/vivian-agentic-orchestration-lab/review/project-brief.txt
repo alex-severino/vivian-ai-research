@@ -1,0 +1,413 @@
+# Project 3 — Vivian Agentic Research Lab
+
+## Context
+
+This is the third controlled AI product experiment. [Private interview context redacted.]
+
+The experiment must demonstrate architectural judgment, controlled evaluation, extensibility, production migration thinking and evidence-based product decision-making.
+
+It is not intended to recreate LeapSpace or claim enterprise-scale validation.
+
+The first two experiments are complete:
+
+- Retrieval Lab: `experiment/vivian-retrieval-lab`, commit `64e41d29151aff1e9fecb5621a3ae1395ca9e4d0`.
+- Claim Verification Lab: `experiment/vivian-claim-verification-lab`, commit `69291aa461f94582e33a5945fe1b22ced6430576`.
+
+Read both final reports, architecture documents, benchmark configurations and interview case studies before implementation.
+
+## 1. Repository and isolation
+
+Repository: `alex-severino/gicleeclub-app`.
+
+Create:
+
+`experiment/vivian-agentic-orchestration-lab`
+
+Base the new branch on the completed claim verification experiment after confirming repository state.
+
+Use:
+
+`experiments/vivian-agentic-orchestration-lab/`
+
+Requirements:
+
+- Preserve production Vivian.
+- Preserve main and previous experimental branches.
+- Do not merge or deploy.
+- Disable automatic Vercel deployments for the new experiment branch.
+- Do not create a separate repository or production application.
+- Exclude credentials, local environments, model weights, private fixtures and sensitive data from Git.
+- Reuse existing components where practical without changing their historical experimental results.
+
+## 2. Primary research question
+
+Under what circumstances does iterative agentic research provide sufficient quality improvement over ordinary RAG to justify additional complexity, latency and inference cost?
+
+Secondary questions:
+
+- When is a deterministic workflow preferable to model-driven orchestration?
+- Can hybrid orchestration preserve flexibility while limiting failure modes?
+- How should an engine support multiple tools, source collections and downstream products?
+- How do retrieval failures propagate into final answers?
+- When should an agent continue researching, stop, clarify or abstain?
+- Can independent tool calls be executed concurrently without compromising reliability?
+- How should such an engine migrate safely from prototype to production?
+
+## 3. Initial architecture audit
+
+Audit existing production Vivian and both completed experimental labs.
+
+Document:
+
+- Current tool-calling architecture.
+- Existing tool contracts and schemas.
+- Model-driven versus deterministic behaviour.
+- Retrieval and citation provenance.
+- Existing execution limits.
+- Duplicate tool-call prevention.
+- Timeouts and fallback behaviour.
+- Existing execution traces.
+- State management.
+- Opportunities for reusable shared engine capabilities.
+
+Clearly distinguish existing production functionality from new experimental functionality.
+
+## 4. Implement four comparable strategies
+
+### A. Standard RAG baseline
+
+- One retrieval operation.
+- One answer-generation operation.
+- Referenced answer or appropriate abstention.
+- No iterative planning.
+
+### B. Deterministic research workflow
+
+Application-defined sequence:
+
+- Interpret the question.
+- Search predefined relevant sources.
+- Gather evidence.
+- Generate a grounded response.
+- Apply necessary citation checks.
+
+The workflow should be predictable and controlled by application logic.
+
+### C. Model-driven research agent
+
+Allow an LLM to dynamically:
+
+- Select tools.
+- Formulate subqueries.
+- Inspect evidence.
+- Continue research.
+- Decide when to answer.
+
+Apply identical hard safety ceilings and permission constraints to all applicable strategies. Do not implement an unrestricted agent.
+
+### D. Hybrid orchestration
+
+Combine:
+
+- Model-driven research planning and tool selection.
+- Deterministic tool validation and execution.
+- Explicit evidence sufficiency checks.
+- Bounded research iterations.
+- Duplicate-call prevention.
+- Controlled stopping, clarification and abstention.
+- Configurable verification policy.
+- Deterministic fallback behaviour.
+
+Keep model decisions distinct from application-enforced controls.
+
+Use comparable underlying retrieval and generation models wherever possible, so the experiment measures orchestration differences rather than unrelated model differences.
+
+## 5. Shared engine architecture
+
+Design a reusable tool registry with typed inputs and outputs.
+
+Demonstrate multiple source/tool capabilities, such as:
+
+- Studio knowledge retrieval.
+- Academy knowledge retrieval, if safely available.
+- Scientific literature retrieval.
+- Document or project evidence retrieval.
+- Deterministic calculator or equivalent structured tool.
+- Citation validation.
+- Claim-level verification.
+
+The exact tool catalogue should follow the architecture audit and available safe data.
+
+Implement the engine independently of any production UI.
+
+Demonstrate that different hypothetical consumers can use the same engine with different configurations, tool permissions, output requirements and execution budgets.
+
+Avoid unnecessary architectural complexity and additional agent personas unless they solve a measurable problem.
+
+## 6. Scientific literature mini-prototype
+
+Create a small frozen scientific corpus using legitimately reusable open-access or public-domain material from an authoritative source such as PubMed Central's Open Access subset or Europe PMC.
+
+Verify current access and reuse terms.
+
+Requirements:
+
+- Choose one coherent, manageable research domain.
+- Start with a modest corpus, preferably tens to hundreds of abstracts or passages rather than unnecessarily large ingestion.
+- Retain source identifiers, titles, publication dates, URLs and licence information where available.
+- Preserve section and passage provenance.
+- Distinguish abstract-only evidence from full-text evidence.
+- Include exact scientific identifiers, conceptual questions and multi-source questions.
+- Include cases where evidence is conflicting, incomplete or unavailable.
+
+Do not claim access to Elsevier's proprietary scientific corpus.
+
+Do not make clinical recommendations or present this as a scientifically validated research product.
+
+## 7. Research state and optional project memory
+
+Implement traceable per-run state, including:
+
+- Original question.
+- Research plan or subquestions.
+- Tools already called.
+- Retrieved passages.
+- Evidence gaps.
+- Findings.
+- Remaining execution budget.
+- Stopping reason.
+- Final referenced answer.
+
+If time permits, demonstrate a minimal persistent project context that can supply evidence to the shared engine in a follow-up session.
+
+Keep persistent memory optional and small. The Principal PM position owns the shared agentic engine, not the knowledge-management product experience.
+
+## 8. Verification integration
+
+Reuse lessons from the completed Claim Verification Lab.
+
+The previous experiment found:
+
+- LLM judge: 11/12 correct held-out classifications.
+- Local NLI: 6/12 correct.
+- Both removed unsupported estimate units in the demo.
+- The LLM pipeline also lost 9/24 supported units.
+
+Therefore:
+
+- Preserve deterministic citation validation.
+- Keep semantic verification configurable.
+- Do not blindly apply destructive sentence removal.
+- Record claim extraction and evidence assignment failures.
+- Where practical compare flagging, focused re-retrieval or abstention against removal.
+- Do not treat LLM judgments as ground truth.
+- Do not claim the previous verification system is production-ready.
+
+## 9. Execution budgets and safety
+
+Implement configurable limits for:
+
+- Maximum tool calls.
+- Maximum research iterations.
+- Maximum elapsed time.
+- Maximum model requests.
+- Estimated token or monetary budget.
+- Duplicate requests.
+- Retries.
+- Tool permissions.
+
+Every execution must terminate predictably, including when evidence remains insufficient.
+
+Test:
+
+- Empty retrieval.
+- Tool timeout.
+- Malformed model output.
+- Repeated tool calls.
+- Conflicting evidence.
+- Unsupported claims.
+- Budget exhaustion.
+- Invalid tool arguments.
+- Disallowed tool access.
+
+Record explicit termination reasons.
+
+## 10. Evaluation framework
+
+Create a compact benchmark of approximately 24–36 questions, divided into development and held-out sets.
+
+Include:
+
+- Simple factual lookup.
+- Semantic paraphrases.
+- Exact identifiers and terminology.
+- Multi-source synthesis.
+- Comparative research.
+- Questions requiring iterative research.
+- Ambiguous questions.
+- Conflicting evidence.
+- Unanswerable questions.
+
+Include studio and scientific examples.
+
+Define independently reviewable expected findings, required evidence, acceptable abstention and relevant source references.
+
+Do not define success simply as the number of tool calls or the length of an answer.
+
+Obtain Alex's human approval of reference labels before executing held-out evaluation. Make the review compact and easy to complete.
+
+Freeze evaluation data, model versions, prompts and configurations before held-out inference.
+
+Do not tune against held-out results.
+
+## 11. Metrics
+
+Measure, where meaningfully applicable:
+
+### Quality
+
+- Task success against approved reference criteria.
+- Retrieval recall.
+- Evidence coverage.
+- Citation validity.
+- Claim support.
+- Answer completeness.
+- Correct abstention.
+- False abstention.
+- Appropriate handling of conflicting evidence.
+
+### Efficiency
+
+- Median and tail latency.
+- Model calls per answer.
+- Tool calls per answer.
+- Tokens consumed.
+- Estimated inference cost per answer.
+- Duplicate or unnecessary tool calls.
+- Research iterations.
+
+### Reliability
+
+- Budget violations.
+- Timeouts.
+- Tool failure recovery.
+- Invalid tool calls.
+- Termination reasons.
+- Unhandled errors.
+- Repeatability across selected repeated runs.
+
+Distinguish actual measurements from estimates.
+
+Report denominators, sample-size limitations and any correlated observations.
+
+## 12. Observability
+
+Create structured execution traces showing:
+
+- Question.
+- Research subgoals.
+- Tool selection.
+- Tool inputs and outputs or safe summaries.
+- Evidence identifiers.
+- Model decisions expressed as concise decision summaries.
+- Execution timing.
+- Cost estimates.
+- Errors and retries.
+- Stopping decision.
+- Final answer.
+
+Do not attempt to extract private model chain-of-thought.
+
+Produce human-readable traces for at least three representative scenarios:
+
+- Simple question where standard RAG is sufficient.
+- Complex question where iterative research may add value.
+- Unanswerable or conflicting-evidence question.
+
+Include failures and unsuccessful examples, not only successful demonstrations.
+
+## 13. API spending
+
+Start with the architecture, offline framework, fixtures, benchmark design and deterministic tests.
+
+Before new paid inference, present:
+
+- Models and providers.
+- What data will be transferred.
+- Estimated request count.
+- Expected cost.
+- Conservative maximum spending.
+- Proposed controls against exceeding the cap.
+
+Request Alex's explicit approval.
+
+Previous project spending approvals do not automatically apply to this experiment.
+
+## 14. Production migration proposal
+
+Create a practical hypothetical migration plan from a working prototype to a shared enterprise AI engine.
+
+Include:
+
+- Baseline evaluation.
+- Stable tool interfaces.
+- Model, prompt and index version management.
+- Offline regression tests.
+- Shadow evaluation alongside the existing engine.
+- Canary deployment and feature flags.
+- Rollback criteria.
+- Monitoring for quality, cost, latency and errors.
+- Access control and source entitlements.
+- Cross-team dependencies.
+- Downstream compatibility.
+- Engineering acceptance criteria.
+- Release gates and decision ownership.
+
+This is a proposed production roadmap, not an actual deployment.
+
+## 15. Required deliverables
+
+Produce:
+
+- `README.md` — setup and reproducibility.
+- `ARCHITECTURE.md` — audit, system boundaries and design decisions.
+- `LEARNINGS.md` — plain-English explanations for a product manager.
+- `EVALUATION_PROTOCOL.md` — benchmark, metrics and safeguards.
+- `HUMAN_REVIEW.md` — reference-label provenance.
+- `FINAL_REPORT.md` — measured findings and recommendations.
+- `PRODUCTION_MIGRATION.md` — staged migration proposal.
+- `INTERVIEW_CASE_STUDY.md` — concise factual interview narrative.
+- `PORTFOLIO_EVIDENCE.md` — suitable public-facing findings and limitations.
+- Frozen benchmark and configuration files.
+- Machine-readable evaluation results.
+- Representative execution traces.
+- Visualisation-ready comparison data.
+- Automated tests.
+
+Include a clear product recommendation explaining what should be shipped, investigated further or rejected.
+
+Structure the recommendation around user value, evidence, quality, latency, cost, reliability and architectural complexity.
+
+## 16. Completion criteria
+
+- Four orchestration approaches implemented and meaningfully compared, or any unavailable comparison explicitly documented.
+- Real scientific retrieval demonstrated using permissible material.
+- Controlled evaluation performed.
+- Human-approved references and held-out evaluation preserved.
+- Traceable failures documented.
+- All tests, lint and typechecking pass.
+- Results reproducible from documented commands.
+- Credentials and sensitive material excluded.
+- No production changes, merge or deployment.
+
+Commit and push only to the experimental branch after completing checks.
+
+Prioritise a credible, comprehensible experiment over feature breadth.
+
+## Start now
+
+Begin with the repository audit, architecture, experiment design and offline implementation.
+
+Do not wait for routine implementation decisions that can safely be made within the stated scope.
+
+Pause for human benchmark approval and new API spending authorisation before held-out execution.

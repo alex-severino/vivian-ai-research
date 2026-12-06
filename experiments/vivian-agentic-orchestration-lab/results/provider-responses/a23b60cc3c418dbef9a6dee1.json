@@ -1,0 +1,26 @@
+{
+  "requestId": "a23b60cc3c418dbef9a6dee1",
+  "responseId": "resp_0d2968fb597354f2016b148648f8a887d2b61fa495043dd5fd",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1038,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 296,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1334
+  },
+  "costUsd": 0.0021105,
+  "maximumUsd": 0.007302,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"ordering-1-r1\",\"met\":true,\"answerQuote\":\"Placing an order with Giclée Club begins as a message or studio enquiry, not an immediate checkout.\",\"evidenceQuotes\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout. We confirm the file, the paper, the size and the price with you.\"},{\"passageId\":\"gc-who-we-are#our-vision-1\",\"excerpt\":\"Orders begin with a studio enquiry. Every submitted file passes through AI approval before printing.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The finding that orders start as a message, not a checkout, is directly supported by the cited passage.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The finding that orders begin with a studio enquiry is directly supported by the cited passage.\"},{\"findingIndex\":2,\"label\":\"supported\",\"reason\":\"The finding that the studio confirms the file, paper, size, and price before printing is directly supported by the cited passage.\"}],\"summary\":\"The answer is supported by the retrieved evidence. It explicitly states that ordering begins with a message or studio enquiry and not with an immediate checkout, and the supporting passages confirm the order details are reviewed before printing.\"}",
+  "incompleteDetails": null
+}

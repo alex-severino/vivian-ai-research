@@ -1,0 +1,26 @@
+{
+  "requestId": "40e10424033ecabe68c0d2ea",
+  "responseId": "resp_08815d6f0edfe402016b14865440d887d28487297945d5bfb7",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 935,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 242,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1177
+  },
+  "costUsd": 0.00179025,
+  "maximumUsd": 0.007077,
+  "outputText": "{\"criteria\":[{\"criterionId\":\"answerability\",\"met\":true,\"answerQuote\":\"I cannot confirm Bitcoin checkout or guaranteed free next-day delivery from the supplied evidence.\",\"evidenceQuotes\":[{\"passageId\":\"gc-who-we-are#a-conversation-then-a-print\",\"excerpt\":\"Orders start as a message, not a checkout.\"},{\"passageId\":\"gc-branded-packaging#triangular-packaging\",\"excerpt\":\"This guarantees a safe, risk-free delivery and unpacking.\"}]}],\"findingSupport\":[{\"findingIndex\":0,\"label\":\"supported\",\"reason\":\"The quote about orders starting as a message supports the statement that checkout/payment methods are not established by the evidence, and the answer correctly abstains from confirming Bitcoin checkout.\"},{\"findingIndex\":1,\"label\":\"supported\",\"reason\":\"The packaging quote supports safe delivery/unpacking only; it does not establish next-day or free delivery, so the limitation is properly stated.\"}],\"summary\":\"The response appropriately abstains. The evidence supports that orders begin as a message rather than a checkout and mentions safe delivery/unpacking, but it does not establish Bitcoin payment or guaranteed free next-day delivery.\"}",
+  "incompleteDetails": null
+}

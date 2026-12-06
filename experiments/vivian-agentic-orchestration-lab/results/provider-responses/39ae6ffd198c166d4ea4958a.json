@@ -1,0 +1,26 @@
+{
+  "requestId": "39ae6ffd198c166d4ea4958a",
+  "responseId": "resp_06c20e105030ec7d016b14864d28a887d2a83ce02533f37178",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 648,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 163,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 811
+  },
+  "costUsd": 0.0012195,
+  "maximumUsd": 0.00588975,
+  "outputText": "{\"action\":\"research\",\"summary\":\"Need checkout and delivery evidence for Bitcoin and next-day guarantee.\",\"subgoals\":[\"Find payment methods at checkout\",\"Find delivery promise terms\",\"Check for any guarantee wording\"],\"gaps\":[\"Checkout payment support\",\"Free next-day guarantee\",\"Giclée Club scope\"],\"calls\":[{\"tool\":\"search_all\",\"arguments\":{\"query\":\"Giclée Club checkout Bitcoin payment next-day delivery guarantee free shipping terms payment methods delivery policy checkout cryptocurrency bitcoin next day guarantee.\" ,\"widthPx\":0,\"heightPx\":0,\"ppi\":0}},{\"tool\":\"search_studio\",\"arguments\":{\"query\":\"Giclée Club bitcoin checkout free next-day delivery guarantee payment methods shipping policy.\" ,\"widthPx\":0,\"heightPx\":0,\"ppi\":0}}]}",
+  "incompleteDetails": null
+}

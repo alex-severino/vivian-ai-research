@@ -1,0 +1,13 @@
+{
+  "referenceApproval": true,
+  "apiApproval": true,
+  "exactReferenceAnswer": "Approve the proposed Project 3 references",
+  "exactApiAnswer": "Authorize Project 3 calls up to US$4.00",
+  "maximumUsd": 4,
+  "source": "Explicit user replies in this conversation",
+  "reviewer": "Alex Severino",
+  "recordedAt": "2026-12-05T21:36:58.763Z",
+  "packetSha256": "fb2975b8b687a37488c86abbab86221d379b9c8324c46bcd79fbdfc6d257b530",
+  "draftDatasetSha256": "f7e1947ea9cd1e2e3997811d7a8c30981d7754c0f68ec43159f4b2dfe2be5586",
+  "scope": "AI-proposed findings and selected evidence accepted by Alex; no independent exhaustive relevance/inter-rater claim"
+}

@@ -1,0 +1,11 @@
+{
+  "project": 3,
+  "status": "approved",
+  "explicitUserApproval": true,
+  "maximumUsd": 4,
+  "approvedAt": "2026-12-05T21:36:58.763Z",
+  "source": "review/human-approval.v1.json",
+  "scope": "Frozen public studio/science/synthetic project passages, benchmark questions, actual generated answers, concise decisions and verification/judging fixtures; no secrets, artwork or private fixtures",
+  "includesHeldOut": true,
+  "condition": "Held-out references approved and configuration frozen before held-out inference"
+}

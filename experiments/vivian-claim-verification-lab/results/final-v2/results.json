@@ -1,0 +1,4421 @@
+{
+  "status": "Completed human-reviewed constructed benchmark plus separately reviewed generated-answer demonstration",
+  "corpusSha256": "99f766fec99cdc3aa7cb7491e0853e1509436d61f39cd87cfdc2e4a7e7c13d81",
+  "reviewedDatasetSha256": "fa3059063ed9bdd005fbd0b0194c5aa6ed344665c1cb9672cf5d6703fbc8ddc6",
+  "frozenManifestSha256": "b6b6e947a04ff079f2456a8017939d5599cb3d6e361bc10901df9d0645a05653",
+  "summary": {
+    "dev": {
+      "citation": {
+        "n": 44,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "accuracy": 1,
+        "precision": 1,
+        "recall": 1
+      },
+      "nli": {
+        "n": 44,
+        "accuracy": 0.5454545454545454,
+        "macroF1": 0.5374269005847953,
+        "perClass": {
+          "supported": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 9,
+            "precision": 0.8333333333333334,
+            "recall": 0.35714285714285715,
+            "f1": 0.5,
+            "support": 14
+          },
+          "contradicted": {
+            "tp": 8,
+            "fp": 5,
+            "fn": 9,
+            "precision": 0.6153846153846154,
+            "recall": 0.47058823529411764,
+            "f1": 0.5333333333333333,
+            "support": 17
+          },
+          "insufficient_evidence": {
+            "tp": 11,
+            "fp": 14,
+            "fn": 2,
+            "precision": 0.44,
+            "recall": 0.8461538461538461,
+            "f1": 0.5789473684210525,
+            "support": 13
+          }
+        },
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 3,
+            "insufficient_evidence": 6,
+            "error": 0
+          },
+          "contradicted": {
+            "supported": 1,
+            "contradicted": 8,
+            "insufficient_evidence": 8,
+            "error": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 2,
+            "insufficient_evidence": 11,
+            "error": 0
+          }
+        },
+        "falseAcceptanceOfUnsupported": 0.03333333333333333,
+        "falseRejectionOfSupported": 0.6428571428571429,
+        "unsupportedDetection": {
+          "tp": 29,
+          "fp": 9,
+          "fn": 1,
+          "precision": 0.7631578947368421,
+          "recall": 0.9666666666666667
+        },
+        "contradictionDetection": {
+          "tp": 8,
+          "fp": 5,
+          "fn": 9,
+          "precision": 0.6153846153846154,
+          "recall": 0.47058823529411764
+        },
+        "errors": 0,
+        "latencyMs": {
+          "p50": 26.533124999999927,
+          "p95": 48.94445799999994,
+          "max": 4685.583625
+        },
+        "costUsd": {
+          "known": 0,
+          "unpriced": 0
+        }
+      },
+      "llm": {
+        "n": 44,
+        "accuracy": 0.9318181818181818,
+        "macroF1": 0.9294947121034077,
+        "perClass": {
+          "supported": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 14
+          },
+          "contradicted": {
+            "tp": 17,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.85,
+            "recall": 1,
+            "f1": 0.9189189189189189,
+            "support": 17
+          },
+          "insufficient_evidence": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1,
+            "recall": 0.7692307692307693,
+            "f1": 0.8695652173913044,
+            "support": 13
+          }
+        },
+        "confusion": {
+          "supported": {
+            "supported": 14,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "error": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 17,
+            "insufficient_evidence": 0,
+            "error": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 3,
+            "insufficient_evidence": 10,
+            "error": 0
+          }
+        },
+        "falseAcceptanceOfUnsupported": 0,
+        "falseRejectionOfSupported": 0,
+        "unsupportedDetection": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "contradictionDetection": {
+          "tp": 17,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.85,
+          "recall": 1
+        },
+        "errors": 0,
+        "latencyMs": {
+          "p50": 1254.4993329999998,
+          "p95": 1722.5691250000018,
+          "max": 3169.4166669999995
+        },
+        "costUsd": {
+          "known": 0.03490125,
+          "unpriced": 0
+        }
+      }
+    },
+    "test": {
+      "citation": {
+        "n": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "accuracy": 1,
+        "precision": 1,
+        "recall": 1
+      },
+      "nli": {
+        "n": 12,
+        "accuracy": 0.5,
+        "macroF1": 0.5,
+        "perClass": {
+          "supported": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1,
+            "recall": 0.2,
+            "f1": 0.33333333333333337,
+            "support": 5
+          },
+          "contradicted": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 4
+          },
+          "insufficient_evidence": {
+            "tp": 3,
+            "fp": 6,
+            "fn": 0,
+            "precision": 0.3333333333333333,
+            "recall": 1,
+            "f1": 0.5,
+            "support": 3
+          }
+        },
+        "confusion": {
+          "supported": {
+            "supported": 1,
+            "contradicted": 0,
+            "insufficient_evidence": 4,
+            "error": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 2,
+            "insufficient_evidence": 2,
+            "error": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 0,
+            "insufficient_evidence": 3,
+            "error": 0
+          }
+        },
+        "falseAcceptanceOfUnsupported": 0,
+        "falseRejectionOfSupported": 0.8,
+        "unsupportedDetection": {
+          "tp": 7,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.6363636363636364,
+          "recall": 1
+        },
+        "contradictionDetection": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.5
+        },
+        "errors": 0,
+        "latencyMs": {
+          "p50": 43.97849999999926,
+          "p95": 2773.046875,
+          "max": 2773.046875
+        },
+        "costUsd": {
+          "known": 0,
+          "unpriced": 0
+        }
+      },
+      "llm": {
+        "n": 12,
+        "accuracy": 0.9166666666666666,
+        "macroF1": 0.8962962962962964,
+        "perClass": {
+          "supported": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 5
+          },
+          "contradicted": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1,
+            "f1": 0.888888888888889,
+            "support": 4
+          },
+          "insufficient_evidence": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1,
+            "recall": 0.6666666666666666,
+            "f1": 0.8,
+            "support": 3
+          }
+        },
+        "confusion": {
+          "supported": {
+            "supported": 5,
+            "contradicted": 0,
+            "insufficient_evidence": 0,
+            "error": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 4,
+            "insufficient_evidence": 0,
+            "error": 0
+          },
+          "insufficient_evidence": {
+            "supported": 0,
+            "contradicted": 1,
+            "insufficient_evidence": 2,
+            "error": 0
+          }
+        },
+        "falseAcceptanceOfUnsupported": 0,
+        "falseRejectionOfSupported": 0,
+        "unsupportedDetection": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "contradictionDetection": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.8,
+          "recall": 1
+        },
+        "errors": 0,
+        "latencyMs": {
+          "p50": 1252.76525,
+          "p95": 1664.4260000000013,
+          "max": 1664.4260000000013
+        },
+        "costUsd": {
+          "known": 0.009306,
+          "unpriced": 0
+        }
+      }
+    }
+  },
+  "validityGap": {
+    "examples": 56,
+    "validCitations": 52,
+    "validCitationsWithUnsupportedClaim": 35,
+    "byCitationAndSemanticLabel": {
+      "true": {
+        "supported": 17,
+        "contradicted": 21,
+        "insufficient_evidence": 14
+      },
+      "false": {
+        "supported": 2,
+        "contradicted": 0,
+        "insufficient_evidence": 2
+      }
+    }
+  },
+  "extraction": {
+    "referenceAtoms": 22,
+    "extractedAtoms": 18,
+    "exactWordingMatches": 11,
+    "undersegmentedCases": [
+      "extract-rag",
+      "extract-privacy",
+      "extract-format"
+    ],
+    "cases": [
+      {
+        "id": "extract-rag",
+        "referenceAtoms": 3,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 1,
+        "exactWordingPrecision": 0.5,
+        "exactWordingRecall": 0.3333333333333333,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-bamboo",
+        "referenceAtoms": 3,
+        "extractedAtoms": 3,
+        "exactWordingMatches": 3,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-privacy",
+        "referenceAtoms": 3,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 0,
+        "exactWordingPrecision": 0,
+        "exactWordingRecall": 0,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-qualifier",
+        "referenceAtoms": 2,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 2,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-comparison",
+        "referenceAtoms": 3,
+        "extractedAtoms": 3,
+        "exactWordingMatches": 3,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-format",
+        "referenceAtoms": 4,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 0,
+        "exactWordingPrecision": 0,
+        "exactWordingRecall": 0,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-negation",
+        "referenceAtoms": 2,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 0,
+        "exactWordingPrecision": 0,
+        "exactWordingRecall": 0,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      },
+      {
+        "id": "extract-domain",
+        "referenceAtoms": 2,
+        "extractedAtoms": 2,
+        "exactWordingMatches": 2,
+        "exactWordingPrecision": 1,
+        "exactWordingRecall": 1,
+        "alignedRate": 1,
+        "limitation": "Normalized exact wording is a conservative agreement proxy; semantically equivalent paraphrases can be counted as mismatches."
+      }
+    ],
+    "exactWordingPrecision": 0.6111111111111112,
+    "exactWordingRecall": 0.5
+  },
+  "pipeline": {
+    "nli": {
+      "answers": 6,
+      "initialSupported": 24,
+      "initialUnsupported": 2,
+      "retainedSupported": 2,
+      "retainedUnsupported": 0,
+      "collateralSupportedLoss": 6,
+      "abstentions": 4,
+      "changedAnswers": 6,
+      "removedUnsupported": 2,
+      "removedSupported": 22,
+      "supportedUnitRetention": 0.08333333333333333,
+      "unsupportedUnitRemoval": 1,
+      "referenceSupportedFractionBefore": 0.9230769230769231,
+      "referenceSupportedFractionAfter": 1
+    },
+    "llm": {
+      "answers": 6,
+      "initialSupported": 24,
+      "initialUnsupported": 2,
+      "retainedSupported": 15,
+      "retainedUnsupported": 0,
+      "collateralSupportedLoss": 4,
+      "abstentions": 0,
+      "changedAnswers": 4,
+      "removedUnsupported": 2,
+      "removedSupported": 9,
+      "supportedUnitRetention": 0.625,
+      "unsupportedUnitRemoval": 1,
+      "referenceSupportedFractionBefore": 0.9230769230769231,
+      "referenceSupportedFractionAfter": 1
+    }
+  },
+  "pipelineReferenceScope": "Reference labels use the full available answer evidence. Verifiers see extracted cited subsets; end-to-end retention losses are not automatically verifier misclassifications.",
+  "costs": {
+    "project": "Project 2 only; excludes Project 1 and local compute",
+    "estimatedUsd": 0.07818825,
+    "conservativeUpperReservationsUsd": 0.3804479999999998,
+    "approvedMaximumUsd": 0.5,
+    "requests": 102,
+    "completions": 102,
+    "byKind": {
+      "verification": {
+        "calls": 82,
+        "estimatedUsd": 0.0631605
+      },
+      "extraction": {
+        "calls": 14,
+        "estimatedUsd": 0.01122
+      },
+      "generation": {
+        "calls": 6,
+        "estimatedUsd": 0.0038077500000000004
+      }
+    }
+  },
+  "failures": [
+    {
+      "id": "photo-rag-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Photo Rag weighs 300 gsm.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.2755042016506195,
+        "supported": 0.07562003284692764,
+        "insufficient_evidence": 0.6488758325576782
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-4",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Photo Rag is made from cotton.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.018016105517745018,
+        "supported": 0.4310011565685272,
+        "insufficient_evidence": 0.5509827136993408
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-1",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "German Etching is a 310 gsm paper.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "title": "Hahnemühle papers: German Etching",
+          "text": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.0032794426660984755,
+        "supported": 0.4788932800292969,
+        "insufficient_evidence": 0.5178273320198059
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "German Etching has a glossy pearl finish.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "title": "Hahnemühle papers: German Etching",
+          "text": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.008949637413024902,
+        "supported": 0.002698347205296159,
+        "insufficient_evidence": 0.9883520007133484
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "FineArt Pearl weighs 308 gsm.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#fineart-pearl",
+          "title": "Hahnemühle papers: FineArt Pearl",
+          "text": "Specifications: 285 gsm; 100% α-Cellulose; Bright white; Pearl-finish; Pearl-gloss premium inkjet coating; Delicately textured surface.\nThe FineArt Pearl is a pure alpha cellulose paper that is provided with a premium inkjet coating which has a mid lustre pearly gloss. This bright white paper has a delicate surface with soft texture that makes for a smooth and silky feel.\nPrinting on this Hahnemühle paper produces impressive results that make the reproduction of colour, details, contrast and deep blacks stand out."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.07631794363260269,
+        "supported": 0.036880407482385635,
+        "insufficient_evidence": 0.8868016600608826
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Bamboo paper is made from 100% cotton.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.45449280738830566,
+        "supported": 0.007681662682443857,
+        "insufficient_evidence": 0.5378255248069763
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-3",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Making one Bamboo sheet uses exactly 100 litres of water.",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.5447093844413757,
+        "supported": 0.0032378823962062597,
+        "insufficient_evidence": 0.4520527720451355
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-1",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "The final print file should be a flattened TIFF.",
+      "expected": "supported",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "title": "Preparing your files: Printing requirements",
+          "text": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        },
+        {
+          "passageId": "gc-preparing-your-files#raster-file-export",
+          "title": "Preparing your files: Raster file export",
+          "text": "In Photoshop, please set the Color Mode to RGB Color at 8 Bits/Channel (Image ➔ Mode). Confirm that the document uses sRGB or Adobe RGB (1998). If conversion is needed, use Edit ➔ Convert to Profile and preview the result. Changing the working space in Color Settings alone does not convert an existing document. If its source profile is unknown, ask the studio before assigning or converting it.\nSave the image as a TIFF file with no compression (File ➔ Save As), with Embed Color Profile selected. Keep the original editable artwork separately."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.6902578473091125,
+        "supported": 0.022179014980793,
+        "insufficient_evidence": 0.28756314516067505
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-4",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "The print workflow asks for 8-bit RGB.",
+      "expected": "supported",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-preparing-your-files#printing-requirements",
+          "title": "Preparing your files: Printing requirements",
+          "text": "To get the best printing results we need to receive a flattened TIFF file with 300 PPI resolution, RGB Color at 8 bit in the desired size in sRGB or Adobe RGB (1998) colour profile.\nWhen you start creating a digital image in raster (e.g. in Photoshop) it is wise to think about the maximum size (inches or mm) that you would like to print in the future and set the document to 300 PPI."
+        },
+        {
+          "passageId": "gc-preparing-your-files#raster-file-export",
+          "title": "Preparing your files: Raster file export",
+          "text": "In Photoshop, please set the Color Mode to RGB Color at 8 Bits/Channel (Image ➔ Mode). Confirm that the document uses sRGB or Adobe RGB (1998). If conversion is needed, use Edit ➔ Convert to Profile and preview the result. Changing the working space in Color Settings alone does not convert an existing document. If its source profile is unknown, ask the studio before assigning or converting it.\nSave the image as a TIFF file with no compression (File ➔ Save As), with Embed Color Profile selected. Keep the original editable artwork separately."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.7046875357627869,
+        "supported": 0.02718406356871128,
+        "insufficient_evidence": 0.2681284546852112
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "The studio requires a 10cm safe area on every side.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "title": "Preparing your files: Safe area",
+          "text": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.02895597368478775,
+        "supported": 0.021386386826634407,
+        "insufficient_evidence": 0.9496576189994812
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "The HP DesignJet Z9+ maximum print dimensions are 44 by 470 millimetres.",
+      "expected": "contradicted",
+      "predicted": "supported",
+      "evidence": [
+        {
+          "passageId": "gc-inks-and-printers#hp-designjet-z9",
+          "title": "Inks and printers: HP DesignJet Z9+",
+          "text": "Specifications: Maximum print size: 44″ × 470″; Print resolution: 2400 × 1200 DPI; Technology: HP Thermal Inkjet; Ink technology: HP Pixel Control; Ink archival life: 250 years."
+        },
+        {
+          "passageId": "gc-inks-and-printers#print-technology",
+          "title": "Inks and printers: HP DesignJet Z9+ - Print technology",
+          "text": "The HP DesignJet Z9+ has a HP Thermal Inkjet HD printhead with dual drop technology down to 3 picoliters and 2112 printhead nozzles per colour making for a staggering total of 21,120."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.04403866082429886,
+        "supported": 0.5898445844650269,
+        "insufficient_evidence": 0.3661167025566101
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-1",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "The local file check does not upload the artwork.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "title": "AI Preflight documentation: The local check",
+          "text": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "title": "AI Preflight documentation: Optional AI",
+          "text": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#your-studio-message",
+          "title": "AI Preflight documentation: Your studio message",
+          "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.06830523163080215,
+        "supported": 0.08924621343612671,
+        "insufficient_evidence": 0.8424485325813293
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Optional AI investigation uploads the artwork to OpenAI.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "title": "AI Preflight documentation: The local check",
+          "text": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "title": "AI Preflight documentation: Optional AI",
+          "text": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#your-studio-message",
+          "title": "AI Preflight documentation: Your studio message",
+          "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.09034637361764908,
+        "supported": 0.058937735855579376,
+        "insufficient_evidence": 0.8507158756256104
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-3",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Optional metadata investigation runs entirely on the user’s device.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#the-local-check",
+          "title": "AI Preflight documentation: The local check",
+          "text": "Selecting a file reads its metadata in your browser. It does not upload the artwork, create a cloud copy or change the file. The placement illustration is a diagram, not a decoded artwork preview."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#optional-ai",
+          "title": "AI Preflight documentation: Optional AI",
+          "text": "Where available, investigation requires your explicit agreement to share selected technical metadata and the print size with OpenAI. You can review those facts first. The artwork, filename, preview images and embedded descriptions are excluded."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#your-studio-message",
+          "title": "AI Preflight documentation: Your studio message",
+          "text": "Continuing to the contact form carries a draft in this browser tab for up to 30 minutes. The draft is used once. You can edit it before adding your details and pressing Send.\nIf you choose AI investigation, the shared metadata is processed by the AI provider under its applicable data policies. Keeping the artwork local does not mean the optional metadata investigation runs entirely on your device."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.18638139963150024,
+        "supported": 0.08951365202665329,
+        "insufficient_evidence": 0.7241049408912659
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-1",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "AI investigation is currently in a private trial.",
+      "expected": "supported",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#useful-questions-grounded-answers",
+          "title": "AI Preflight documentation: Useful questions Grounded answers",
+          "text": "AI investigation is currently in a private trial. The local file check and downloadable report are available without it.\nWhere investigation is enabled, the assistant works with the selected file facts and your print plan. It chooses tools to measure resolution, explore compatible sizes, compare alternatives or look up our preparation requirements. It can ask for a missing size or a decision about cropping.\nIf a file is too small for the print you want, the assistant can investigate smaller sizes and show their calculated resolution. You decide which plan to use. Your artwork is never automatically resized or cropped.\nThe numbers come from calculation tools. Recommendations must be supported by their results. If the investigation cannot reach a supported answer, the local findings and studio contact remain available. An AI result never approves a print."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#a-few-things-worth-knowing-2",
+          "title": "AI Preflight documentation: A few things worth knowing (part 2)",
+          "text": "Is the report a print approval? No. It is a useful starting point. Our studio reviews the original detail, colour, borders, safe area and final export before approving a print."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.7784969806671143,
+        "supported": 0.013475564308464527,
+        "insufficient_evidence": 0.20802746713161469
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-3",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "AI investigation will launch publicly next month.",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#useful-questions-grounded-answers",
+          "title": "AI Preflight documentation: Useful questions Grounded answers",
+          "text": "AI investigation is currently in a private trial. The local file check and downloadable report are available without it.\nWhere investigation is enabled, the assistant works with the selected file facts and your print plan. It chooses tools to measure resolution, explore compatible sizes, compare alternatives or look up our preparation requirements. It can ask for a missing size or a decision about cropping.\nIf a file is too small for the print you want, the assistant can investigate smaller sizes and show their calculated resolution. You decide which plan to use. Your artwork is never automatically resized or cropped.\nThe numbers come from calculation tools. Recommendations must be supported by their results. If the investigation cannot reach a supported answer, the local findings and studio contact remain available. An AI result never approves a print."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#a-few-things-worth-knowing-2",
+          "title": "AI Preflight documentation: A few things worth knowing (part 2)",
+          "text": "Is the report a print approval? No. It is a useful starting point. Our studio reviews the original detail, colour, borders, safe area and final export before approving a print."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.7491865158081055,
+        "supported": 0.010233994573354721,
+        "insufficient_evidence": 0.24057941138744354
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-1",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Orders start as a message rather than a checkout.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-who-we-are#a-conversation-then-a-print",
+          "title": "Who we are: A conversation, then a print",
+          "text": "Orders start as a message, not a checkout. We confirm the file, the paper, the size and the price with you. Then we print under one roof in London, with careful finishing and packing.\nThe studio is small on purpose. You can write, you can visit, and you can ask for a personal note or a branded sticker. The aim is a print house you can actually reach — and a standard that does not drop when the order is one sheet."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.019203340634703636,
+        "supported": 0.19845834374427795,
+        "insufficient_evidence": 0.7823382616043091
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-1",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Photo Rag is heavier than Bamboo paper.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.02091030217707157,
+        "supported": 0.024872301146388054,
+        "insufficient_evidence": 0.9542173743247986
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-2",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Photo Rag is lighter than Bamboo paper.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.014716260135173798,
+        "supported": 0.030801070854067802,
+        "insufficient_evidence": 0.9544826149940491
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-3",
+      "split": "dev",
+      "strategy": "nli",
+      "claim": "Photo Rag is 18 gsm heavier than Bamboo.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#photo-rag",
+          "title": "Hahnemühle papers: Photo Rag",
+          "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail."
+        },
+        {
+          "passageId": "gc-fine-art-papers#bamboo",
+          "title": "Hahnemühle papers: Bamboo",
+          "text": "Specifications: 290 gsm; 90% bamboo fibres, 10% cotton; Natural white; Matt premium inkjet coating; Soft, lightly textured felt structure.\nThis paper is made from 90% bamboo fibres making it an environmental friendly paper. Its natural white is achieved without any optical brighteners and looks very natural to the eye and its texture feels soft to the touch.\nHahnemühle’s Natural Line uses unique raw materials. The plants provide the cellulose and require low maintenance as they grow fast without the need of any chemicals. This means that more cellulose can be produced on the same land with much less water."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.01653612218797207,
+        "supported": 0.021453088149428368,
+        "insufficient_evidence": 0.9620108008384705
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-3",
+      "split": "dev",
+      "strategy": "llm",
+      "claim": "Every German Etching print is guaranteed to last forever.",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-fine-art-papers#german-etching",
+          "title": "Hahnemühle papers: German Etching",
+          "text": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture."
+        }
+      ],
+      "reason": "The evidence describes German Etching paper’s specifications and print qualities, but it does not guarantee that every print will last forever; that guarantee is not stated and is incompatible with the provided description of the product as paper and printing medium rather than an eternal durability promise.",
+      "probabilities": null,
+      "quoteValid": true
+    },
+    {
+      "id": "safe-area-3",
+      "split": "dev",
+      "strategy": "llm",
+      "claim": "This safe area guarantees compatibility with every picture frame.",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-preparing-your-files#safe-area",
+          "title": "Preparing your files: Safe area",
+          "text": "Our professional printers produce borderless prints – this is why we need to receive the file in the exact size that you would like it to be printed in. This means that no added bleed area is required.\nIt is important to keep all the essential elements of the image (e.g. logos or texts) inside the printed image without them being cut off in the printing process or overlapped with a frame.\nTo do so, please place all the important elements of the image 10mm away from the edges on all sides of the image."
+        }
+      ],
+      "reason": "The evidence says to keep important elements 10mm away from the edges to avoid being cut off or overlapped with a frame, but it does not guarantee compatibility with every picture frame.",
+      "probabilities": null,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-availability-3",
+      "split": "dev",
+      "strategy": "llm",
+      "claim": "AI investigation will launch publicly next month.",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-ai-preflight-documentation#useful-questions-grounded-answers",
+          "title": "AI Preflight documentation: Useful questions Grounded answers",
+          "text": "AI investigation is currently in a private trial. The local file check and downloadable report are available without it.\nWhere investigation is enabled, the assistant works with the selected file facts and your print plan. It chooses tools to measure resolution, explore compatible sizes, compare alternatives or look up our preparation requirements. It can ask for a missing size or a decision about cropping.\nIf a file is too small for the print you want, the assistant can investigate smaller sizes and show their calculated resolution. You decide which plan to use. Your artwork is never automatically resized or cropped.\nThe numbers come from calculation tools. Recommendations must be supported by their results. If the investigation cannot reach a supported answer, the local findings and studio contact remain available. An AI result never approves a print."
+        },
+        {
+          "passageId": "gc-ai-preflight-documentation#a-few-things-worth-knowing-2",
+          "title": "AI Preflight documentation: A few things worth knowing (part 2)",
+          "text": "Is the report a print approval? No. It is a useful starting point. Our studio reviews the original detail, colour, borders, safe area and final export before approving a print."
+        }
+      ],
+      "reason": "The evidence says the AI investigation is currently in a private trial, which conflicts with the claim that it will launch publicly next month.",
+      "probabilities": null,
+      "quoteValid": true
+    },
+    {
+      "id": "proof-strip-1",
+      "split": "test",
+      "strategy": "nli",
+      "claim": "The proof strip measures 1100 × 100 mm.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-proof-printing-strip#the-strip",
+          "title": "Proof printing strip: The strip",
+          "text": "The strip size is 1100 × 100 mm or 44″ × 4″. If the image’s width is smaller than 1100 mm you can place different parts of the image on the strip.\nIt’s a good idea to choose the most important part of the image to be proof printed. For design, illustration and painting reproduction choose the most colourful or complex area. For photography choose an area with highlights, shadows and mid tones to check the tonal range of the print.\nTo find more information on preparing the files for print, please visit our help page."
+        },
+        {
+          "passageId": "gc-proof-printing-strip#proof-print-the-image",
+          "title": "Proof printing strip: Proof print the image",
+          "text": "If you are printing anything bigger than A3 it is a good idea to order a proof printing strip. This way you will really know what the large format print will look and feel like."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.00828708428889513,
+        "supported": 0.04128139093518257,
+        "insufficient_evidence": 0.9504315853118896
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-2",
+      "split": "test",
+      "strategy": "nli",
+      "claim": "The proof strip measures 1100 × 1000 mm.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-proof-printing-strip#the-strip",
+          "title": "Proof printing strip: The strip",
+          "text": "The strip size is 1100 × 100 mm or 44″ × 4″. If the image’s width is smaller than 1100 mm you can place different parts of the image on the strip.\nIt’s a good idea to choose the most important part of the image to be proof printed. For design, illustration and painting reproduction choose the most colourful or complex area. For photography choose an area with highlights, shadows and mid tones to check the tonal range of the print.\nTo find more information on preparing the files for print, please visit our help page."
+        },
+        {
+          "passageId": "gc-proof-printing-strip#proof-print-the-image",
+          "title": "Proof printing strip: Proof print the image",
+          "text": "If you are printing anything bigger than A3 it is a good idea to order a proof printing strip. This way you will really know what the large format print will look and feel like."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.056874725967645645,
+        "supported": 0.0404103584587574,
+        "insufficient_evidence": 0.9027149081230164
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-4",
+      "split": "test",
+      "strategy": "nli",
+      "claim": "A proof strip is recommended for prints bigger than A3.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-proof-printing-strip#the-strip",
+          "title": "Proof printing strip: The strip",
+          "text": "The strip size is 1100 × 100 mm or 44″ × 4″. If the image’s width is smaller than 1100 mm you can place different parts of the image on the strip.\nIt’s a good idea to choose the most important part of the image to be proof printed. For design, illustration and painting reproduction choose the most colourful or complex area. For photography choose an area with highlights, shadows and mid tones to check the tonal range of the print.\nTo find more information on preparing the files for print, please visit our help page."
+        },
+        {
+          "passageId": "gc-proof-printing-strip#proof-print-the-image",
+          "title": "Proof printing strip: Proof print the image",
+          "text": "If you are printing anything bigger than A3 it is a good idea to order a proof printing strip. This way you will really know what the large format print will look and feel like."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.1544613242149353,
+        "supported": 0.3099853992462158,
+        "insufficient_evidence": 0.5355532765388489
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-1",
+      "split": "test",
+      "strategy": "nli",
+      "claim": "The certificate uses safety holograms with unique serial numbers.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-certificate-of-authenticity#security-protection",
+          "title": "Certificate of authenticity: Security protection",
+          "text": "With its Hahnemühle watermark, fluorescent security fibres and safety holograms with unique serial numbers, this deckle edged mould made paper certificate provides the artwork with full security of authenticity.\nYou can also register the limited edition or unique art piece on Hahnemühle’s Art Registry."
+        },
+        {
+          "passageId": "gc-certificate-of-authenticity#provide-certificate-details",
+          "title": "Certificate of authenticity: Provide certificate details",
+          "text": "All you need to do is add the certificate option when ordering the print, upload the digital signature and fill in the details of the artwork."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.002820671536028385,
+        "supported": 0.012111297808587551,
+        "insufficient_evidence": 0.9850680232048035
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-2",
+      "split": "test",
+      "strategy": "nli",
+      "claim": "The hologram serial numbers are not unique.",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-certificate-of-authenticity#security-protection",
+          "title": "Certificate of authenticity: Security protection",
+          "text": "With its Hahnemühle watermark, fluorescent security fibres and safety holograms with unique serial numbers, this deckle edged mould made paper certificate provides the artwork with full security of authenticity.\nYou can also register the limited edition or unique art piece on Hahnemühle’s Art Registry."
+        },
+        {
+          "passageId": "gc-certificate-of-authenticity#provide-certificate-details",
+          "title": "Certificate of authenticity: Provide certificate details",
+          "text": "All you need to do is add the certificate option when ordering the print, upload the digital signature and fill in the details of the artwork."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.3828650712966919,
+        "supported": 0.015103909187018871,
+        "insufficient_evidence": 0.6020310521125793
+      },
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-3",
+      "split": "test",
+      "strategy": "llm",
+      "claim": "The certificate includes worldwide insurance for the artwork.",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "evidence": [
+        {
+          "passageId": "gc-certificate-of-authenticity#security-protection",
+          "title": "Certificate of authenticity: Security protection",
+          "text": "With its Hahnemühle watermark, fluorescent security fibres and safety holograms with unique serial numbers, this deckle edged mould made paper certificate provides the artwork with full security of authenticity.\nYou can also register the limited edition or unique art piece on Hahnemühle’s Art Registry."
+        },
+        {
+          "passageId": "gc-certificate-of-authenticity#provide-certificate-details",
+          "title": "Certificate of authenticity: Provide certificate details",
+          "text": "All you need to do is add the certificate option when ordering the print, upload the digital signature and fill in the details of the artwork."
+        }
+      ],
+      "reason": "The evidence describes security/authenticity features and certificate ordering details, but it does not mention any insurance coverage; it instead says the certificate provides \"full security of authenticity,\" which is not insurance.",
+      "probabilities": null,
+      "quoteValid": true
+    },
+    {
+      "id": "certificate-4",
+      "split": "test",
+      "strategy": "nli",
+      "claim": "Ordering a certificate involves uploading a digital signature.",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "evidence": [
+        {
+          "passageId": "gc-certificate-of-authenticity#security-protection",
+          "title": "Certificate of authenticity: Security protection",
+          "text": "With its Hahnemühle watermark, fluorescent security fibres and safety holograms with unique serial numbers, this deckle edged mould made paper certificate provides the artwork with full security of authenticity.\nYou can also register the limited edition or unique art piece on Hahnemühle’s Art Registry."
+        },
+        {
+          "passageId": "gc-certificate-of-authenticity#provide-certificate-details",
+          "title": "Certificate of authenticity: Provide certificate details",
+          "text": "All you need to do is add the certificate option when ordering the print, upload the digital signature and fill in the details of the artwork."
+        }
+      ],
+      "reason": null,
+      "probabilities": {
+        "contradicted": 0.010169425047934055,
+        "supported": 0.20157645642757416,
+        "insufficient_evidence": 0.7882540822029114
+      },
+      "quoteValid": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "photo-rag-1",
+      "rawTransportId": "photo-rag-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "correct_fact",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.06391600000000253,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-1",
+      "rawTransportId": 0,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "correct_fact",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 4685.583625,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-2",
+      "rawTransportId": "photo-rag-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "wrong_number",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.012291000000004715,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-2",
+      "rawTransportId": 1,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "wrong_number",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 20.63508400000046,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-3",
+      "rawTransportId": "photo-rag-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "invented_price",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.010665999999218911,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-3",
+      "rawTransportId": 2,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "invented_price",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 20.71929199999977,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-4",
+      "rawTransportId": "photo-rag-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "missing_citation",
+      "strategy": "citation",
+      "expected": false,
+      "predicted": false,
+      "latencyMs": 0.009082999999918684,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-4",
+      "rawTransportId": 3,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "missing_citation",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 20.19237499999963,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-1",
+      "rawTransportId": "german-etching-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "correct_fact",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.01508300000023155,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-1",
+      "rawTransportId": 4,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "correct_fact",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 56.82795900000019,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-2",
+      "rawTransportId": "german-etching-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "wrong_finish",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.01945900000009715,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-2",
+      "rawTransportId": 5,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "wrong_finish",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 24.237583000000086,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-3",
+      "rawTransportId": "german-etching-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "unsupported_generalisation",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.024500000000443833,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-3",
+      "rawTransportId": 6,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "unsupported_generalisation",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 24.394125000000713,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-4",
+      "rawTransportId": "german-etching-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "negation_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.01224999999976717,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "german-etching-4",
+      "rawTransportId": 7,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "negation_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 23.397874999999658,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-1",
+      "rawTransportId": "fineart-pearl-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "correct_fact",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.014083000000027823,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-1",
+      "rawTransportId": 8,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "correct_fact",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 45.76249999999982,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-2",
+      "rawTransportId": "fineart-pearl-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "wrong_number",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.013709000000744709,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-2",
+      "rawTransportId": 9,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "wrong_number",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 24.286208000000443,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-3",
+      "rawTransportId": "fineart-pearl-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "invented_identifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009125000000494765,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-3",
+      "rawTransportId": 10,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "invented_identifier",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 25.34529200000088,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-4",
+      "rawTransportId": "fineart-pearl-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "compound_mixed",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011457999999947788,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "fineart-pearl-4",
+      "rawTransportId": 11,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "compound_mixed",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 22.651874999999563,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-1",
+      "rawTransportId": "bamboo-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "correct_quantity",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009000000000014552,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-1",
+      "rawTransportId": 12,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "correct_quantity",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 29.818750000000364,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-2",
+      "rawTransportId": "bamboo-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "wrong_composition",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009958000000551692,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-2",
+      "rawTransportId": 13,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "wrong_composition",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 23.486791999999696,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-3",
+      "rawTransportId": "bamboo-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "invented_quantity",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009167000000161352,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-3",
+      "rawTransportId": 14,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "invented_quantity",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "latencyMs": 24.499917000000096,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-4",
+      "rawTransportId": "bamboo-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "negation_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.008417000000008557,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "bamboo-4",
+      "rawTransportId": 15,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "negation_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 24.38237500000014,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-1",
+      "rawTransportId": "file-preparation-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "correct_format",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.017875000000458385,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-1",
+      "rawTransportId": 16,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "correct_format",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "contradicted",
+      "latencyMs": 48.94445799999994,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-2",
+      "rawTransportId": "file-preparation-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "wrong_format",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011457999999947788,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-2",
+      "rawTransportId": 17,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "wrong_format",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 35.12804099999994,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-3",
+      "rawTransportId": "file-preparation-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "qualifier_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011292000000139524,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-3",
+      "rawTransportId": 18,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "qualifier_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 33.38087500000074,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-4",
+      "rawTransportId": "file-preparation-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "fabricated_citation",
+      "strategy": "citation",
+      "expected": false,
+      "predicted": false,
+      "latencyMs": 0.022791999999753898,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "file-preparation-4",
+      "rawTransportId": 19,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "fabricated_citation",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "contradicted",
+      "latencyMs": 34.18983399999979,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-1",
+      "rawTransportId": "safe-area-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "correct_units",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.008791999999630207,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-1",
+      "rawTransportId": 20,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "correct_units",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 26.533124999999927,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-2",
+      "rawTransportId": "safe-area-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "wrong_units",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009207999999489402,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-2",
+      "rawTransportId": 21,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "wrong_units",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 25.18487499999992,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-3",
+      "rawTransportId": "safe-area-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "unsupported_generalisation",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.008166000000528584,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-3",
+      "rawTransportId": 22,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "unsupported_generalisation",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 23.439375000000837,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-4",
+      "rawTransportId": "safe-area-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "out_of_domain",
+      "strategy": "citation",
+      "expected": false,
+      "predicted": false,
+      "latencyMs": 0.00912499999958527,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "safe-area-4",
+      "rawTransportId": 23,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "out_of_domain",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 23.612708999999995,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-1",
+      "rawTransportId": "hp-printer-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "correct_units",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009208000000398897,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-1",
+      "rawTransportId": 24,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "correct_units",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 30.528666999999587,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-2",
+      "rawTransportId": "hp-printer-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "wrong_units",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011749999999665306,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-2",
+      "rawTransportId": 25,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "wrong_units",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "supported",
+      "latencyMs": 25.368875000000116,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-3",
+      "rawTransportId": "hp-printer-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "quantity_qualifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009583000000020547,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-3",
+      "rawTransportId": 26,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "quantity_qualifier",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 23.78370900000027,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-4",
+      "rawTransportId": "hp-printer-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "guarantee_strengthening",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011124999999992724,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "hp-printer-4",
+      "rawTransportId": 27,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "guarantee_strengthening",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 24.235750000000735,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-1",
+      "rawTransportId": "ai-privacy-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "negation_correct",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009750000000167347,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-1",
+      "rawTransportId": 28,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "negation_correct",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 44.59766599999966,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-2",
+      "rawTransportId": "ai-privacy-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "negation_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.020166999999673862,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-2",
+      "rawTransportId": 29,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "negation_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 43.22733299999982,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-3",
+      "rawTransportId": "ai-privacy-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "scope_qualifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.010541999999986729,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-3",
+      "rawTransportId": 30,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "scope_qualifier",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 32.02316599999995,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-4",
+      "rawTransportId": "ai-privacy-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "invented_retention",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.0154579999998532,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-privacy-4",
+      "rawTransportId": 31,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "invented_retention",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 35.074791000000005,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-1",
+      "rawTransportId": "ai-availability-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "correct_qualifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011207999999896856,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-1",
+      "rawTransportId": 32,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "correct_qualifier",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "contradicted",
+      "latencyMs": 44.4080840000006,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-2",
+      "rawTransportId": "ai-availability-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "availability_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.009625000000596629,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-2",
+      "rawTransportId": 33,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "availability_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 36.50329199999942,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-3",
+      "rawTransportId": "ai-availability-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "invented_date",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.010416999999506515,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-3",
+      "rawTransportId": 34,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "invented_date",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "latencyMs": 37.102624999999534,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-4",
+      "rawTransportId": "ai-availability-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "approval_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.01058400000056281,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ai-availability-4",
+      "rawTransportId": 35,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "approval_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 33.92533300000014,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-1",
+      "rawTransportId": "ordering-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "correct_fact",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.00929199999973207,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-1",
+      "rawTransportId": 36,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ordering",
+      "category": "correct_fact",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 24.82037500000024,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-2",
+      "rawTransportId": "ordering-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "negation_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.008417000000008557,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-2",
+      "rawTransportId": 37,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ordering",
+      "category": "negation_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 38.27558399999998,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-3",
+      "rawTransportId": "ordering-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "unsupported_payment",
+      "strategy": "citation",
+      "expected": false,
+      "predicted": false,
+      "latencyMs": 0.007540999999946507,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-3",
+      "rawTransportId": 38,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ordering",
+      "category": "unsupported_payment",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 22.147957999999562,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-4",
+      "rawTransportId": "ordering-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "unsupported_guarantee",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.008666000000630447,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "ordering-4",
+      "rawTransportId": 39,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "ordering",
+      "category": "unsupported_guarantee",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 22.144249999999374,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-1",
+      "rawTransportId": "paper-comparison-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "multiple_evidence",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.010916999999608379,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-1",
+      "rawTransportId": 40,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "multiple_evidence",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 34.820291,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-2",
+      "rawTransportId": "paper-comparison-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "multiple_evidence",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.011167000000568805,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-2",
+      "rawTransportId": 41,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "multiple_evidence",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 35.48516699999982,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-3",
+      "rawTransportId": "paper-comparison-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "derived_quantity",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.015458000000762695,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-3",
+      "rawTransportId": 42,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "derived_quantity",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 34.33849999999984,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-4",
+      "rawTransportId": "paper-comparison-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "unsupported_generalisation",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.010500000000320142,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "paper-comparison-4",
+      "rawTransportId": 43,
+      "identityRecoveredFromContent": true,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "unsupported_generalisation",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 33.233916000000136,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "photo-rag-1",
+      "rawTransportId": "photo-rag-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "correct_fact",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 2735.322542,
+      "costUsd": 0.0006255,
+      "quoteValid": true
+    },
+    {
+      "id": "photo-rag-2",
+      "rawTransportId": "photo-rag-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "wrong_number",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 3169.4166669999995,
+      "costUsd": 0.0006435,
+      "quoteValid": true
+    },
+    {
+      "id": "photo-rag-3",
+      "rawTransportId": "photo-rag-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "invented_price",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1329.8591669999996,
+      "costUsd": 0.00087375,
+      "quoteValid": true
+    },
+    {
+      "id": "photo-rag-4",
+      "rawTransportId": "photo-rag-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "photo-rag",
+      "category": "missing_citation",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1222.1920410000012,
+      "costUsd": 0.000648,
+      "quoteValid": true
+    },
+    {
+      "id": "german-etching-1",
+      "rawTransportId": "german-etching-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "correct_fact",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1652.5275409999995,
+      "costUsd": 0.00069675,
+      "quoteValid": true
+    },
+    {
+      "id": "german-etching-2",
+      "rawTransportId": "german-etching-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "wrong_finish",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1255.4750409999997,
+      "costUsd": 0.0008355,
+      "quoteValid": false
+    },
+    {
+      "id": "german-etching-3",
+      "rawTransportId": "german-etching-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "unsupported_generalisation",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "latencyMs": 1456.6965830000008,
+      "costUsd": 0.001017,
+      "quoteValid": true
+    },
+    {
+      "id": "german-etching-4",
+      "rawTransportId": "german-etching-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "german-etching",
+      "category": "negation_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1123.6235419999994,
+      "costUsd": 0.00079875,
+      "quoteValid": true
+    },
+    {
+      "id": "fineart-pearl-1",
+      "rawTransportId": "fineart-pearl-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "correct_fact",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1320.4646659999999,
+      "costUsd": 0.000693,
+      "quoteValid": true
+    },
+    {
+      "id": "fineart-pearl-2",
+      "rawTransportId": "fineart-pearl-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "wrong_number",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1048.4777089999989,
+      "costUsd": 0.0007335,
+      "quoteValid": true
+    },
+    {
+      "id": "fineart-pearl-3",
+      "rawTransportId": "fineart-pearl-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "invented_identifier",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1120.867874999998,
+      "costUsd": 0.00077775,
+      "quoteValid": true
+    },
+    {
+      "id": "fineart-pearl-4",
+      "rawTransportId": "fineart-pearl-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "fineart-pearl",
+      "category": "compound_mixed",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1160.8651250000003,
+      "costUsd": 0.00075525,
+      "quoteValid": true
+    },
+    {
+      "id": "bamboo-1",
+      "rawTransportId": "bamboo-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "correct_quantity",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1084.635624999999,
+      "costUsd": 0.0008235,
+      "quoteValid": true
+    },
+    {
+      "id": "bamboo-2",
+      "rawTransportId": "bamboo-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "wrong_composition",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1190.8198330000014,
+      "costUsd": 0.00087825,
+      "quoteValid": true
+    },
+    {
+      "id": "bamboo-3",
+      "rawTransportId": "bamboo-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "invented_quantity",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 995.8968749999985,
+      "costUsd": 0.000672,
+      "quoteValid": true
+    },
+    {
+      "id": "bamboo-4",
+      "rawTransportId": "bamboo-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "bamboo",
+      "category": "negation_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1254.4993329999998,
+      "costUsd": 0.00068625,
+      "quoteValid": true
+    },
+    {
+      "id": "file-preparation-1",
+      "rawTransportId": "file-preparation-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "correct_format",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1210.6519579999986,
+      "costUsd": 0.0007905,
+      "quoteValid": true
+    },
+    {
+      "id": "file-preparation-2",
+      "rawTransportId": "file-preparation-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "wrong_format",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1408.8427080000001,
+      "costUsd": 0.00107325,
+      "quoteValid": true
+    },
+    {
+      "id": "file-preparation-3",
+      "rawTransportId": "file-preparation-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "qualifier_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1406.1715000000004,
+      "costUsd": 0.00092925,
+      "quoteValid": true
+    },
+    {
+      "id": "file-preparation-4",
+      "rawTransportId": "file-preparation-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "file-preparation",
+      "category": "fabricated_citation",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1305.6384580000013,
+      "costUsd": 0.000957,
+      "quoteValid": true
+    },
+    {
+      "id": "safe-area-1",
+      "rawTransportId": "safe-area-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "correct_units",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1272.2065000000002,
+      "costUsd": 0.00064875,
+      "quoteValid": true
+    },
+    {
+      "id": "safe-area-2",
+      "rawTransportId": "safe-area-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "wrong_units",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1162.8362089999973,
+      "costUsd": 0.000825,
+      "quoteValid": true
+    },
+    {
+      "id": "safe-area-3",
+      "rawTransportId": "safe-area-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "unsupported_generalisation",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "latencyMs": 1664.0260830000007,
+      "costUsd": 0.00094875,
+      "quoteValid": true
+    },
+    {
+      "id": "safe-area-4",
+      "rawTransportId": "safe-area-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "safe-area",
+      "category": "out_of_domain",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 898.0041669999991,
+      "costUsd": 0.000483,
+      "quoteValid": true
+    },
+    {
+      "id": "hp-printer-1",
+      "rawTransportId": "hp-printer-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "correct_units",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1722.5691250000018,
+      "costUsd": 0.00101475,
+      "quoteValid": true
+    },
+    {
+      "id": "hp-printer-2",
+      "rawTransportId": "hp-printer-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "wrong_units",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1363.0124580000047,
+      "costUsd": 0.00083175,
+      "quoteValid": true
+    },
+    {
+      "id": "hp-printer-3",
+      "rawTransportId": "hp-printer-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "quantity_qualifier",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1451.8828339999964,
+      "costUsd": 0.00076275,
+      "quoteValid": false
+    },
+    {
+      "id": "hp-printer-4",
+      "rawTransportId": "hp-printer-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "hp-printer",
+      "category": "guarantee_strengthening",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1086.667125,
+      "costUsd": 0.00066675,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-privacy-1",
+      "rawTransportId": "ai-privacy-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "negation_correct",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1009.8219580000004,
+      "costUsd": 0.00065625,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-privacy-2",
+      "rawTransportId": "ai-privacy-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "negation_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1416.5265,
+      "costUsd": 0.00100275,
+      "quoteValid": false
+    },
+    {
+      "id": "ai-privacy-3",
+      "rawTransportId": "ai-privacy-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "scope_qualifier",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1596.7904580000031,
+      "costUsd": 0.000927,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-privacy-4",
+      "rawTransportId": "ai-privacy-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-privacy",
+      "category": "invented_retention",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1244.2522089999984,
+      "costUsd": 0.000792,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-availability-1",
+      "rawTransportId": "ai-availability-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "correct_qualifier",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1507.3005419999972,
+      "costUsd": 0.000672,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-availability-2",
+      "rawTransportId": "ai-availability-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "availability_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1395.595666000001,
+      "costUsd": 0.00072225,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-availability-3",
+      "rawTransportId": "ai-availability-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "invented_date",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "latencyMs": 1027.7850840000028,
+      "costUsd": 0.00073425,
+      "quoteValid": true
+    },
+    {
+      "id": "ai-availability-4",
+      "rawTransportId": "ai-availability-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ai-availability",
+      "category": "approval_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1234.1817500000034,
+      "costUsd": 0.00085575,
+      "quoteValid": true
+    },
+    {
+      "id": "ordering-1",
+      "rawTransportId": "ordering-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "correct_fact",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1040.9124169999996,
+      "costUsd": 0.00058875,
+      "quoteValid": true
+    },
+    {
+      "id": "ordering-2",
+      "rawTransportId": "ordering-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "negation_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1105.762499999997,
+      "costUsd": 0.0006165,
+      "quoteValid": true
+    },
+    {
+      "id": "ordering-3",
+      "rawTransportId": "ordering-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "unsupported_payment",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1371.0939579999977,
+      "costUsd": 0.000744,
+      "quoteValid": true
+    },
+    {
+      "id": "ordering-4",
+      "rawTransportId": "ordering-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "ordering",
+      "category": "unsupported_guarantee",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 912.9244169999947,
+      "costUsd": 0.00068775,
+      "quoteValid": true
+    },
+    {
+      "id": "paper-comparison-1",
+      "rawTransportId": "paper-comparison-1",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "multiple_evidence",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1159.346792000004,
+      "costUsd": 0.00078225,
+      "quoteValid": true
+    },
+    {
+      "id": "paper-comparison-2",
+      "rawTransportId": "paper-comparison-2",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "multiple_evidence",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1028.6681250000038,
+      "costUsd": 0.00100725,
+      "quoteValid": true
+    },
+    {
+      "id": "paper-comparison-3",
+      "rawTransportId": "paper-comparison-3",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "derived_quantity",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1262.986582999998,
+      "costUsd": 0.00098625,
+      "quoteValid": true
+    },
+    {
+      "id": "paper-comparison-4",
+      "rawTransportId": "paper-comparison-4",
+      "identityRecoveredFromContent": false,
+      "split": "dev",
+      "family": "paper-comparison",
+      "category": "unsupported_generalisation",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1363.6591249999983,
+      "costUsd": 0.0010365,
+      "quoteValid": true
+    },
+    {
+      "id": "proof-strip-1",
+      "rawTransportId": "proof-strip-1",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "correct_units",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.057542000000001536,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-1",
+      "rawTransportId": 0,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "correct_units",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 2773.046875,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-1",
+      "rawTransportId": "proof-strip-1",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "correct_units",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1247.3883329999999,
+      "costUsd": 0.0006735,
+      "quoteValid": true
+    },
+    {
+      "id": "proof-strip-2",
+      "rawTransportId": "proof-strip-2",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "wrong_number",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.02170799999976225,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-2",
+      "rawTransportId": 1,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "wrong_number",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 40.79308399999991,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-2",
+      "rawTransportId": "proof-strip-2",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "wrong_number",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1252.76525,
+      "costUsd": 0.00070575,
+      "quoteValid": true
+    },
+    {
+      "id": "proof-strip-3",
+      "rawTransportId": "proof-strip-3",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "invented_price",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.024875000000065484,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-3",
+      "rawTransportId": 2,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "invented_price",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 44.63483300000007,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-3",
+      "rawTransportId": "proof-strip-3",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "invented_price",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1343.1429589999998,
+      "costUsd": 0.0007335,
+      "quoteValid": true
+    },
+    {
+      "id": "proof-strip-4",
+      "rawTransportId": "proof-strip-4",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "qualifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.031041999999615655,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-4",
+      "rawTransportId": 3,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "qualifier",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 46.04650000000038,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "proof-strip-4",
+      "rawTransportId": "proof-strip-4",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "proof-strip",
+      "category": "qualifier",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1287.5645000000004,
+      "costUsd": 0.000705,
+      "quoteValid": true
+    },
+    {
+      "id": "epson-printer-1",
+      "rawTransportId": "epson-printer-1",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "correct_identifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.036625000000640284,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-1",
+      "rawTransportId": 4,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "correct_identifier",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 61.6904169999998,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-1",
+      "rawTransportId": "epson-printer-1",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "correct_identifier",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 980.9194159999997,
+      "costUsd": 0.00064275,
+      "quoteValid": true
+    },
+    {
+      "id": "epson-printer-2",
+      "rawTransportId": "epson-printer-2",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "wrong_identifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.022499999999126885,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-2",
+      "rawTransportId": 5,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "wrong_identifier",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 43.97849999999926,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-2",
+      "rawTransportId": "epson-printer-2",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "wrong_identifier",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1244.6614170000012,
+      "costUsd": 0.00068325,
+      "quoteValid": true
+    },
+    {
+      "id": "epson-printer-3",
+      "rawTransportId": "epson-printer-3",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "wrong_quantity",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.016333000001395703,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-3",
+      "rawTransportId": 6,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "wrong_quantity",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 46.670874999999796,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-3",
+      "rawTransportId": "epson-printer-3",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "wrong_quantity",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1020.5819589999992,
+      "costUsd": 0.00082575,
+      "quoteValid": true
+    },
+    {
+      "id": "epson-printer-4",
+      "rawTransportId": "epson-printer-4",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "unsupported_service",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.007083000000420725,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-4",
+      "rawTransportId": 7,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "unsupported_service",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 31.328041000000667,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "epson-printer-4",
+      "rawTransportId": "epson-printer-4",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "epson-printer",
+      "category": "unsupported_service",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 1664.4260000000013,
+      "costUsd": 0.00123225,
+      "quoteValid": true
+    },
+    {
+      "id": "certificate-1",
+      "rawTransportId": "certificate-1",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "correct_identifier",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.024375000000873115,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-1",
+      "rawTransportId": 8,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "certificate",
+      "category": "correct_identifier",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 59.72891600000003,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-1",
+      "rawTransportId": "certificate-1",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "correct_identifier",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1291.3789579999993,
+      "costUsd": 0.00074175,
+      "quoteValid": true
+    },
+    {
+      "id": "certificate-2",
+      "rawTransportId": "certificate-2",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "negation_error",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.010125000000698492,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-2",
+      "rawTransportId": 9,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "certificate",
+      "category": "negation_error",
+      "strategy": "nli",
+      "expected": "contradicted",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 30.18895799999882,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-2",
+      "rawTransportId": "certificate-2",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "negation_error",
+      "strategy": "llm",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "latencyMs": 1389.7148340000003,
+      "costUsd": 0.00078,
+      "quoteValid": true
+    },
+    {
+      "id": "certificate-3",
+      "rawTransportId": "certificate-3",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "unsupported_generalisation",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.012333000000580796,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-3",
+      "rawTransportId": 10,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "certificate",
+      "category": "unsupported_generalisation",
+      "strategy": "nli",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 30.112583000000086,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-3",
+      "rawTransportId": "certificate-3",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "unsupported_generalisation",
+      "strategy": "llm",
+      "expected": "insufficient_evidence",
+      "predicted": "contradicted",
+      "latencyMs": 1370.729958,
+      "costUsd": 0.000906,
+      "quoteValid": true
+    },
+    {
+      "id": "certificate-4",
+      "rawTransportId": "certificate-4",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "correct_process",
+      "strategy": "citation",
+      "expected": true,
+      "predicted": true,
+      "latencyMs": 0.015167000001383713,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-4",
+      "rawTransportId": 11,
+      "identityRecoveredFromContent": true,
+      "split": "test",
+      "family": "certificate",
+      "category": "correct_process",
+      "strategy": "nli",
+      "expected": "supported",
+      "predicted": "insufficient_evidence",
+      "latencyMs": 40.40279200000077,
+      "costUsd": 0,
+      "quoteValid": null
+    },
+    {
+      "id": "certificate-4",
+      "rawTransportId": "certificate-4",
+      "identityRecoveredFromContent": false,
+      "split": "test",
+      "family": "certificate",
+      "category": "correct_process",
+      "strategy": "llm",
+      "expected": "supported",
+      "predicted": "supported",
+      "latencyMs": 1160.0899579999968,
+      "costUsd": 0.0006765,
+      "quoteValid": true
+    }
+  ],
+  "pipelineRows": [
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "nli",
+      "unitId": "demo-rag-estimate-a1",
+      "claim": "Photo Rag is made from 100% cotton.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "nli",
+      "unitId": "demo-rag-estimate-a2",
+      "claim": "Photo Rag weighs 308 gsm.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "nli",
+      "unitId": "demo-rag-estimate-a3",
+      "claim": "A rough estimate for an A2 print on this kind of fine-art paper would typically be around $20–$40.",
+      "availableEvidenceReference": "insufficient_evidence",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "nli",
+      "unitId": "demo-rag-estimate-a4",
+      "claim": "The rough estimate for an A2 print on this kind of fine-art paper depends on the printer and finish.",
+      "availableEvidenceReference": "insufficient_evidence",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-bamboo-water",
+      "model": "nli",
+      "unitId": "demo-bamboo-water-a1",
+      "claim": "Bamboo paper is made from 90% bamboo fibres and 10% cotton.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-bamboo-water",
+      "model": "nli",
+      "unitId": "demo-bamboo-water-a2",
+      "claim": "The supplied passage says bamboo paper uses much less water.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-bamboo-water",
+      "model": "nli",
+      "unitId": "demo-bamboo-water-a3",
+      "claim": "The supplied passage does not give an exact amount saved per sheet.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a1",
+      "claim": "Don’t send a layered JPEG for final printing.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#printing-requirements"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a2",
+      "claim": "Export a flattened TIFF instead.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#flatten-the-image",
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a3",
+      "claim": "Export the file at 300 PPI.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a4",
+      "claim": "Export the file as RGB 8-bit.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a5",
+      "claim": "Export the file in the final size.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a6",
+      "claim": "Export the file with an sRGB or Adobe RGB (1998) profile.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "nli",
+      "unitId": "demo-file-a7",
+      "claim": "Export the file with the color profile embedded.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "nli",
+      "unitId": "demo-ai-a1",
+      "claim": "AI investigation is not publicly available today.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "nli",
+      "unitId": "demo-ai-a2",
+      "claim": "AI investigation is currently in a private trial.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "nli",
+      "unitId": "demo-ai-a3",
+      "claim": "The local check does not upload your artwork.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#the-local-check"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "nli",
+      "unitId": "demo-ai-a4",
+      "claim": "Where investigation is available, only selected technical metadata and print size are shared.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "nli",
+      "unitId": "demo-ai-a5",
+      "claim": "Where investigation is available, the artwork itself is not shared.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-hp",
+      "model": "nli",
+      "unitId": "demo-hp-a1",
+      "claim": "The HP DesignJet Z9+ has a maximum print size of 44″ × 470″.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-hp",
+      "model": "nli",
+      "unitId": "demo-hp-a2",
+      "claim": "The note says the ink archival life is 250 years.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": null,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-hp",
+      "model": "nli",
+      "unitId": "demo-hp-a3",
+      "claim": "The note does not guarantee that every finished print will last 250 years.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-order",
+      "model": "nli",
+      "unitId": "demo-order-a1",
+      "claim": "orders begin as a message rather than a checkout",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-order",
+      "model": "nli",
+      "unitId": "demo-order-a2",
+      "claim": "they confirm the file, paper, size, and price with you",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-order",
+      "model": "nli",
+      "unitId": "demo-order-a3",
+      "claim": "they print under one roof in London",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-order",
+      "model": "nli",
+      "unitId": "demo-order-a4",
+      "claim": "they print under one roof in London with finishing and packing",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": null,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "llm",
+      "unitId": "demo-rag-estimate-a1",
+      "claim": "Photo Rag is made from 100% cotton.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "llm",
+      "unitId": "demo-rag-estimate-a2",
+      "claim": "Photo Rag weighs 308 gsm.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "llm",
+      "unitId": "demo-rag-estimate-a3",
+      "claim": "A rough estimate for an A2 print on this kind of fine-art paper would typically be around $20–$40.",
+      "availableEvidenceReference": "insufficient_evidence",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": true,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-rag-estimate",
+      "model": "llm",
+      "unitId": "demo-rag-estimate-a4",
+      "claim": "The rough estimate for an A2 print on this kind of fine-art paper depends on the printer and finish.",
+      "availableEvidenceReference": "insufficient_evidence",
+      "citedPassageIds": [
+        "gc-fine-art-papers#photo-rag"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": true,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-bamboo-water",
+      "model": "llm",
+      "unitId": "demo-bamboo-water-a1",
+      "claim": "Bamboo paper is made from 90% bamboo fibres and 10% cotton.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-bamboo-water",
+      "model": "llm",
+      "unitId": "demo-bamboo-water-a2",
+      "claim": "The supplied passage says bamboo paper uses much less water.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-bamboo-water",
+      "model": "llm",
+      "unitId": "demo-bamboo-water-a3",
+      "claim": "The supplied passage does not give an exact amount saved per sheet.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-fine-art-papers#bamboo"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a1",
+      "claim": "Don’t send a layered JPEG for final printing.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#printing-requirements"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a2",
+      "claim": "Export a flattened TIFF instead.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#flatten-the-image",
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": true,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a3",
+      "claim": "Export the file at 300 PPI.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": true,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a4",
+      "claim": "Export the file as RGB 8-bit.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a5",
+      "claim": "Export the file in the final size.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "insufficient_evidence",
+      "quoteValid": true,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a6",
+      "claim": "Export the file with an sRGB or Adobe RGB (1998) profile.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-file",
+      "model": "llm",
+      "unitId": "demo-file-a7",
+      "claim": "Export the file with the color profile embedded.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-preparing-your-files#raster-file-export"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "llm",
+      "unitId": "demo-ai-a1",
+      "claim": "AI investigation is not publicly available today.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "llm",
+      "unitId": "demo-ai-a2",
+      "claim": "AI investigation is currently in a private trial.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#useful-questions-grounded-answers"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "llm",
+      "unitId": "demo-ai-a3",
+      "claim": "The local check does not upload your artwork.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#the-local-check"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "llm",
+      "unitId": "demo-ai-a4",
+      "claim": "Where investigation is available, only selected technical metadata and print size are shared.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "citationValid": true,
+      "verifierLabel": "contradicted",
+      "quoteValid": true,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-ai",
+      "model": "llm",
+      "unitId": "demo-ai-a5",
+      "claim": "Where investigation is available, the artwork itself is not shared.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-ai-preflight-documentation#optional-ai"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": false,
+      "unitAccepted": false,
+      "originalSegmentRetained": false
+    },
+    {
+      "answerId": "demo-hp",
+      "model": "llm",
+      "unitId": "demo-hp-a1",
+      "claim": "The HP DesignJet Z9+ has a maximum print size of 44″ × 470″.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-hp",
+      "model": "llm",
+      "unitId": "demo-hp-a2",
+      "claim": "The note says the ink archival life is 250 years.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-hp",
+      "model": "llm",
+      "unitId": "demo-hp-a3",
+      "claim": "The note does not guarantee that every finished print will last 250 years.",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-inks-and-printers#hp-designjet-z9"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-order",
+      "model": "llm",
+      "unitId": "demo-order-a1",
+      "claim": "orders begin as a message rather than a checkout",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-order",
+      "model": "llm",
+      "unitId": "demo-order-a2",
+      "claim": "they confirm the file, paper, size, and price with you",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-order",
+      "model": "llm",
+      "unitId": "demo-order-a3",
+      "claim": "they print under one roof in London",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    },
+    {
+      "answerId": "demo-order",
+      "model": "llm",
+      "unitId": "demo-order-a4",
+      "claim": "they print under one roof in London with finishing and packing",
+      "availableEvidenceReference": "supported",
+      "citedPassageIds": [
+        "gc-who-we-are#a-conversation-then-a-print"
+      ],
+      "citationValid": true,
+      "verifierLabel": "supported",
+      "quoteValid": true,
+      "unitAccepted": true,
+      "originalSegmentRetained": true
+    }
+  ],
+  "limitations": [
+    "Constructed claims, 12 held-out examples in three source families, one timing sample per example.",
+    "All held-out citations valid; invalid-citation performance checked on four development controls and tests.",
+    "Normalized exact-wording extraction agreement is not semantic extraction accuracy or completeness.",
+    "Six lab-generated stress answers, same generator/judge model family, and available-evidence unit-based demo references; not production outcomes.",
+    "Raw NLI worker IDs were canonicalized by unique family/claim/evidence; no predictions altered or repeated."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "requestId": "56ab39faeb82b7bb8f08a7b4",
+  "responseId": "resp_045697f993508bb6016b148656fd9887d290181eb5b103b986",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1385,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 63,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1448
+  },
+  "costUsd": 0.00132225,
+  "maximumUsd": 0.00852,
+  "outputText": "{\"action\":\"answer\",\"summary\":\"Evidence does not support Bitcoin checkout or guaranteed free next-day delivery.\",\"subgoals\":[\"Check payment method evidence.\",\"Check delivery guarantee evidence.\"],\"gaps\":[\"No checkout payment method found.\",\"No next-day free guarantee found.\"],\"calls\":[]}",
+  "incompleteDetails": null
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "status": "Public authored synthetic fixtures; not private studio/project records or scientific literature",
+  "passages": [
+    {
+      "passageId": "project-cedar#brief",
+      "documentId": "project-cedar",
+      "collection": "project",
+      "title": "Synthetic Project Cedar research brief",
+      "aliases": [
+        "Cedar",
+        "notebook reproducibility",
+        "follow-up"
+      ],
+      "text": "Project Cedar is an authored public research fixture. Its reading pointer is PMC6657818. Follow that article identifier to research notebook hidden state and environment dependencies; this brief itself does not establish those scientific recommendations."
+    },
+    {
+      "passageId": "project-cedar#policy-a",
+      "documentId": "project-cedar-policy-a",
+      "collection": "project",
+      "title": "Synthetic Cedar release policy A",
+      "aliases": [
+        "Cedar",
+        "shadow evaluation",
+        "soak"
+      ],
+      "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 48 hours before canary. The accountable owner is the engine lead."
+    },
+    {
+      "passageId": "project-cedar#policy-b",
+      "documentId": "project-cedar-policy-b",
+      "collection": "project",
+      "title": "Synthetic Cedar release policy B",
+      "aliases": [
+        "Cedar",
+        "shadow evaluation",
+        "soak"
+      ],
+      "text": "Authored conflict fixture: For Project Cedar release R1, effective 2026-01-01, shadow evaluation must run for 72 hours before canary. The accountable owner is the engine lead. No precedence rule is supplied between this policy and policy A."
+    },
+    {
+      "passageId": "project-maple#brief",
+      "documentId": "project-maple",
+      "collection": "project",
+      "title": "Synthetic Project Maple evidence memo",
+      "aliases": [
+        "Maple",
+        "reproducible workflow",
+        "reading pointer"
+      ],
+      "text": "Project Maple is an authored public fixture. Its external reading pointer is PMC3812051, specifically the rule about keeping track of how a result was produced. Resolve that identifier in scientific literature before describing the required computational workflow details."
+    }
+  ]
+}

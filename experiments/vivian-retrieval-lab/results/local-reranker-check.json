@@ -1,0 +1,203 @@
+{
+  "diagnostic": "Real local inference on BM25 candidates; not arm D/E or benchmark evidence",
+  "query": "What weight and surface does Photo Rag have?",
+  "snapshot": "99f766fec99cdc3aa7cb7491e0853e1509436d61f39cd87cfdc2e4a7e7c13d81",
+  "matches": [
+    {
+      "record": {
+        "id": "gc-fine-art-papers#photo-rag",
+        "passageId": "gc-fine-art-papers#photo-rag",
+        "documentId": "gc-fine-art-papers",
+        "collection": "studio",
+        "category": "GC-04",
+        "title": "Hahnemühle papers: Photo Rag",
+        "aliases": [
+          "Matt FineArt smooth"
+        ],
+        "text": "Specifications: 308 gsm; 100% cotton; White; Matt premium inkjet coating; Characteristic felt structure.\nThe Hahnemühle Photo Rag paper has a delicately textured matt surface. It is one of the most used papers in the world known for its versatility.\nThis felt structured paper with matt premium inkjet coating produces incredible prints with very bright colours, deep blacks, solid contrasts all in great detail.",
+        "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "56ce39852b62"
+      },
+      "score": 11.162145530409948,
+      "rerankScore": 4.191892623901367
+    },
+    {
+      "record": {
+        "id": "gc-fine-art-papers#german-etching",
+        "passageId": "gc-fine-art-papers#german-etching",
+        "documentId": "gc-fine-art-papers",
+        "collection": "studio",
+        "category": "GC-04",
+        "title": "Hahnemühle papers: German Etching",
+        "aliases": [
+          "Matt FineArt textured"
+        ],
+        "text": "Specifications: 310 gsm; 100% α-cellulose; White; Genuine mould-made paper; Matt premium inkjet coating; Clearly defined felt structure.\nGerman Etching is a matt mould-made copperplate printing paper with a distinctly textured surface. It is made from 100% alpha cellulose and feels very velvety to the touch which together with its matt inkjet coating makes for prints that amazingly reproduce colours, blacks and contrasts.\nThis extremely popular Hahnemühle paper is one of the best papers for Fine Art prints and art reproductions, a reputation that came to be thanks to its distinct feel and special surface texture.",
+        "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "38317b04db3e"
+      },
+      "score": 2.924121400048847,
+      "rerankScore": -10.455859184265137
+    },
+    {
+      "record": {
+        "id": "gc-fine-art-papers#fineart-pearl",
+        "passageId": "gc-fine-art-papers#fineart-pearl",
+        "documentId": "gc-fine-art-papers",
+        "collection": "studio",
+        "category": "GC-04",
+        "title": "Hahnemühle papers: FineArt Pearl",
+        "aliases": [
+          "Glossy"
+        ],
+        "text": "Specifications: 285 gsm; 100% α-Cellulose; Bright white; Pearl-finish; Pearl-gloss premium inkjet coating; Delicately textured surface.\nThe FineArt Pearl is a pure alpha cellulose paper that is provided with a premium inkjet coating which has a mid lustre pearly gloss. This bright white paper has a delicate surface with soft texture that makes for a smooth and silky feel.\nPrinting on this Hahnemühle paper produces impressive results that make the reproduction of colour, details, contrast and deep blacks stand out.",
+        "sourceUrl": "https://www.gicleeclub.com/fine-art-papers",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "a1578a1659a5"
+      },
+      "score": 3.1583412769218153,
+      "rerankScore": -10.476902961730957
+    },
+    {
+      "record": {
+        "id": "gc-giclee-printing#fine-art-papers",
+        "passageId": "gc-giclee-printing#fine-art-papers",
+        "documentId": "gc-giclee-printing",
+        "collection": "studio",
+        "category": "GC-04",
+        "title": "Giclée printing: Fine Art papers",
+        "aliases": [
+          "Archival acid-free"
+        ],
+        "text": "Another essential component of true Giclée printing are unique high-quality papers created specifically for high-end printing. They are characterised by artisanal surface textures and special inkjet coatings that bring out an incredible amount of detail, contrast, brightness of colours and amazing depths of blacks.\nA key factor of these papers is their longevity of more than 100 years, which makes them ideal for art collections, limited editions, photography, and museum and gallery exhibitions.",
+        "sourceUrl": "https://www.gicleeclub.com/giclee-printing",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "7695f41d2ca2"
+      },
+      "score": 2.254341220600086,
+      "rerankScore": -10.549661636352539
+    },
+    {
+      "record": {
+        "id": "gc-inks-and-printers#transitions-and-gradients",
+        "passageId": "gc-inks-and-printers#transitions-and-gradients",
+        "documentId": "gc-inks-and-printers",
+        "collection": "studio",
+        "category": "GC-05",
+        "title": "Inks and printers: HP DesignJet Z9+ - Transitions and gradients",
+        "aliases": [
+          "Smooth fluid",
+          "Large format printing"
+        ],
+        "text": "The blacks are of incredible depth and crispness as the HP DesignJet Z9+ has a Matte and Photo Black cartridges as well as a designated Grey cartridge to further perfect gradients and colour transitions.",
+        "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "474808d7c797"
+      },
+      "score": 3.2875657522852935,
+      "rerankScore": -10.969473838806152
+    },
+    {
+      "record": {
+        "id": "gc-inks-and-printers#colour-representation",
+        "passageId": "gc-inks-and-printers#colour-representation",
+        "documentId": "gc-inks-and-printers",
+        "collection": "studio",
+        "category": "GC-05",
+        "title": "Inks and printers: HP DesignJet Z9+ - Colour representation",
+        "aliases": [
+          "Advanced",
+          "Large format printing"
+        ],
+        "text": "It uses 9 pigment based inks, namely: Cyan, Magenta, Yellow, Matte Black, Photo Black, Chromatic Red, Chromatic Green, Chromatic Blue and Grey. This means it can reproduce colour schemes to extremely high fidelities as it disposes of both RGB and CMYK colour models.",
+        "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "c8d208a295b5"
+      },
+      "score": 2.8957634976523705,
+      "rerankScore": -11.197626113891602
+    },
+    {
+      "record": {
+        "id": "gc-who-we-are#our-vision-1",
+        "passageId": "gc-who-we-are#our-vision-1",
+        "documentId": "gc-who-we-are",
+        "collection": "studio",
+        "category": "GC-09",
+        "title": "Who we are: Our vision (part 1)",
+        "aliases": [],
+        "text": "Artists, museums and art galleries need prints that faithfully represent the original artwork. Our studio combines AI file approval, colour-managed printing and archival papers for exhibitions, collections and limited editions.\nA Giclée print is made to last. Pigment inks on acid-free Hahnemühle paper preserve the character of the artwork, with careful preparation and finishing at every stage.\nThe move from screen to paper brings colour, depth and surface together. Photography, illustration, graphic design and painting reproductions each deserve the paper and printing process best suited to the work.\nOrders begin with a studio enquiry. Every submitted file passes through AI approval before printing. Files that need attention are discussed before production. Approved work is printed and carefully packed in London, with the same care for a single print as for a complete edition.",
+        "sourceUrl": "https://www.gicleeclub.com/who-we-are",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "256c6801d4cf"
+      },
+      "score": 1.689606239602123,
+      "rerankScore": -11.240111351013184
+    },
+    {
+      "record": {
+        "id": "gc-inks-and-printers#colours-and-blacks",
+        "passageId": "gc-inks-and-printers#colours-and-blacks",
+        "documentId": "gc-inks-and-printers",
+        "collection": "studio",
+        "category": "GC-05",
+        "title": "Inks and printers: Epson SureColor P700 - Colours and blacks",
+        "aliases": [
+          "Vivid vibrant",
+          "Standard format printing"
+        ],
+        "text": "The Epson SureColor P700 operates with 10 colour cartridges: Cyan, Light Cyan, Vivid Magenta, Vivid Light Magenta, Yellow, Grey, Light Grey, Violet, Photo Black and Matte Black. They make incredible high definition prints that last for up to 200 years for colour and up to 400 years for black and white.",
+        "sourceUrl": "https://www.gicleeclub.com/inks-and-printers",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "ca498778058b"
+      },
+      "score": 2.6826253221266136,
+      "rerankScore": -11.293195724487305
+    },
+    {
+      "record": {
+        "id": "gc-sample-packs#sample-pack-graphic-design",
+        "passageId": "gc-sample-packs#sample-pack-graphic-design",
+        "documentId": "gc-sample-packs",
+        "collection": "studio",
+        "category": "GC-09",
+        "title": "Sample packs: Sample pack Graphic Design",
+        "aliases": [],
+        "text": "Four graphic designs printed on the four Hahnemühle papers, making it possible to compare colour, surface and detail across the paper selection.",
+        "sourceUrl": "https://www.gicleeclub.com/sample-packs",
+        "sourceName": "Giclée Club",
+        "retrievedAt": "2026-11-30T18:55:26.785Z",
+        "contentVersion": "bef0468fe1fb"
+      },
+      "score": 3.257027453708908,
+      "rerankScore": -11.386734962463379
+    }
+  ],
+  "usage": {
+    "provider": "local",
+    "kind": "rerank",
+    "costUsd": 0,
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "versions": {
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.6",
+      "torch": "2.15.0"
+    },
+    "device": "cpu",
+    "batchSize": 16,
+    "maxLength": 512,
+    "loadMs": 2330.5254578590393,
+    "workerWallMs": 2455.1215
+  }
+}

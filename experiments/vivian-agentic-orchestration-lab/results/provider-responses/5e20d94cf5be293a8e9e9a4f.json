@@ -1,0 +1,26 @@
+{
+  "requestId": "5e20d94cf5be293a8e9e9a4f",
+  "responseId": "resp_088e630de337f8b7016b148671333087d29a460298a499a7e8",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 1986,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 212,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2198
+  },
+  "costUsd": 0.0024435,
+  "maximumUsd": 0.01125525,
+  "outputText": "{\"status\":\"answer\",\"summary\":\"They also apply to tools, algorithms, and workflows, not only to datasets.\",\"findings\":[{\"text\":\"The principles apply not only to ‘data’ in the conventional sense, but also to the algorithms, tools, and workflows that led to that data.\",\"citations\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"Importantly, it is our intent that the principles apply not only to ‘data’ in the conventional sense, but also to the algorithms, tools, and workflows that led to that data.\"}]},{\"text\":\"All scholarly digital research objects—from data to analytical pipelines—benefit from application of these principles.\",\"citations\":[{\"passageId\":\"PMC4792175#p003\",\"excerpt\":\"All scholarly digital research objects2—from data to analytical pipelines—benefit from application of these principles, since all components of the research process must be available to ensure transparency, reproducibility, and reusability.\"}]}],\"limitations\":[]}",
+  "incompleteDetails": null
+}
